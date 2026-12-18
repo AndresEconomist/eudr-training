@@ -1,0 +1,912 @@
+{
+  "schemaVersion": "1.2.0",
+  "lastUpdated": "2026-12-18",
+  "title": "EUDR Declarative Regulatory & Operational Ruleset (Congo Basin Timber SMEs)",
+  "sources": [
+    "Regulation (EU) 2023/1115 (EUDR) as amended by Regulation (EU) 2025/2650",
+    "Commission Delegated Regulation (EU) 2026/2102 (13 July 2026 — Annex I CN Codes)",
+    "Commission Implementing Regulation (EU) 2025/1093 & SWD(2025) 129 final (Country Benchmarking)",
+    "Commission Implementing Regulation (EU) 2026/1565 (13 July 2026) & (EU) 2024/3084 (EUDR Information System / TRACES-NT)",
+    "European Commission EUDR Guidance v3 (C(2026) 3896, 20 July 2026) & EUDR FAQs (5th Ed., May 2026)",
+    "EUDR Information System GeoJSON File Description (17 Aug 2026) & Operator API Reference v1.2",
+    "Council Decision (EU) 2025/1976 (Termination of EU–Cameroon FLEGT VPA effective 30 Nov 2025)",
+    "CITES Appendices I, II & III (valid 5 March 2026) & Annotations #5, #15, #17",
+    "CEMAC Decision No. 06/24 UEAC-225-CU-41 (2028 Round-Log Export Ban)",
+    "Cameroon Order N° 00135/MINFOF/CAB (22 Oct 2020 — Traceability & CEMAC Transit Checkpoints)",
+    "World Bank Sustainable Congo Basin Forest Economies (SCBFE) Phase 1 PAD (P505923)",
+    "TRAFFIC Overview of Timber Traceability in the Congo Basin (2023) & ATIBT Activity Report 2025"
+  ],
+  "deadlines": {
+    "entryIntoForce": "2023-06-29",
+    "deforestationAndDegradationCutoff": "2020-12-31",
+    "microSmallEstablishmentCutoff": "2024-12-31",
+    "applicationDateLargeMediumAndEutrTimber": "2026-12-30",
+    "applicationDateMicroSmallNonEutr": "2027-06-30",
+    "eutrTransitionalStockEndDate": "2029-12-30",
+    "euSingleWindowInterconnectionDate": "2028-06-30",
+    "conventionalTransitionalDdsRefNumber": "99EU9999999999",
+    "cemacRoundLogExportBanDate": "2028-01-01",
+    "eutrWoodHasSmeGracePeriodBeyond2026": false,
+    "flegtGhanaValidFrom": "2025-10-08",
+    "scbfeBoardApprovalDate": "2026-03-31"
+  },
+  "forestDefinition": {
+    "minAreaHectares": 0.5,
+    "minTreeHeightMeters": 5,
+    "minCanopyCoverPercent": 10,
+    "legalBasis": "Art. 2(4)",
+    "naturalDisturbanceCaveat": "FAQ 4.7: Structural changes caused by climate change, disease, or wildfire unrelated to harvesting do not disqualify timber if harvesting operations themselves do not induce forest degradation."
+  },
+  "productScope": {
+    "includedHsPrefixes": [
+      {
+        "hs": "44",
+        "description": "Wood and articles of wood (EUTR headings apply Dec 2026; non-EUTR 4402/4414/4417/4419–4421 defer to June 2027 for micro/small)",
+        "descriptionFr": "Bois et ouvrages en bois (positions ex-RBUE dès déc. 2026 ; 4402/4414/4417/4419–4421 en juin 2027 pour micro/petites)",
+        "descriptionEs": "Madera y manufacturas de madera (partidas ex-EUTR en dic. 2026; 4402/4414/4417/4419–4421 en jun. 2027 para micro/pequeñas)",
+        "eutrCovered": true,
+        "notes": "Standalone ex 4415 pallets sold as goods are IN scope; ex 4415 packaging/pallets supporting another good are exempt."
+      },
+      {
+        "hs": "4401",
+        "description": "Fuel wood, wood in chips or particles, sawdust and wood waste (sawmill residues)",
+        "descriptionFr": "Bois de chauffage, bois en plaquettes, sciures et déchets de bois",
+        "descriptionEs": "Leña, madera en plaquitas o partículas, aserrín y desperdicios",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4402",
+        "description": "Wood charcoal",
+        "descriptionFr": "Charbon de bois",
+        "descriptionEs": "Carbón vegetal",
+        "eutrCovered": false,
+        "addedByEudr": true
+      },
+      {
+        "hs": "4403",
+        "description": "Wood in the rough (logs)",
+        "descriptionFr": "Bois bruts (grumes)",
+        "descriptionEs": "Madera en bruto (trozas)",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4407",
+        "description": "Wood sawn or chipped lengthwise (sawnwood, e.g. Sapelli 4407 27)",
+        "descriptionFr": "Bois sciés longitudinalement (sciages, ex. Sapelli 4407 27)",
+        "descriptionEs": "Madera aserrada longitudinalmente (p. ej., Sapelli 4407 27)",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4408",
+        "description": "Sheets for veneering",
+        "descriptionFr": "Feuilles de placage",
+        "descriptionEs": "Hojas para chapado",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4409",
+        "description": "Wood continuously shaped (tongued, grooved, moulded)",
+        "descriptionFr": "Bois profilés (languetés, rainurés, moulurés)",
+        "descriptionEs": "Madera perfilada longitudinalmente (molduras, frisos)",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4410-4411",
+        "description": "Particle board, OSB, and fibreboard of wood",
+        "descriptionFr": "Panneaux de particules, OSB et panneaux de fibres de bois",
+        "descriptionEs": "Tableros de partículas, OSB y tableros de fibra de madera",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4412",
+        "description": "Plywood, veneered panels and similar laminated wood",
+        "descriptionFr": "Bois contreplaqués, plaqués et bois stratifiés",
+        "descriptionEs": "Madera contrachapada, madera chapada y madera estratificada",
+        "eutrCovered": true
+      },
+      {
+        "hs": "4414",
+        "description": "Wooden frames for paintings, photographs, mirrors (non-EUTR)",
+        "descriptionFr": "Cadres en bois pour tableaux, photographies, miroirs (hors RBUE)",
+        "descriptionEs": "Marcos de madera para cuadros, fotografías o espejos (fuera de EUTR)",
+        "eutrCovered": false,
+        "addedByEudr": true
+      },
+      {
+        "hs": "4418",
+        "description": "Builders' joinery and carpentry of wood (doors, windows, parquet)",
+        "descriptionFr": "Ouvrages de menuiserie et pièces de charpente en bois (portes, parquets)",
+        "descriptionEs": "Obras y piezas de carpintería de madera para construcciones (puertas, parqué)",
+        "eutrCovered": true
+      },
+      {
+        "hs": "47",
+        "description": "Pulp of wood or of other fibrous cellulosic material",
+        "descriptionFr": "Pâtes de bois ou d'autres matières fibreuses cellulosiques",
+        "descriptionEs": "Pasta de madera o de las demás materias fibrosas celulósicas",
+        "eutrCovered": true
+      },
+      {
+        "hs": "48",
+        "description": "Paper and paperboard; articles of paper pulp, of paper or of paperboard",
+        "descriptionFr": "Papiers et cartons ; ouvrages en pâte à papier, papier ou carton",
+        "descriptionEs": "Papel y cartón; manufacturas de pasta de celulosa, papel o cartón",
+        "eutrCovered": true
+      },
+      {
+        "hs": "9401",
+        "description": "ex 9401 Wooden seats and parts thereof (other than 9402)",
+        "descriptionFr": "ex 9401 Sièges en bois et leurs parties (hors 9402)",
+        "descriptionEs": "ex 9401 Asientos de madera y sus partes (excepto 9402)",
+        "eutrCovered": false,
+        "addedByEudr": true
+      },
+      {
+        "hs": "9403",
+        "description": "Other wooden furniture and parts thereof (9403 30, 9403 40, 9403 50, 9403 60, 9403 91)",
+        "descriptionFr": "Autres meubles en bois et leurs parties (9403 30 à 9403 91)",
+        "descriptionEs": "Los demás muebles de madera y sus partes (9403 30 a 9403 91)",
+        "eutrCovered": true
+      },
+      {
+        "hs": "9406 10",
+        "description": "Prefabricated buildings of wood",
+        "descriptionFr": "Constructions préfabriquées en bois",
+        "descriptionEs": "Construcciones prefabricadas de madera",
+        "eutrCovered": true
+      }
+    ],
+    "excludedCategories": [
+      {
+        "code": "49",
+        "name": "Printed books, newspapers, pictures and other products of the printing industry",
+        "nameFr": "Livres imprimés, journaux, images et produits de l'imprimerie",
+        "nameEs": "Libros impresos, periódicos, imágenes y productos de imprenta",
+        "reason": "Removed from EUDR Annex I scope under Regulation (EU) 2025/2650.",
+        "reasonFr": "Retiré du champ de l'Annexe I du RDUE par le Règlement (UE) 2025/2650.",
+        "reasonEs": "Retirado del ámbito del Anexo I del EUDR por el Reglamento (UE) 2025/2650."
+      },
+      {
+        "code": "RECYCLED",
+        "name": "Recycled wood and recovered paper products",
+        "nameFr": "Bois recyclé et produits en papier récupéré",
+        "nameEs": "Madera reciclada y productos de papel recuperado",
+        "reason": "Excluded under EUDR Recital 40 to encourage recycling.",
+        "reasonFr": "Exclu selon le considérant 40 du RDUE afin d'encourager le recyclage.",
+        "reasonEs": "Excluido según el considerando 40 del EUDR para fomentar el reciclaje."
+      }
+    ]
+  },
+  "citesSpecies": [
+    {
+      "scientificName": "Afzelia bipindensis",
+      "commonNames": ["Doussié", "Afzelia"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 800,
+      "note": "Withdrawal proposal rejected at CITES CoP20; valid CITES export + EU import permits and Non-Detriment Findings (NDF) mandatory. Annotation #17 covers logs, sawnwood, veneer, plywood & HS 4409 only (finished furniture excluded from CITES #17, though still in EUDR)."
+    },
+    {
+      "scientificName": "Pterocarpus soyauxii",
+      "commonNames": ["Padouk", "African Padauk"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 750,
+      "note": "CITES App. II Annotation #17 (logs, sawnwood, veneer, plywood, HS 4409); subject to documented EU import permit delays."
+    },
+    {
+      "scientificName": "Khaya spp.",
+      "commonNames": ["Acajou d'Afrique", "African Mahogany"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 560,
+      "note": "CITES App. II Annotation #17 (African populations: logs, sawnwood, veneer, plywood, HS 4409)."
+    },
+    {
+      "scientificName": "Pericopsis elata",
+      "commonNames": ["Assamela", "Afrormosia"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 700,
+      "note": "CITES App. II Annotation #17 (logs, sawnwood, veneer, plywood, HS 4409)."
+    },
+    {
+      "scientificName": "Guibourtia spp. (G. demeusei, G. pellegriniana, G. tessmannii)",
+      "commonNames": ["Kevazingo", "Bubinga"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 850,
+      "note": "CITES App. II Annotation #15: finished-product exemption is max 10 kg per species per SHIPMENT (not per item)."
+    },
+    {
+      "scientificName": "Dalbergia spp.",
+      "commonNames": ["Palissandre", "Rosewood"],
+      "citesAppendix": "II",
+      "status": "LISTED",
+      "requiresExportAndEuImportPermit": true,
+      "requiresAcnp": true,
+      "densityKgPerM3": 850,
+      "note": "CITES App. II Annotation #15 (max 10 kg per species per SHIPMENT finished-product exemption)."
+    },
+    {
+      "scientificName": "Diospyros crassiflora",
+      "commonNames": ["Ébène d'Afrique", "African Ebony"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 1000,
+      "note": "Mainland African Ebony is NOT CITES-listed (only Madagascar Diospyros spp. are App. II #5); full EUDR Art. 9 + Art. 2(40) still required."
+    },
+    {
+      "scientificName": "Entandrophragma cylindricum",
+      "commonNames": ["Sapelli", "Sapele"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 650,
+      "note": "Flagged at CITES CoP20 for potential future Appendix II listing at CoP21; ATIBT strategic monitoring active."
+    },
+    {
+      "scientificName": "Entandrophragma utile",
+      "commonNames": ["Sipo"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 660
+    },
+    {
+      "scientificName": "Entandrophragma angolense",
+      "commonNames": ["Tiama"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 560
+    },
+    {
+      "scientificName": "Entandrophragma candollei",
+      "commonNames": ["Kosipo"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 680
+    },
+    {
+      "scientificName": "Aucoumea klaineana",
+      "commonNames": ["Okoumé", "Okoume"],
+      "citesAppendix": "NONE",
+      "status": "WATCH_LIST",
+      "requiresExportAndEuImportPermit": false,
+      "requiresAcnp": false,
+      "densityKgPerM3": 440
+    }
+  ],
+  "countryBenchmarking": {
+    "legalBasis": "Commission Implementing Regulation (EU) 2025/1093",
+    "flegtGlobalIssuers": ["ID", "GH"],
+    "tiers": {
+      "LOW_RISK": {
+        "annualCheckRatePercent": 1,
+        "simplifiedDueDiligenceEligible": true,
+        "waivesGeolocationOrLegality": false,
+        "subjectToArt13_2AndArt31Scrutiny": true
+      },
+      "STANDARD_RISK": {
+        "annualCheckRatePercent": 3,
+        "simplifiedDueDiligenceEligible": false,
+        "waivesGeolocationOrLegality": false,
+        "requiresFullRiskAssessmentAndMitigation": true
+      },
+      "HIGH_RISK": {
+        "annualCheckRatePercent": 9,
+        "annualQuantityCheckRatePercent": 9,
+        "simplifiedDueDiligenceEligible": false,
+        "waivesGeolocationOrLegality": false,
+        "requiresEnhancedScrutiny": true
+      }
+    },
+    "countries": {
+      "CM": {
+        "name": "Cameroon",
+        "nameFr": "Cameroun",
+        "nameEs": "Camerún",
+        "iso2": "CM",
+        "riskTier": "STANDARD_RISK",
+        "traceabilitySystem": "SIGIF 2",
+        "traceabilityStatus": "Operational / Mandatory",
+        "requiresPaperToDigitalBridge": false,
+        "vpaSigned": false,
+        "vpaTerminatedDate": "2025-11-30",
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": false,
+        "scbfePhase1Participant": true,
+        "scbfeSupportInstruments": ["Wood Service Parks", "Matching Grants", "SIGIF 2.0 Upgrades"],
+        "pillarEvidenceExamples": {
+          "a": "UFA / Vente de Coupe / Forêt Communautaire title",
+          "b": "MINFOF/MINEPDED ESIA & Environmental Compliance Certificate",
+          "c": "SIGIF 2 AAC Felling Permit, Management Plan & Regeneration Plan",
+          "d": "Cahier des charges & local customary benefit-sharing agreement",
+          "e": "CNPS social security & worker safety records",
+          "f": "Human rights & boundary conflict clearance",
+          "g": "Signed FPIC consultation minutes with local/Indigenous communities",
+          "h": "SIGIF 2 Lettre de voiture, forest tax receipts & customs export declaration"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Titre UFA, Vente de Coupe ou Forêt Communautaire",
+          "b": "EIES approuvée et Certificat de conformité environnementale (MINFOF/MINEPDED)",
+          "c": "Permis d'abattage AAC SIGIF 2, Plan d'aménagement et Plan de régénération",
+          "d": "Cahier des charges et accord de partage des bénéfices avec les riverains",
+          "e": "Immatriculation CNPS, contrats de travail et registre sécurité au travail",
+          "f": "Attestation d'absence de litige foncier ou violation des droits humains",
+          "g": "Procès-verbaux signés de consultation CLIP/FPIC (communautés locales/autochtones)",
+          "h": "Lettre de voiture sécurisée SIGIF 2, quittances fiscales et déclaration douane"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Título UFA, Vente de Coupe o Bosque Comunitario",
+          "b": "EIAS aprobado y Certificado de conformidad ambiental (MINFOF/MINEPDED)",
+          "c": "Permiso de tala AAC SIGIF 2, Plan de ordenación y Plan de regeneración",
+          "d": "Pliego de condiciones y acuerdo de reparto de beneficios con comunidades locales",
+          "e": "Registro CNPS, contratos laborales y actas de seguridad laboral",
+          "f": "Certificado de ausencia de conflictos de tenencia o derechos humanos",
+          "g": "Actas firmadas de consulta CLPI/FPIC con comunidades locales e indígenas",
+          "h": "Carta de porte segura SIGIF 2, recibos fiscales forestales y declaración aduanera"
+        }
+      },
+      "CF": {
+        "name": "Central African Republic",
+        "nameFr": "République centrafricaine (RCA)",
+        "nameEs": "República Centroafricana (RCA)",
+        "iso2": "CF",
+        "riskTier": "LOW_RISK",
+        "traceabilitySystem": "LAS / SGBD",
+        "traceabilityStatus": "Concept / Paper-to-Digital Bridge",
+        "requiresPaperToDigitalBridge": true,
+        "vpaSigned": false,
+        "vpaTerminatedDate": "2025-11-30",
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": false,
+        "scbfePhase1Participant": true,
+        "highScrutinyInPractice": true,
+        "typicalTransitCorridor": "CF->CM->DOUALA",
+        "scbfeSupportInstruments": ["Credit Guarantees (NGIF)", "New Forest Information System", "15 Community Forests"],
+        "pillarEvidenceExamples": {
+          "a": "PEA (Permis d'Exploitation et d'Aménagement) or Community Forest title",
+          "b": "Environmental Impact Assessment approval",
+          "c": "Annual Cutting Permit (AAC), Management Plan & Regeneration Plan",
+          "d": "Customary use & community benefit-sharing protocol",
+          "e": "Employment contracts & CNSS social security receipts",
+          "f": "Conflict-free & human rights compliance attestation",
+          "g": "Signed FPIC records with Indigenous/local communities",
+          "h": "Scanned CAR paper waybill, VPA legality grid proofs & Douala CEMAC transit seals"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Titre PEA (Permis d'Exploitation et d'Aménagement) ou Forêt Communautaire",
+          "b": "Approbation de l'Étude d'Impact Environnemental (EIE)",
+          "c": "Permis annuel de coupe (AAC), Plan d'aménagement et Plan de régénération",
+          "d": "Protocole des droits d'usage coutumiers et partage des retombées locales",
+          "e": "Contrats de travail et quittances de cotisations sociales (CNSS)",
+          "f": "Attestation d'absence de conflit et respect des droits humains",
+          "g": "Procès-verbaux CLIP/FPIC signés avec les communautés locales et autochtones",
+          "h": "Lettre de voiture RCA numérisée, grille APV et visas/scellés CEMAC vers Douala"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Título PEA (Permiso de Explotación y Ordenación) o Bosque Comunitario",
+          "b": "Aprobación del Estudio de Impacto Ambiental (EIA)",
+          "c": "Permiso anual de corta (AAC), Plan de ordenación y Plan de regeneración",
+          "d": "Protocolo de usos consuetudinarios y reparto de beneficios comunitarios",
+          "e": "Contratos laborales y comprobantes de seguridad social (CNSS)",
+          "f": "Certificado de cumplimiento de derechos humanos y ausencia de conflictos",
+          "g": "Actas firmadas de CLPI/FPIC con comunidades locales e indígenas",
+          "h": "Carta de porte RCA digitalizada, matriz AVA y precintos CEMAC hacia Duala"
+        }
+      },
+      "CG": {
+        "name": "Republic of the Congo",
+        "nameFr": "République du Congo",
+        "nameEs": "República del Congo",
+        "iso2": "CG",
+        "riskTier": "LOW_RISK",
+        "traceabilitySystem": "SIVL",
+        "traceabilityStatus": "Developed (17 modules) / Mandatory",
+        "requiresPaperToDigitalBridge": true,
+        "vpaSigned": false,
+        "vpaTerminatedDate": "2025-11-30",
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": false,
+        "scbfePhase1Participant": true,
+        "scbfeSupportInstruments": ["Wood Service Parks", "Wood Exchange Centers", "Matching Grants", "SIVL Deployment"],
+        "pillarEvidenceExamples": {
+          "a": "UFA Convention or Série de Développement Communautaire (Forestry Code 2020)",
+          "b": "Environmental compliance certificate",
+          "c": "SIVL harvest permit, Forest Management Plan & Regeneration Plan",
+          "d": "Cahier des charges & customary user rights record",
+          "e": "CNSS & labor inspection compliance",
+          "f": "Human rights & tenure dispute clearance",
+          "g": "Signed FPIC consultation minutes (Indigenous Peoples Law 5-2011)",
+          "h": "SIVL transport waybills, forestry tax receipts & Pointe-Noire customs docs"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Convention UFA ou Série de Développement Communautaire (Code forestier 2020)",
+          "b": "Certificat de conformité environnementale",
+          "c": "Permis de coupe SIVL, Plan d'aménagement et Plan de régénération",
+          "d": "Cahier des charges et registre des droits d'usage coutumiers",
+          "e": "Attestations CNSS et procès-verbaux de l'inspection du travail",
+          "f": "Attestation d'absence de litige foncier et respect des droits humains",
+          "g": "Procès-verbaux CLIP/FPIC signés (Loi 5-2011 sur les peuples autochtones)",
+          "h": "Bordereaux de transport SIVL, quittances fiscales et douane Pointe-Noire"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Convenio UFA o Serie de Desarrollo Comunitario (Código Forestal 2020)",
+          "b": "Certificado de conformidad ambiental",
+          "c": "Permiso de corta SIVL, Plan de ordenación y Plan de regeneración",
+          "d": "Pliego de condiciones y registro de derechos consuetudinarios",
+          "e": "Certificados CNSS e inspección laboral",
+          "f": "Certificado de ausencia de disputas de tierras y derechos humanos",
+          "g": "Actas firmadas de consulta CLPI/FPIC (Ley 5-2011 de Pueblos Indígenas)",
+          "h": "Guías de transporte SIVL, recibos fiscales y aduana de Pointe-Noire"
+        }
+      },
+      "GA": {
+        "name": "Gabon",
+        "nameFr": "Gabon",
+        "nameEs": "Gabón",
+        "iso2": "GA",
+        "riskTier": "LOW_RISK",
+        "traceabilitySystem": "STMINEF / Tracer Nkok",
+        "traceabilityStatus": "Piloted / Mandatory (Nkok SEZ)",
+        "requiresPaperToDigitalBridge": false,
+        "vpaSigned": false,
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": true,
+        "scbfePhase1Participant": false,
+        "scbfePhasePlanned": "Phase 2",
+        "pillarEvidenceExamples": {
+          "a": "CFAD (Concession Forestière sous Aménagement Durable) or PFA title",
+          "b": "Approved ESIA & environmental clearance",
+          "c": "STMINEF / Tracer Nkok felling permit & regeneration plan",
+          "d": "Local community benefit-sharing contract (cahier des charges)",
+          "e": "CNSS & occupational safety records",
+          "f": "Human rights compliance verification",
+          "g": "Signed FPIC consultation minutes",
+          "h": "STMINEF transport waybill, tax receipts & Owendo/Nkok customs docs"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Titre CFAD (Concession Forestière sous Aménagement Durable) ou PFA",
+          "b": "Étude d'Impact Environnemental (EIE) approuvée",
+          "c": "Permis d'abattage STMINEF / Tracer Nkok et Plan de régénération",
+          "d": "Cahier des charges contractuel avec les communautés riveraines",
+          "e": "Dossiers CNSS et registres d'hygiène et sécurité au travail",
+          "f": "Vérification de conformité aux droits humains",
+          "g": "Procès-verbaux de consultation CLIP/FPIC signés",
+          "h": "Feuille de route STMINEF, quittances fiscales et douane Owendo/Nkok"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Título CFAD (Concesión Forestal bajo Ordenación Sostenible) o PFA",
+          "b": "Estudio de Impacto Ambiental (EIA) aprobado",
+          "c": "Permiso de tala STMINEF / Tracer Nkok y Plan de regeneración",
+          "d": "Contrato de reparto de beneficios comunitarios (pliego de condiciones)",
+          "e": "Registros CNSS y seguridad e higiene laboral",
+          "f": "Verificación de cumplimiento en derechos humanos",
+          "g": "Actas firmadas de consulta CLPI/FPIC",
+          "h": "Hoja de ruta STMINEF, recibos fiscales y aduana de Owendo/Nkok"
+        }
+      },
+      "CD": {
+        "name": "Democratic Republic of the Congo",
+        "nameFr": "République démocratique du Congo (RDC)",
+        "nameEs": "República Democrática del Congo (RDC)",
+        "iso2": "CD",
+        "riskTier": "STANDARD_RISK",
+        "traceabilitySystem": "SIGEF / TRABOIS",
+        "traceabilityStatus": "Pilot (one province) / Mandatory",
+        "requiresPaperToDigitalBridge": true,
+        "vpaSigned": false,
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": false,
+        "scbfePhase1Participant": false,
+        "scbfePhasePlanned": "Phase 3",
+        "pillarEvidenceExamples": {
+          "a": "Contrat de Concession Forestière or CFCL (Community Forest) title",
+          "b": "Environmental & Social Management Plan approval",
+          "c": "SIGEF/paper Coupe Annuelle permit & regeneration plan",
+          "d": "Cahier des charges social clause agreement",
+          "e": "Worker contracts & CNSS social contributions",
+          "f": "Human rights & community land-conflict clearance",
+          "g": "Signed FPIC consultation records",
+          "h": "Paper waybills, stumpage/export tax receipts & third-party audit proofs"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Contrat de Concession Forestière ou titre CFCL (Forêt Communautaire)",
+          "b": "Plan de Gestion Environnementale et Sociale (PGES) approuvé",
+          "c": "Permis de Coupe Annuelle (SIGEF/papier) et Plan de régénération",
+          "d": "Cahier des charges et clause sociale avec les communautés locales",
+          "e": "Contrats de travail et cotisations sociales CNSS",
+          "f": "Attestation d'absence de conflit foncier et respect des droits humains",
+          "g": "Procès-verbaux signés de consultation CLIP/FPIC",
+          "h": "Lettres de voiture papier, taxes forestières/export et rapports d'audit tiers"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Contrato de Concesión Forestal o título CFCL (Bosque Comunitario)",
+          "b": "Plan de Gestión Ambiental y Social (PGAS) aprobado",
+          "c": "Permiso de Corta Anual (SIGEF/papel) y Plan de regeneración",
+          "d": "Pliego de condiciones y cláusula social con comunidades locales",
+          "e": "Contratos laborales y aportes sociales INSS/CNSS",
+          "f": "Certificado de ausencia de conflictos de tierras y derechos humanos",
+          "g": "Actas firmadas de consulta CLPI/FPIC",
+          "h": "Cartas de porte en papel, tasas forestales/exportación e informes de auditoría"
+        }
+      },
+      "GQ": {
+        "name": "Equatorial Guinea",
+        "nameFr": "Guinée équatoriale",
+        "nameEs": "Guinea Ecuatorial",
+        "iso2": "GQ",
+        "riskTier": "STANDARD_RISK",
+        "traceabilitySystem": "Paper-based",
+        "traceabilityStatus": "Paper-based / Mandatory",
+        "requiresPaperToDigitalBridge": true,
+        "vpaSigned": false,
+        "issuesFlegtLicenses": false,
+        "roundLogExportBanActive": false,
+        "scbfePhase1Participant": false,
+        "pillarEvidenceExamples": {
+          "a": "Forest concession / land-use authorization",
+          "b": "Environmental clearance certificate",
+          "c": "Paper forest inventory, harvest permit & regeneration plan",
+          "d": "Community customary rights documentation",
+          "e": "Labor contracts & INSESO social security records",
+          "f": "Human rights compliance attestation",
+          "g": "Signed FPIC consultation records",
+          "h": "Scanned monthly paper tracking, tax receipts & Bata/Malabo port export docs"
+        },
+        "pillarEvidenceExamplesFr": {
+          "a": "Concession forestière ou autorisation d'usage des terres",
+          "b": "Certificat de conformité environnementale",
+          "c": "Inventaire forestier, permis de coupe papier et Plan de régénération",
+          "d": "Documentation des droits coutumiers des communautés",
+          "e": "Contrats de travail et attestations de sécurité sociale",
+          "f": "Attestation de respect des droits humains",
+          "g": "Procès-verbaux de consultation CLIP/FPIC signés",
+          "h": "Registres mensuels papier numérisés, taxes et documents port Bata/Malabo"
+        },
+        "pillarEvidenceExamplesEs": {
+          "a": "Concesión forestal o autorización de aprovechamiento de tierras",
+          "b": "Certificado de conformidad ambiental",
+          "c": "Inventario forestal, permiso de corta en papel y Plan de regeneración",
+          "d": "Documentación de derechos consuetudinarios de las comunidades",
+          "e": "Contratos laborales y justificantes de seguridad social (INSESO)",
+          "f": "Certificado de cumplimiento en derechos humanos",
+          "g": "Actas firmadas de consulta CLPI/FPIC",
+          "h": "Registros mensuales digitalizados, tasas y documentos puerto Bata/Malabo"
+        }
+      }
+    },
+    "highRiskExamplesForContext": ["BY", "MM", "KP", "RU"]
+  },
+  "legalityPillarsArticle2_40": [
+    { "id": "a", "key": "land_use_rights", "label": "Land use rights and tenure", "labelFr": "Droits d'utilisation des terres et foncier", "labelEs": "Derechos de uso del suelo y tenencia" },
+    { "id": "b", "key": "environmental_protection", "label": "Environmental protection", "labelFr": "Protection de l'environnement", "labelEs": "Protección del medio ambiente" },
+    { "id": "c", "key": "forest_management", "label": "Forest-related rules, including forest management and biodiversity conservation, where directly related to wood harvesting", "labelFr": "Règles liées aux forêts, y compris l'aménagement forestier et la conservation de la biodiversité, lorsqu'elles sont directement liées à la récolte du bois", "labelEs": "Normas forestales, incluida la ordenación forestal y la conservación de la biodiversidad, cuando estén directamente relacionadas con el aprovechamiento de madera" },
+    { "id": "d", "key": "third_party_rights", "label": "Third parties' rights", "labelFr": "Droits des tiers et droits coutumiers", "labelEs": "Derechos de terceros y derechos consuetudinarios" },
+    { "id": "e", "key": "labour_rights", "label": "Labour rights", "labelFr": "Droits du travail", "labelEs": "Derechos laborales" },
+    { "id": "f", "key": "human_rights", "label": "Human rights protected under international law", "labelFr": "Droits humains protégés en droit international", "labelEs": "Derechos humanos protegidos por el derecho internacional" },
+    { "id": "g", "key": "fpic_undrip", "label": "Free, Prior and Informed Consent (FPIC) / UNDRIP", "labelFr": "Consentement libre, informé et préalable (CLIP/FPIC) / DNUDPA", "labelEs": "Consentimiento libre, previo e informado (CLPI/FPIC) / DNUDPI" },
+    { "id": "h", "key": "tax_customs_anticorruption", "label": "Tax, anti-corruption, trade and customs regulations (including CITES)", "labelFr": "Fiscalité, lutte contre la corruption, commerce et douanes (incl. CITES)", "labelEs": "Fiscalidad, anticorrupción, comercio y aduanas (incl. CITES)" }
+  ],
+  "supplyChainRoles": {
+    "mspoFourCumulativeCriteria": [
+      "Natural person or micro/small undertaking under Directive 2013/34/EU",
+      "Established in a Low-Risk country",
+      "Directly placing goods on the EU market or exporting them",
+      "Placing own self-produced (self-harvested) commodities"
+    ],
+    "authoritativeRepMustBeEuEstablished": true,
+    "businessModels": {
+      "non_eu_exporter_fob_cif": {
+        "statutoryRole": "NO_DIRECT_EUDR_DUTY",
+        "mustSubmitDDS": false,
+        "eligibleForSD": false,
+        "requiresTracesAccount": false,
+        "requiresEori": false,
+        "mustCollectDdsRef": false,
+        "retentionYears": 5
+      },
+      "non_eu_exporter_ddp": {
+        "statutoryRole": "UPSTREAM_OPERATOR",
+        "mustSubmitDDS": true,
+        "eligibleForSD": false,
+        "requiresTracesAccount": true,
+        "requiresEori": true,
+        "mustCollectDdsRef": false,
+        "retentionYears": 5,
+        "art7DualOperatorNote": true
+      },
+      "sawmill_domestic": {
+        "statutoryRole": "NO_DIRECT_EUDR_DUTY",
+        "mustSubmitDDS": false,
+        "eligibleForSD": false,
+        "requiresTracesAccount": false,
+        "requiresEori": false,
+        "mustCollectDdsRef": false,
+        "retentionYears": 5
+      },
+      "eu_importer_sme": {
+        "statutoryRole": "UPSTREAM_OPERATOR",
+        "mustSubmitDDS": true,
+        "eligibleForSD": false,
+        "requiresTracesAccount": true,
+        "requiresEori": true,
+        "mustCollectDdsRef": false,
+        "retentionYears": 5
+      },
+      "third_country_reexporter": {
+        "statutoryRole": "UPSTREAM_OPERATOR",
+        "mustSubmitDDS": true,
+        "eligibleForSD": false,
+        "requiresTracesAccount": true,
+        "requiresEori": true,
+        "mustCollectDdsRef": false,
+        "retentionYears": 5,
+        "thirdCountryWarning": true
+      },
+      "eu_downstream_sme": {
+        "statutoryRole": "DOWNSTREAM_OPERATOR",
+        "mustSubmitDDS": false,
+        "eligibleForSD": false,
+        "requiresTracesAccount": false,
+        "requiresEori": false,
+        "mustCollectDdsRef": true,
+        "retentionYears": 5
+      }
+    }
+  },
+  "geolocationRules": {
+    "crs": "EPSG:4326",
+    "datum": "WGS84",
+    "coordinateDecimalPlaces": 6,
+    "pointThresholdHectares": 4.0,
+    "minimumAreaHectares": 0.1,
+    "minAreaProvidedWoodHa": 0.0001,
+    "defaultPointAreaIfOmittedHectares": 4.0,
+    "maxDdsPayloadMegabytes": 25,
+    "maxProducersPerCommodity": 1000,
+    "maxProductionPlacesPerDds": 10000,
+    "maxProducerNameLength": 500,
+    "allowedGeometryTypes": ["Point", "MultiPoint", "Polygon", "MultiPolygon", "GeometryCollection"],
+    "disallowedGeometryTypes": ["LineString", "MultiLineString"],
+    "polygonTopologyRules": {
+      "mustBeClosed": true,
+      "noSelfIntersections": true,
+      "noInternalHoles": true
+    },
+    "acceptedOptionalProperties": ["ProductionPlace", "ProducerName", "ProducerCountry", "Area"],
+    "euObservatory": {
+      "resolutionMeters": 10,
+      "gfc2020AccuracyPct": 92,
+      "generalAccuracyPct": 85,
+      "legallyBinding": false,
+      "mandatory": false
+    }
+  },
+  "chainOfCustodyRules": {
+    "massBalanceAllowed": false,
+    "physicalSegregationRequired": true,
+    "declarationInExcessRule": "If even one declared plot in a mixed/batched lot is non-compliant, the entire declared shipment is non-compliant.",
+    "fifoDeclarationCapacityPercent": 200,
+    "thirdCountryProcessingPreservesOrigin": true,
+    "transitCorridorArt13_1AntiCircumvention": true,
+    "sawnwoodYieldBand": { "min": 0.35, "typical": 0.42, "max": 0.48 },
+    "faoMeasurementTolerancePercent": 15,
+    "cameroonOrder00135": {
+      "totalCheckpoints": 19,
+      "exclusiveCemacTransitCheckpoints": 5
+    }
+  },
+  "enforcementAndMitigation": {
+    "nvwaDryRunBenchmark": {
+      "totalAudited": 20,
+      "submittedDds": 12,
+      "sufficientArt9": 7,
+      "ranArt10": 14,
+      "sufficientArt10": 3,
+      "sufficientArt11": 5,
+      "fullyCompliant": 4
+    },
+    "customsSuspensionWorkingDays": 3,
+    "customsSuspensionPerishableHours": 72,
+    "minMaxFinePercentEuTurnoverFloor": 4,
+    "publicProcurementExclusionMaxMonths": 12,
+    "mandatoryRetentionYears": 5
+  },
+  "dataPackSchema": {
+    "folders": [
+      "01_Geolocation_GeoJSON",
+      "02_Legality_8_Pillars",
+      "03_CoC_Volume_and_Transit",
+      "04_CITES_and_Mitigation",
+      "05_Certification_Supporting"
+    ],
+    "lowBandwidthTargetPdfMb": 2,
+    "maxGeoJsonMb": 25
+  },
+  "tracesNtRules": {
+    "productionPortalUrl": "https://eudr.webcloud.ec.europa.eu/tracesnt/",
+    "acceptancePortalUrl": "https://acceptance.eudr.webcloud.ec.europa.eu/tracesnt/",
+    "nonEuDdpOperatorRequiresEori": true,
+    "nonEuExporterCanFileSimplifiedDeclaration": false,
+    "internalReferenceNoSpaces": true,
+    "internalReferenceMaxCharsV3": 35,
+    "maxSimultaneousDrafts": 50,
+    "euLoginPasswordLinkMinutes": 90,
+    "sms2faAccepted": false,
+    "requiresPersonalEmail": true,
+    "geoLocationConfidentialDefaultRecommended": true,
+    "editOrWithdrawWindowHours": 72,
+    "autoArchiveMonths": 6,
+    "mandatoryArchiveRetentionYears": 5,
+    "multiBatchMaxDurationMonths": 12,
+    "domesticMassDeviationMaxPct": 25,
+    "maxGroupedDeclarationsUi": 1000,
+    "maxGroupedDeclarationsApiV3": 2000,
+    "quantityFields": ["netWeight", "supplementaryUnit"],
+    "deprecatedQuantityFields": ["volume"],
+    "groupingStatusLock": "GROUPED",
+    "groupingDoesNotAutoReconcileQuantities": true,
+    "groupingAmendErrorCode": "EUDR-GROUPING-NOT-ALLOWED-ON-AMEND"
+  },
+  "scbfeFinancingAndSupport": {
+    "mpaTotalUsdMillions": 1020,
+    "phase1TotalUsdMillions": 394.83,
+    "instruments": [
+      {
+        "id": "CAR_NGIF_PCG_WOOD",
+        "countryIso2": "CF",
+        "type": "CREDIT_GUARANTEE",
+        "name": "CAR Partial Credit Guarantee (NGIF Wood Transformation Window)",
+        "nameFr": "Garantie partielle de crédit RCA (Guichet bois NGIF)",
+        "nameEs": "Garantía Parcial de Crédito RCA (Ventanilla Madera NGIF)",
+        "envelopeUsdMillions": 3.0,
+        "totalCarGuaranteeUsdMillions": 6.0,
+        "coverageStandardPct": 60,
+        "coverageWomenYouthPct": 70,
+        "riskFeeRangePct": "2.0-2.5",
+        "commitmentFeePct": 0,
+        "stopLossCapPct": 12,
+        "preconditions": ["Legal establishment", "ESMS & wood legality compliance", "Energy-efficient equipment"],
+        "preconditionsFr": ["Existence légale enregistrée", "Conformité SGES & légalité bois", "Équipements écoénergétiques"],
+        "preconditionsEs": ["Constitución legal registrada", "Cumplimiento SGAS y legalidad maderera", "Equipos energéticamente eficientes"]
+      },
+      {
+        "id": "CM_MATCHING_GRANT",
+        "countryIso2": "CM",
+        "type": "MATCHING_GRANT",
+        "name": "Cameroon SME Matching Grants (Subcomponent 3.2b)",
+        "nameFr": "Subventions à coûts partagés PME Cameroun (Sous-composante 3.2b)",
+        "nameEs": "Subvenciones de cofinanciación PYMES Camerún (Subcomponente 3.2b)",
+        "envelopeUsdMillions": 8.0,
+        "pcmMobilizedUsdMillions": 4.0,
+        "matchingRatioPct": 50,
+        "preconditions": ["Competitive business plan", "Wood legality verification system", "Secured matching financing"],
+        "preconditionsFr": ["Plan d'affaires compétitif", "Système de vérification légale du bois", "Cofinancement privé sécurisé"],
+        "preconditionsEs": ["Plan de negocio competitivo", "Sistema de verificación legal de madera", "Cofinanciación privado asegurado"]
+      },
+      {
+        "id": "CM_WOOD_SERVICE_PARKS",
+        "countryIso2": "CM",
+        "type": "WOOD_SERVICE_PARK",
+        "name": "Cameroon SME Wood Service Parks (2-3 Parks)",
+        "nameFr": "Parcs de services bois PME Cameroun (2-3 parcs)",
+        "nameEs": "Parques de Servicios Madereros PYMES Camerún (2-3 parques)",
+        "envelopeUsdMillions": 24.0,
+        "services": ["Shared drying kilns", "Biogas/biomass backup power", "Legal timber storage", "One-Stop Compliance Shop"],
+        "servicesFr": ["Séchoirs collectifs", "Énergie biomasse/biogaz de secours", "Stockage bois légal", "Guichet unique conformité"],
+        "servicesEs": ["Secaderos compartidos", "Energía de respaldo biomasa/biogás", "Almacén de madera legal", "Ventanilla única de cumplimiento"]
+      },
+      {
+        "id": "CG_MATCHING_GRANT",
+        "countryIso2": "CG",
+        "type": "MATCHING_GRANT",
+        "name": "Republic of Congo SME Matching Grants (Subcomponent 3.2b)",
+        "nameFr": "Subventions à coûts partagés PME Congo (Sous-composante 3.2b)",
+        "nameEs": "Subvenciones de cofinanciación PYMES Congo (Subcomponente 3.2b)",
+        "envelopeUsdMillions": 4.0,
+        "pcmMobilizedUsdMillions": 2.0,
+        "matchingRatioPct": 50,
+        "preconditions": ["Competitive business plan", "Wood legality verification system", "Secured matching financing"],
+        "preconditionsFr": ["Plan d'affaires compétitif", "Système de vérification légale du bois", "Cofinancement privé sécurisé"],
+        "preconditionsEs": ["Plan de negocio competitivo", "Sistema de verificación legal de madera", "Cofinanciación privado asegurado"]
+      },
+      {
+        "id": "CG_WOOD_SERVICE_PARKS",
+        "countryIso2": "CG",
+        "type": "WOOD_SERVICE_PARK",
+        "name": "Republic of Congo SME Wood Service Parks",
+        "nameFr": "Parcs de services bois PME Congo",
+        "nameEs": "Parques de Servicios Madereros PYMES Congo",
+        "envelopeUsdMillions": 18.75,
+        "services": ["Shared drying kilns", "Legal timber storage", "One-Stop Shop for permits & certification"],
+        "servicesFr": ["Séchoirs collectifs", "Stockage de bois légal", "Guichet unique permis & certification"],
+        "servicesEs": ["Secaderos compartidos", "Almacén de madera legal", "Ventanilla única de permisos y certificación"]
+      },
+      {
+        "id": "CG_WOOD_EXCHANGE_CENTER",
+        "countryIso2": "CG",
+        "type": "WOOD_EXCHANGE_CENTER",
+        "name": "Republic of Congo Wood Exchange Centers",
+        "nameFr": "Centres d'échange de bois (Congo)",
+        "nameEs": "Centros de Intercambio de Madera (Congo)",
+        "envelopeUsdMillions": 4.0,
+        "services": ["Verified legal log supply hub", "Primary/secondary local wood matching"],
+        "servicesFr": ["Hub d'approvisionnement en grumes légales", "Mise en relation 1re/2e transformation"],
+        "servicesEs": ["Centro de suministro de trozas legales", "Conexión transformación primaria/secundaria"]
+      }
+    ],
+    "historicalCertificationPremiumPct": "0-10"
+  },
+  "certificationSchemes": [
+    {
+      "id": "FSC",
+      "name": "FSC (Forest Stewardship Council) & FSC Trace",
+      "greenLane": false,
+      "replacesGeojson": false,
+      "requiresThirdPartyAudit": true,
+      "prefillPillars": ["b", "c", "d", "e", "f", "g"],
+      "prefillCoc": true
+    },
+    {
+      "id": "PEFC_PAFC",
+      "name": "PEFC / PAFC Congo Basin",
+      "greenLane": false,
+      "replacesGeojson": false,
+      "requiresThirdPartyAudit": true,
+      "prefillPillars": ["b", "c", "d", "e", "g"],
+      "prefillCoc": true
+    },
+    {
+      "id": "OLB",
+      "name": "OLB (Origine et Légalité des Bois — Bureau Veritas)",
+      "greenLane": false,
+      "replacesGeojson": false,
+      "requiresThirdPartyAudit": true,
+      "prefillPillars": ["a", "c", "e", "h"],
+      "prefillCoc": true
+    },
+    {
+      "id": "TLV",
+      "name": "TLV (Timber Legality Verification — Control Union)",
+      "greenLane": false,
+      "replacesGeojson": false,
+      "requiresThirdPartyAudit": true,
+      "prefillPillars": ["a", "c", "h"],
+      "prefillCoc": true
+    },
+    {
+      "id": "PBN",
+      "name": "PBN (Preferred by Nature LegalSource)",
+      "greenLane": false,
+      "replacesGeojson": false,
+      "requiresThirdPartyAudit": true,
+      "prefillPillars": ["a", "c", "g", "h"],
+      "prefillCoc": true
+    }
+  ],
+  "spacedRetrievalConfig": {
+    "intervalsDays": [1, 3, 14, 30],
+    "confidenceScale": ["Guessing", "Somewhat sure", "Very sure"],
+    "highConfidenceErrorQueuesRefresher": true
+  }
+}

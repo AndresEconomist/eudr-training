@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0.0",
+  "drills": [
+    {
+      "drillId": "DRILL_M1_DEGRADATION",
+      "moduleId": 1,
+      "topicFr": "Dégradation post-2020",
+      "topicEn": "Post-2020 Degradation",
+      "topicEs": "Degradación post-2020",
+      "sourceRef": "EUDR Regulation Art. 2(7), Art. 3(a)",
+      "promptEn": "A sawmill sources timber from a naturally regenerating forest in Cameroon that was cleared and replanted as a monoculture plantation in 2022 with full national permits. Can you export it to the EU?",
+      "promptFr": "Une scierie s'approvisionne dans une forêt naturellement régénérée au Cameroun, coupée et replantée en monoculture en 2022 avec tous les permis nationaux. Pouvez-vous l'exporter vers l'UE ?",
+      "promptEs": "Un aserradero obtiene madera de un bosque regenerado naturalmente en Camerún que fue talado y replantado como monocultivo en 2022 con todos los permisos nacionales. ¿Puede exportarla a la UE?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — it has valid national permits and was replanted as forest.",
+          "labelFr": "Oui — elle dispose de permis nationaux valides et a été replantée.",
+          "labelEs": "Sí — cuenta con permisos nacionales válidos y fue replantado.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — reject the batch. Converting naturally regenerating forest to plantation after {{cutoff}} is forest degradation.",
+          "labelFr": "Non — rejeter le lot. Convertir une forêt naturellement régénérée en plantation après le {{cutoff}} constitue une dégradation des forêts.",
+          "labelEs": "No — rechace el lote. Convertir un bosque regenerado naturalmente en plantación tras el {{cutoff}} es degradación forestal.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Under Art. 2(7) and Art. 3(a), converting primary or naturally regenerating forest into plantation forest after {{cutoff}} is non-compliant wood degradation regardless of national legality.",
+      "feedbackCorrectFr": "Exact. Selon les art. 2(7) et 3(a), convertir une forêt primaire ou naturellement régénérée en plantation après le {{cutoff}} est une dégradation forestière non conforme, même avec un permis national.",
+      "feedbackCorrectEs": "Correcto. Según los arts. 2(7) y 3(a), convertir un bosque primario o regenerado naturalmente en plantación después del {{cutoff}} constituye degradación forestal no conforme, sin importar la legalidad local.",
+      "feedbackTrapEn": "Trap: 'Legal under national law = EUDR compliant.' Deforestation-free/degradation-free (Art. 3(a)) and legality (Art. 3(b)) are two separate mandatory tests.",
+      "feedbackTrapFr": "Piège : « Légal localement = conforme RDUE ». L'absence de déforestation/dégradation (art. 3(a)) et la légalité (art. 3(b)) sont deux tests cumulatifs distincts.",
+      "feedbackTrapEs": "Trampa: 'Legal localmente = conforme EUDR'. Cero deforestación/degradación (art. 3(a)) y legalidad (art. 3(b)) son dos requisitos acumulativos distintos."
+    },
+    {
+      "drillId": "DRILL_M2_EUTR_DEADLINE",
+      "moduleId": 2,
+      "topicFr": "Échéance bois 2026",
+      "topicEn": "2026 Timber Deadline",
+      "topicEs": "Plazo madera 2026",
+      "sourceRef": "Reg. (EU) 2025/2650 Art. 38(3) & Art. 37; FAQ 8.1",
+      "promptEn": "A micro-sized Congo Basin exporter (8 staff) selling sawnwood (HS 4407) tells its EU buyer they are exempt from EUDR until {{deadline_non_eutr}}. Is that true?",
+      "promptFr": "Un micro-exportateur du Bassin du Congo (8 employés) vendant du bois scié (SH 4407) affirme à son acheteur UE être exempté jusqu'au {{deadline_non_eutr}}. Est-ce vrai ?",
+      "promptEs": "Un microexportador de la Cuenca del Congo (8 empleados) que vende madera aserrada (SA 4407) dice a su comprador de la UE que está exento hasta el {{deadline_non_eutr}}. ¿Es cierto?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — all micro and small enterprises get the June 2027 deferral.",
+          "labelFr": "Oui — toutes les micro et petites entreprises bénéficient du report à juin 2027.",
+          "labelEs": "Sí — todas las micro y pequeñas empresas tienen prórroga hasta junio de 2027.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — sawnwood (HS 4407) was already covered by EUTR, so {{deadline_eutr}} applies with no SME grace period.",
+          "labelFr": "Non — le bois scié (SH 4407) était déjà couvert par le RBUE : l'échéance du {{deadline_eutr}} s'applique sans délai de grâce PME.",
+          "labelEs": "No — la madera aserrada (SA 4407) ya estaba cubierta por el EUTR; aplica el {{deadline_eutr}} sin prórroga PYME.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Under Regulation (EU) 2025/2650, products already covered by the former EUTR Annex (like HS 4407 sawnwood) receive NO SME deferral beyond {{deadline_eutr}}.",
+      "feedbackCorrectFr": "Exact. Selon le règlement (UE) 2025/2650, les produits déjà couverts par l'ancien RBUE (comme le SH 4407) n'ont AUCUN report PME au-delà du {{deadline_eutr}}.",
+      "feedbackCorrectEs": "Correcto. Bajo el Reglamento (UE) 2025/2650, los productos ya cubiertos por el antiguo EUTR (como SA 4407) NO tienen prórroga PYME más allá del {{deadline_eutr}}.",
+      "feedbackTrapEn": "Trap: 'All micro/small enterprises get until June 2027.' That deferral applies only to non-EUTR products (e.g., HS 4402 charcoal, CN 9401 chairs).",
+      "feedbackTrapFr": "Piège : « Toutes les PME ont jusqu'à juin 2027 ». Ce report ne vise que les produits hors RBUE (ex. charbon SH 4402, chaises NC 9401).",
+      "feedbackTrapEs": "Trampa: 'Todas las PYMES tienen hasta junio de 2027'. Ese aplazamiento solo aplica a productos fuera del EUTR (carbón 4402, sillas 9401)."
+    },
+    {
+      "drillId": "DRILL_M3_SD_EXPORTER",
+      "moduleId": 3,
+      "topicFr": "Rôle exportateur FOB",
+      "topicEn": "FOB Exporter Role",
+      "topicEs": "Rol exportador FOB",
+      "sourceRef": "EUDR FAQ 3.7, 3.21; API Ref v1.2",
+      "promptEn": "An EU importer asks a Gabonese FOB sawnwood exporter (12 staff) to file a one-time Simplified Declaration (SD) in TRACES-NT using a postal address instead of plot polygons. What should you do?",
+      "promptFr": "Un importateur UE demande à un exportateur gabonais FOB de bois scié (12 employés) de déposer une Déclaration Simplifiée (DS) dans TRACES-NT avec une adresse postale. Que faites-vous ?",
+      "promptEs": "Un importador de la UE pide a un exportador FOB de Guinea Ecuatorial o Gabón (12 empleados) presentar una Declaración Simplificada (DS) en TRACES-NT con dirección postal. ¿Qué debe hacer?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Open a TRACES-NT account and file the SD because Gabon is Low Risk.",
+          "labelFr": "Ouvrir un compte TRACES-NT et déposer la DS car le Gabon est à faible risque.",
+          "labelEs": "Abrir una cuenta TRACES-NT y presentar la DS.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "Push back and send the FOB Upstream Data Pack — non-EU FOB exporters have no EORI/TRACES access and cannot file an SD.",
+          "labelFr": "Refuser et envoyer le Data Pack amont FOB — un exportateur FOB hors UE n'a ni EORI ni accès TRACES-NT et ne peut déposer de DS.",
+          "labelEs": "Rechazar y enviar el Paquete de Datos FOB — los exportadores FOB fuera de la UE no tienen EORI ni acceso a TRACES-NT.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Non-EU FOB exporters do not register in TRACES-NT (no EU EORI), and Simplified Declarations apply only to eligible Low-Risk primary producers directly placing self-produced goods on the EU market.",
+      "feedbackCorrectFr": "Exact. Les exportateurs FOB hors UE n'accèdent pas à TRACES-NT (pas d'EORI UE), et la Déclaration Simplifiée est réservée aux MPPO éligibles mettant directement leurs propres produits sur le marché UE.",
+      "feedbackCorrectEs": "Correcto. Los exportadores FOB fuera de la UE no se registran en TRACES-NT (sin EORI) y el comprador de la UE presenta la DDR con su Paquete de Datos FOB.",
+      "feedbackTrapEn": "Trap: 'Low-Risk + small size = Simplified Declaration.' Your EU buyer is the Upstream Operator who files the DDS using your FOB Data Pack.",
+      "feedbackTrapFr": "Piège : « Faible risque + petite taille = Déclaration Simplifiée ». Votre acheteur UE est l'opérateur amont qui dépose la DDR avec votre Data Pack FOB.",
+      "feedbackTrapEs": "Trampa: 'Riesgo bajo + PYME = Declaración Simplificada'. Su comprador europeo es el Operador Aguas Arriba que presenta la DDR."
+    },
+    {
+      "drillId": "DRILL_M4_GEOJSON_4HA",
+      "moduleId": 4,
+      "topicFr": "Seuil GeoJSON ≥ 4 ha",
+      "topicEn": "4 ha Polygon Rule",
+      "topicEs": "Regla polígono ≥ 4 ha",
+      "sourceRef": "EUDR Art. 9(1)(d), Annex II; GeoJSON File Description",
+      "promptEn": "A field team exports a 6.5-hectare harvest plot as a single GPS center-point with 8 decimal places to keep the file small. Will TRACES-NT accept this?",
+      "promptFr": "Une équipe terrain exporte une parcelle de 6,5 hectares sous forme d'un point GPS central à 8 décimales pour alléger le fichier. TRACES-NT l'acceptera-t-il ?",
+      "promptEs": "Un equipo de campo exporta una parcela de 6,5 hectáreas como un solo punto GPS central con 8 decimales para reducir el archivo. ¿Lo aceptará TRACES-NT?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — 8 decimals is even more accurate than 6 decimals.",
+          "labelFr": "Oui — 8 décimales sont encore plus précises que 6.",
+          "labelEs": "Sí — 8 decimales son aún más precisos que 6.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — plots > 4 ha require a closed GeoJSON Polygon (not a Point), in WGS84 with 6 decimal places.",
+          "labelFr": "Non — toute parcelle > 4 ha exige un Polygone GeoJSON fermé (pas un Point), en WGS84 à 6 décimales.",
+          "labelEs": "No — toda parcela > 4 ha exige un Polígono GeoJSON cerrado (no un Punto), en WGS84 con 6 decimales.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Plots > 4 ha must be closed Polygons (<= 4 ha may use Points; circles are banned), with 6 decimal places in WGS84 (EPSG:4326). Excess digits are truncated and can cause invalid rings.",
+      "feedbackCorrectFr": "Exact. Les parcelles > 4 ha exigent un Polygone fermé (<= 4 ha peut utiliser un Point ; cercles interdits) en WGS84 avec 6 décimales (les décimales excédentaires sont tronquées).",
+      "feedbackCorrectEs": "Correcto. Las parcelas > 4 ha requieren un Polígono cerrado (<= 4 ha puede usar Punto; círculos prohibidos) en WGS84 con 6 decimales (los decimales extra se truncan).",
+      "feedbackTrapEn": "Trap: 'Any GPS point works for a single plot.' Single Points are only valid at or below 4 hectares.",
+      "feedbackTrapFr": "Piège : « Un point GPS suffit pour toute parcelle ». Le Point unique n'est autorisé qu'à 4 hectares ou moins.",
+      "feedbackTrapEs": "Trampa: 'Un punto GPS sirve para cualquier parcela'. El Punto único solo es válido con 4 hectáreas o menos."
+    },
+    {
+      "drillId": "DRILL_M5_BATCH_TRANSIT",
+      "moduleId": 5,
+      "topicFr": "Mélange & transit Douala",
+      "topicEn": "Mill Mix & Douala Transit",
+      "topicEs": "Mezcla y tránsito Duala",
+      "sourceRef": "EUDR Art. 13(1); FAQ 1.5, 1.18, 1.28; Cameroon Order 00135",
+      "promptEn": "In a Bangui mill, 80% of Sapelli logs have valid polygons, but 20% lack GPS. Can the manager mix them and ship via Douala under CAR's Low-Risk status?",
+      "promptFr": "Dans une scierie à Bangui, 80 % des grumes de Sapelli ont des polygones valides, mais 20 % n'ont pas de GPS. Peut-on les mélanger et expédier via Douala sous le statut Faible Risque de la RCA ?",
+      "promptEs": "En un aserradero de Bangui, el 80 % de las trozas de Sapelli tiene polígonos válidos, pero el 20 % carece de GPS. ¿Puede mezclarlas y enviarlas por Duala bajo el estatus de Riesgo Bajo de RCA?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — 80% verified + CAR Low-Risk status satisfies simplified due diligence.",
+          "labelFr": "Oui — 80 % vérifiés + statut Faible Risque RCA suffisent.",
+          "labelEs": "Sí — el 80 % verificado más el estatus de Riesgo Bajo es suficiente.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — quarantine the 20%. Mass balance is banned, 1 unverified plot disqualifies the whole batch, and CAR-Douala transit needs seal/checkpoint proof.",
+          "labelFr": "Non — mettez les 20 % en quarantaine. Le bilan massique est interdit, 1 parcelle non vérifiée invalide tout le lot, et le transit RCA-Douala exige des preuves de scellés.",
+          "labelEs": "No — ponga en cuarentena ese 20 %. El balance de masas está prohibido, 1 parcela sin verificar invalida todo el lote y el tránsito RCA-Duala exige pruebas de precintos.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Physical segregation is mandatory (mass balance is banned), declaration-in-excess fails the entire batch if one plot is unverified, and CAR->Cameroon->Douala transit triggers Art. 13(1) anti-circumvention checks.",
+      "feedbackCorrectFr": "Exact. La ségrégation physique est obligatoire (bilan massique interdit), la déclaration en excès invalide tout le lot si une parcelle manque, et le corridor RCA-Douala active les contrôles anti-contournement (art. 13(1)).",
+      "feedbackCorrectEs": "Correcto. La segregación física es obligatoria (prohibido el balance de masas) y el corredor RCA-Duala activa los controles antielusión del art. 13(1).",
+      "feedbackTrapEn": "Trap: 'Majority compliant + Low-Risk CAR is enough.' Mixing 20% unknown wood collapses EU eligibility to 0%.",
+      "feedbackTrapFr": "Piège : « Majorité conforme + RCA Faible Risque suffit ». Mélanger 20 % de bois inconnu fait chuter l'éligibilité UE à 0 %.",
+      "feedbackTrapEs": "Trampa: 'Mayoría conforme + Riesgo Bajo basta'. Mezclar 20 % de madera sin GPS anula el 100 % del lote."
+    },
+    {
+      "drillId": "DRILL_M6_VPA_FLEGT",
+      "moduleId": 6,
+      "topicFr": "Piège APV vs FLEGT",
+      "topicEn": "VPA vs. FLEGT Trap",
+      "topicEs": "Trampa AVA vs FLEGT",
+      "sourceRef": "EUDR Art. 3; Council Decision (EU) 2025/1976; TRAFFIC Traceability Report",
+      "promptEn": "A Hamburg buyer demands a 'FLEGT license' from a Cameroonian or CAR exporter to prove EUDR legality. How should you respond?",
+      "promptFr": "Un acheteur de Hambourg exige une « licence FLEGT » d'un exportateur camerounais ou centrafricain pour prouver la légalité RDUE. Que répondez-vous ?",
+      "promptEs": "Un comprador de Hamburgo exige una 'licencia FLEGT' a un exportador de Camerún o RCA para probar la legalidad EUDR. ¿Cómo debe responder?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Request a FLEGT license from the forestry ministry because Cameroon and CAR signed VPAs.",
+          "labelFr": "Demander une licence FLEGT au ministère car le Cameroun et la RCA ont signé un APV.",
+          "labelEs": "Solicitar una licencia FLEGT al ministerio forestal porque firmaron un AVA.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "Clarify that Cameroon's VPA terminated 30 Nov 2025 and zero Congo Basin countries issue FLEGT licenses (only Indonesia & Ghana do), then send the 8-pillar dossier + GeoJSON.",
+          "labelFr": "Préciser que l'APV du Cameroun a pris fin le 30 nov. 2025 et qu'aucun pays du Bassin du Congo ne délivre de licences FLEGT (seuls l'Indonésie et le Ghana), puis envoyer les 8 piliers + GeoJSON.",
+          "labelEs": "Aclarar que el AVA de Camerún terminó el 30 nov. 2025 y ningún país de la Cuenca del Congo emite licencias FLEGT (solo Indonesia y Ghana), y enviar el dossier de 8 pilares + GeoJSON.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. No Congo Basin country issues FLEGT licenses (only Indonesia and Ghana do). Even a valid FLEGT license covers legality only—never deforestation-free status or plot GeoJSON.",
+      "feedbackCorrectFr": "Exact. Aucun pays du Bassin du Congo ne délivre de licence FLEGT (seuls l'Indonésie et le Ghana le font). Même une licence FLEGT ne couvre que la légalité, jamais le GeoJSON ni la non-déforestation.",
+      "feedbackCorrectEs": "Correcto. Ningún país de la Cuenca del Congo emite licencias FLEGT (solo Indonesia y Ghana). Incluso una licencia FLEGT cubre solo legalidad, nunca el GeoJSON ni la deforestación cero.",
+      "feedbackTrapEn": "Trap: 'VPA country = FLEGT license.' Reuse VPA legality grids, but never promise a FLEGT license.",
+      "feedbackTrapFr": "Piège : « Pays APV = licence FLEGT ». Réutilisez les grilles de légalité APV, mais ne promettez jamais de licence FLEGT.",
+      "feedbackTrapEs": "Trampa: 'País con AVA = licencia FLEGT'. Reutilice las matrices de legalidad AVA, pero nunca prometa una licencia FLEGT."
+    },
+    {
+      "drillId": "DRILL_M7_LOW_RISK_TRAP",
+      "moduleId": 7,
+      "topicFr": "Alerte ONG & Faible Risque",
+      "topicEn": "Art. 31 Low-Risk Trap",
+      "topicEs": "Alerta ONG y Riesgo Bajo",
+      "sourceRef": "EUDR Art. 13(2), Art. 31; FAQ 5.1",
+      "promptEn": "An NGO files a substantiated concern under Article 31 about a CAR timber concession, but the EU importer ignores it citing CAR's Low-Risk classification. Is this safe?",
+      "promptFr": "Une ONG dépose une préoccupation étayée (art. 31) sur une concession en RCA, mais l'importateur UE l'ignore en invoquant le statut Faible Risque de la RCA. Est-ce sûr ?",
+      "promptEs": "Una ONG presenta una preocupación fundada (art. 31) sobre una concesión en RCA, pero el importador de la UE la ignora citando el estatus de Riesgo Bajo. ¿Es seguro?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — Low-Risk countries are permanently exempt from Art. 10–11 risk assessment.",
+          "labelFr": "Oui — les pays à faible risque sont exemptés en permanence des art. 10-11.",
+          "labelEs": "Sí — los países de riesgo bajo están exentos permanentemente de los arts. 10-11.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — under Art. 13(2), Simplified Due Diligence collapses immediately; full Art. 10–11 mitigation is required before market placement.",
+          "labelFr": "Non — selon l'art. 13(2), la diligence simplifiée tombe immédiatement ; l'atténuation complète des art. 10-11 devient obligatoire.",
+          "labelEs": "No — bajo el art. 13(2), la diligencia simplificada cae de inmediato y es obligatoria la mitigación completa (arts. 10-11).",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Under Art. 13(2), any relevant information or Art. 31 substantiated concern suspends Simplified Due Diligence and triggers full Art. 10–11 assessment/mitigation.",
+      "feedbackCorrectFr": "Exact. Selon l'art. 13(2), toute information pertinente ou préoccupation étayée (art. 31) suspend la diligence simplifiée et impose l'évaluation/atténuation complète (art. 10-11).",
+      "feedbackCorrectEs": "Correcto. Según el art. 13(2), cualquier preocupación fundada (art. 31) suspende la diligencia simplificada y activa la evaluación y mitigación completas (arts. 10-11).",
+      "feedbackTrapEn": "Trap: 'Low-Risk = permanent exemption.' Low-Risk still faces 1% checks, Art. 13(1) transit checks, and Art. 31 collapses.",
+      "feedbackTrapFr": "Piège : « Faible risque = exemption permanente ». Le faible risque reste soumis aux contrôles (1 %), à l'art. 13(1) et à l'art. 31.",
+      "feedbackTrapEs": "Trampa: 'Riesgo bajo = exención permanente'. El riesgo bajo sigue sujeto a controles (1 %), tránsito (art. 13(1)) y suspensiones del art. 31."
+    },
+    {
+      "drillId": "DRILL_M8_CONFIDENTIAL",
+      "moduleId": 8,
+      "topicFr": "Data Pack & Confidentialité",
+      "topicEn": "Data Pack Privacy",
+      "topicEs": "Paquete de Datos y Privacidad",
+      "sourceRef": "EUDR FAQ 3.6, 7.7; Operator API Ref v1.2",
+      "promptEn": "A Cameroonian supplier has a 45 MB unindexed concession zip and fears uploading plots to TRACES-NT will reveal supplier secrets to downstream competitors. What is the fix?",
+      "promptFr": "Un fournisseur camerounais possède un zip de concession de 45 Mo non indexé et craint que TRACES-NT n'expose ses secrets commerciaux aux concurrents. Quelle est la solution ?",
+      "promptEs": "Un proveedor tiene un zip de concesión de 45 MB sin indexar y teme que subir las parcelas a TRACES-NT revele secretos comerciales a competidores. ¿Cuál es la solución?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Send the 45 MB concession zip anyway so nothing is missed.",
+          "labelFr": "Envoyer tout le zip de 45 Mo pour ne rien oublier.",
+          "labelEs": "Enviar el zip completo de 45 MB para no omitir nada.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "Extract only actual harvest plots into a <25 MB indexed Data Pack and instruct the EU Operator to set geoLocationConfidential = true.",
+          "labelFr": "N'extraire que les parcelles réellement récoltées dans un Data Pack indexé <25 Mo et demander à l'opérateur UE d'activer geoLocationConfidential = true.",
+          "labelEs": "Extraer solo las parcelas cosechadas en un Paquete de Datos <25 MB y pedir al operador UE activar geoLocationConfidential = true.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Keep GeoJSON <= 25 MB (harvest plots only) inside the 5-folder pack, and request geoLocationConfidential = true so downstream actors cannot view raw coordinates.",
+      "feedbackCorrectFr": "Exact. Limitez le GeoJSON à <= 25 Mo (parcelles récoltées uniquement) dans le Data Pack à 5 dossiers, et demandez geoLocationConfidential = true pour masquer les coordonnées en aval.",
+      "feedbackCorrectEs": "Correcto. Mantenga el GeoJSON <= 25 MB (solo parcelas cosechadas) en la estructura de 5 carpetas y solicite geoLocationConfidential = true para ocultar las coordenadas aguas abajo.",
+      "feedbackTrapEn": "Trap: 'Upload full 45 MB concession.' That breaches the 25 MB TRACES-NT cap and triggers declaration-in-excess risk.",
+      "feedbackTrapFr": "Piège : « Envoyer toute la concession de 45 Mo ». Cela dépasse le plafond de 25 Mo et crée un risque de déclaration en excès.",
+      "feedbackTrapEs": "Trampa: 'Subir toda la concesión de 45 MB'. Supera el límite de 25 MB de TRACES-NT y genera riesgo de declaración en exceso."
+    },
+    {
+      "drillId": "DRILL_M9_GROUPED_LOCK",
+      "moduleId": 9,
+      "topicFr": "Verrou DDR groupée",
+      "topicEn": "Grouped DDS Lock",
+      "topicEs": "Bloqueo DDR agrupada",
+      "sourceRef": "Operator API Ref v1.2 §4.1.2-4.1.3; UserGuide Sec. 7",
+      "promptEn": "An EU Operator groups three AVAILABLE DDS statements into a Group Head, then spots a typo in Member DDS #2 and tries to withdraw Member DDS #2 within 72h. What happens?",
+      "promptFr": "Un opérateur UE regroupe trois DDR AVAILABLE sous une déclaration de groupe, puis repère une erreur dans la DDR membre #2 et tente de la retirer sous 72h. Que se passe-t-il ?",
+      "promptEs": "Un operador UE agrupa tres declaraciones DDR AVAILABLE bajo una declaración principal (Group Head), detecta un error en la DDR miembro #2 e intenta retirarla antes de 72h. ¿Qué ocurre?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "It succeeds because 72 hours have not passed.",
+          "labelFr": "Cela réussit car le délai de 72 heures n'est pas écoulé.",
+          "labelEs": "Tiene éxito porque aún no han pasado 72 horas.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "Blocked — member statements transition to GROUPED status and cannot be individually amended or withdrawn while the Group Head is active.",
+          "labelFr": "Bloqué — les déclarations membres passent au statut GROUPED et ne peuvent être modifiées ou retirées individuellement.",
+          "labelEs": "Bloqueado — las declaraciones miembro pasan a estado GROUPED y no pueden modificarse ni retirarse por separado.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Once grouped, member DDS statements lock to GROUPED status and cannot be amended, withdrawn, or used alone at customs (EUDR-GROUPING-NOT-ALLOWED-ON-AMEND).",
+      "feedbackCorrectFr": "Exact. Une fois regroupées, les DDR membres passent au statut GROUPED et deviennent immuables individuellement.",
+      "feedbackCorrectEs": "Correcto. Una vez agrupadas, las declaraciones miembro quedan bloqueadas en estado GROUPED y no pueden editarse ni retirarse individualmente.",
+      "feedbackTrapEn": "Trap: '72-hour window overrides grouping.' Grouping locks member statements immediately.",
+      "feedbackTrapFr": "Piège : « Le délai de 72h prime sur le regroupement ». Le regroupement verrouille immédiatement les déclarations membres.",
+      "feedbackTrapEs": "Trampa: 'El plazo de 72h anula el agrupamiento'. Agrupar bloquea de inmediato las declaraciones miembro."
+    },
+    {
+      "drillId": "DRILL_M10_72H_LOCK",
+      "moduleId": 10,
+      "topicFr": "Verrou douanier (< 72h)",
+      "topicEn": "72h Customs Lock",
+      "topicEs": "Bloqueo aduanero (< 72h)",
+      "sourceRef": "Implementing Reg. (EU) 2026/1565 & 2024/3084; FAQ 7.6; API v1.2",
+      "promptEn": "A DDP exporter submits a DDS with internal ref 'SHIP 01', clears EU customs 12 hours later, and then tries to amend the net weight at 36 hours (<72h). Can they amend it?",
+      "promptFr": "Un exportateur DDP soumet une DDR avec la référence « SHIP 01 », dédouane son conteneur 12h plus tard, puis tente de corriger le poids net à 36h (<72h). Peut-il la modifier ?",
+      "promptEs": "Un exportador DDP envía una DDR con referencia interna 'SHIP 01', despacha aduana UE 12h después e intenta corregir el peso neto a las 36h (<72h). ¿Puede modificarla?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — the 72-hour amendment window is still open.",
+          "labelFr": "Oui — la fenêtre de modification de 72 heures est encore ouverte.",
+          "labelEs": "Sí — la ventana de modificación de 72 horas sigue abierta.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "Blocked — customs clearance triggers an immediate Customs Lock (and spaces in 'SHIP 01' also break TRACES-NT search).",
+          "labelFr": "Bloqué — le dédouanement applique un verrou douanier immédiat (et les espaces dans « SHIP 01 » cassent aussi la recherche TRACES-NT).",
+          "labelEs": "Bloqueado — el despacho aduanero aplica un bloqueo inmediato (y los espacios en 'SHIP 01' rompen la búsqueda en TRACES-NT).",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Customs clearance applies an immediate immutability Customs Lock even before 72 hours expire, and internalReferenceNumber must contain no spaces (max 35 chars in V3).",
+      "feedbackCorrectFr": "Exact. Le dédouanement verrouille immédiatement la DDR avant même 72 heures, et la référence interne ne doit contenir aucun espace (max 35 caractères en V3).",
+      "feedbackCorrectEs": "Correcto. El despacho aduanero bloquea la DDR de inmediato incluso antes de 72 horas, y la referencia interna no debe tener espacios (máx. 35 caracteres en V3).",
+      "feedbackTrapEn": "Trap: 'Any DDS can be amended for 72 hours.' Verify quantities BEFORE giving the Reference Number to customs.",
+      "feedbackTrapFr": "Piège : « Toute DDR est modifiable pendant 72h ». Vérifiez toujours les masses nettes AVANT le dédouanement.",
+      "feedbackTrapEs": "Trampa: 'Cualquier DDR se edita durante 72h'. Verifique siempre el peso neto ANTES de presentarla en aduana."
+    },
+    {
+      "drillId": "DRILL_M11_FINES_HOLD",
+      "moduleId": 11,
+      "topicFr": "Surestaries & amendes 4 %",
+      "topicEn": "Demurrage & 4% Fines",
+      "topicEs": "Estadías y multas del 4 %",
+      "sourceRef": "EUDR Recital 72, Art. 17(3), Art. 25",
+      "promptEn": "A buyer's draft contract shifts all demurrage costs onto the SME and claims EU fines are capped at 4% of turnover. Should you accept this framing?",
+      "promptFr": "Le projet de contrat d'un acheteur met tous les frais de surestaries sur la PME et affirme que les amendes UE sont plafonnées à 4 % du chiffre d'affaires. Acceptez-vous ?",
+      "promptEs": "El borrador de contrato de un comprador carga todas las demoras portuarias a la PYME y afirma que las multas UE tienen un tope del 4 % de la facturación. ¿Lo acepta?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — 4% is the maximum EU fine cap and customs holds have no time limit.",
+          "labelFr": "Oui — 4 % est le plafond légal et les blocages douaniers n'ont pas de limite.",
+          "labelEs": "Sí — 4 % es el tope máximo y las retenciones no tienen plazo.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — negotiate fault-based hold splits (3 working days / 72h perishable initial suspension) and note 4% EU turnover is a minimum FLOOR for the maximum fine, not a cap.",
+          "labelFr": "Non — négociez un partage selon la faute (suspension initiale de 3 jours ouvrés / 72h périssable) et rappelez que 4 % du CA UE est un PLANCHER pour l'amende maximale, pas un plafond.",
+          "labelEs": "No — negocie un reparto según culpa (suspensión inicial de 3 días hábiles / 72h perecederos) y recuerde que el 4 % de facturación UE es un MÍNIMO para la multa máxima, no un tope.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Art. 17(3)/23 sets initial suspension at 3 working days (72h perishables), and Art. 25 mandates that maximum fines be AT LEAST 4% of EU-wide annual turnover.",
+      "feedbackCorrectFr": "Exact. Les art. 17(3)/23 fixent la suspension initiale à 3 jours ouvrés (72h périssables), et l'art. 25 impose un plancher d'au moins 4 % du CA annuel UE pour l'amende maximale.",
+      "feedbackCorrectEs": "Correcto. Los arts. 17(3)/23 fijan la suspensión inicial en 3 días hábiles (72h perecederos) y el art. 25 exige que la multa máxima sea AL MENOS el 4 % de la facturación anual UE.",
+      "feedbackTrapEn": "Trap: '4% fine cap and unlimited strict supplier demurrage.'",
+      "feedbackTrapFr": "Piège : « Plafond d'amende à 4 % et surestaries illimitées à la charge du fournisseur ».",
+      "feedbackTrapEs": "Trampa: 'Tope de multa del 4 % y demoras ilimitadas a cargo del proveedor'."
+    },
+    {
+      "drillId": "DRILL_M12_CERT_3RD_COUNTRY",
+      "moduleId": 12,
+      "topicFr": "Pays tiers & Certificats",
+      "topicEn": "3rd-Country & Certs",
+      "topicEs": "Terceros países y Certificados",
+      "sourceRef": "EUDR Art. 2(24), Art. 8; EC Guidance v3 (C(2026) 3896)",
+      "promptEn": "Gabonese Okoumé logs are turned into plywood in China and exported to Rotterdam. The buyer treats it as 'Standard-Risk Chinese origin' and accepts an FSC CoC certificate without plot polygons. Is this compliant?",
+      "promptFr": "Des grumes d'Okoumé du Gabon sont transformées en contreplaqué en Chine puis exportées à Rotterdam. L'acheteur le traite comme « origine Chine Risque Standard » avec un certificat FSC CoC sans polygones. Est-ce conforme ?",
+      "promptEs": "Trozas de Okumé de Gabón o Guinea Ecuatorial se transforman en contrachapado en China y se exportan a Róterdam. El comprador lo trata como 'origen China' con certificado FSC sin polígonos. ¿Es conforme?",
+      "options": [
+        {
+          "id": "A",
+          "labelEn": "Yes — China did the manufacturing and FSC covers due diligence.",
+          "labelFr": "Oui — la Chine a fabriqué le contreplaqué et le FSC couvre la diligence.",
+          "labelEs": "Sí — China fabricó el contrachapado y FSC cubre la diligencia debida.",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "labelEn": "No — benchmarking follows the harvest country (Gabon, Low Risk) and FSC/PEFC/OLB NEVER replace mandatory plot-level GeoJSON.",
+          "labelFr": "Non — le classement suit le pays de récolte (Gabon, Faible Risque) et le FSC/PEFC/OLB ne remplace JAMAIS le GeoJSON parcellaire obligatoire.",
+          "labelEs": "No — el riesgo sigue al país de cosecha (no al centro de transformación) y FSC/PEFC/OLB NUNCA sustituyen el GeoJSON por parcela.",
+          "isCorrect": true
+        }
+      ],
+      "feedbackCorrectEn": "Correct. Country benchmarking always applies to the country of harvest (Gabon), not the processing hub (China), and voluntary certification never creates a 'green lane' or waives plot GeoJSON.",
+      "feedbackCorrectFr": "Exact. Le classement s'applique au pays de récolte (Gabon), jamais au pays de transformation (Chine), et la certification volontaire ne crée aucun « couloir vert » ni dispense de GeoJSON.",
+      "feedbackCorrectEs": "Correcto. La clasificación de riesgo siempre sigue al país de cosecha, nunca al país de transformación, y la certificación voluntaria jamás exime del GeoJSON.",
+      "feedbackTrapEn": "Trap: 'Processing hub sets risk, and FSC replaces GeoJSON.' Both assumptions fail EU customs checks.",
+      "feedbackTrapFr": "Piège : « Le pays d'usine fixe le risque et le FSC remplace le GeoJSON ». Les deux erreurs bloquent le dédouanement UE.",
+      "feedbackTrapEs": "Trampa: 'El país de la fábrica fija el riesgo y FSC reemplaza al GeoJSON'. Ambos supuestos bloquean la aduana UE."
+    }
+  ]
+}
