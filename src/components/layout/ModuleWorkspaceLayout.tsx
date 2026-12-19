@@ -16,6 +16,7 @@ import { MODULE_EDITORIAL_META } from '../../rules/moduleMeta';
 import { getCountryRule, findSpeciesRule } from '../../rules/rulesLoader';
 import { getLocalizedLesson } from '../../content/lessons';
 import { LessonReader } from '../learning/LessonReader';
+import { LabIntroBanner } from '../learning/LabIntroBanner';
 import { generateModuleTechnicalNotePdf } from '../../exports/exportHelpers';
 import type { ActiveView } from '../../state/appStateTypes';
 
@@ -202,7 +203,10 @@ export const ModuleWorkspaceLayout: React.FC<ModuleWorkspaceLayoutProps> = ({
               onCompleteLessonAndGoToLab={markLessonReadAndOpenLab}
             />
           ) : (
-            children
+            <div className="space-y-4">
+              <LabIntroBanner key={moduleId} moduleId={moduleId} />
+              {children}
+            </div>
           )}
         </div>
 

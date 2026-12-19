@@ -539,8 +539,11 @@ describe('App Shell & E-Learning Lesson Flow', () => {
       screen.getByRole('heading', { name: /Por qué las PYME de la Cuenca del Congo no pueden esperar a 2027/i })
     ).toBeInTheDocument();
 
-    // Switch to Interactive Lab and verify Equatorial Guinea option
+    // Switch to Interactive Lab and verify Lab Brief + Equatorial Guinea option
     fireEvent.click(screen.getByRole('button', { name: /2\. Practica/i }));
+    expect(screen.getByText(/Guía del taller: contexto, objetivos e instrucciones/i)).toBeInTheDocument();
+    expect(screen.getByText(/Tus objetivos/i)).toBeInTheDocument();
+    expect(screen.getByText(/Qué debes hacer/i)).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /2\. País e Incoterm/i }));
     expect(screen.getByText(/Guinea Ecuatorial \(Riesgo estándar\)/i)).toBeInTheDocument();
 
