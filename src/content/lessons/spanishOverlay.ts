@@ -742,7 +742,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
       'Bloque 3 · Capítulo 6: Su madera está mapeada y segregada. Construyamos ahora pruebas de legalidad sólidas en el país de cosecha y desmontemos los tres mitos que detienen contenedores.',
     learningGoalsEs: [
       'Cubrir los 8 pilares exactos del Artículo 2(40) (incluidos planes de regeneración y actas CLPI/FPIC firmadas)',
-      'Conectar cada país con su portal (SIGIF 2, SIVL, STMINEF, SIGEF) o Puente Papel-Digital',
+      'Conectar cada país con su portal (SIGIF 2, SIVL, SNTBG, SIGEF) o Puente Papel-Digital',
       'Desmitificar AVA vs. FLEGT (solo Indonesia y Ghana oct. 2025; solo legalidad, nunca GeoJSON)',
       'Anticipar retrasos CITES Apéndice II (Doussié, Padouk, Caoba, Assamela) y la caída del Art. 13(2)'
     ],
@@ -772,8 +772,8 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Portales y FLEGT',
         titleEs: 'Portales nacionales, Puente Papel-Digital y por qué AVA ≠ FLEGT',
         paragraphsEs: [
-          '¿Por qué los compradores UE revisan con tanto rigor los documentos incluso de países de Bajo Riesgo? Porque los seis países puntuaron 30/100 o menos en el IPC de Transparencia Internacional (TRAFFIC, 2023), un criterio expresamente señalado en la Guía UE §6. Donde no hay portal digital activo (RCA, Guinea Ecuatorial), las PYME operan un Puente Papel-Digital. Nota fiscal en Camerún (Ley de Finanzas 2026): las empresas certificadas pagan tasa de tala del 2,5 % (vs. 5 % sin certificar) más 20 % de rebaja en derechos de exportación.',
-          'Regla estricta AVA vs. FLEGT: Congo y RCA firmaron un AVA (el AVA de Camerún fue rescindido el 30 nov. 2025 por Decisión (UE) 2025/1976), pero NINGÚN país de la Cuenca del Congo emite licencias FLEGT (en el mundo solo Indonesia y Ghana — desde el 8 oct. 2025 — las emiten). Incluso una licencia FLEGT solo prueba legalidad (Art. 10(3)), nunca GeoJSON ni cero deforestación.'
+          '¿Por qué los compradores UE revisan con tanto rigor los documentos incluso de países de Bajo Riesgo? Porque los seis países puntuaron 30/100 o menos en el IPC de Transparencia Internacional (TRAFFIC, 2023), un criterio expresamente señalado en la Guía UE §6. Donde no hay portal digital activo (RCA, Guinea Ecuatorial) o existen puntos de control sin conexión (Camerún: conserva siempre los documentos en papel junto a SIGIF 2), las PYME operan un Puente Papel-Digital. En Gabón, usa el sistema nacional SNTBG: TRACER-Nkok volvió a ser suspendido por sus operadores en diciembre de 2025. Nota fiscal en Camerún (Ley de Finanzas 2026): las empresas certificadas pagan tasa de tala del 2,5 % (vs. 5 % sin certificar) más 20 % de rebaja en derechos de exportación.',
+          'Regla estricta AVA vs. FLEGT: República del Congo y RCA mantienen un AVA activo (el AVA de Camerún fue rescindido el 30 nov. 2025 por Decisión (UE) 2025/1976), pero NINGÚN país de la Cuenca del Congo emite licencias FLEGT (en el mundo solo Indonesia y Ghana — desde el 8 oct. 2025 — las emiten). Incluso una licencia FLEGT solo prueba legalidad (Art. 10(3)), nunca GeoJSON ni cero deforestación.'
         ],
         voice: {
           roleEs: 'Representante del comercio europeo de madera',

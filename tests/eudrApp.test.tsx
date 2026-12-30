@@ -641,17 +641,34 @@ describe('EUDR 2026 Legal Compliance Regression Suite', () => {
     expect(overRes.issues.some((e) => e.category === 'AREA_THRESHOLD_VIOLATION')).toBe(true);
   });
 
-  it('verifies HS 9406 10 EUTR coverage, HS 4414 EUDR-only status, and High-Risk 9% quantity rate', () => {
+  it('verifies HS 9406 10 and HS 4414 EUTR coverage, and High-Risk 9% quantity rate', () => {
     const prefab = checkProductScope('9406 10');
     expect(prefab.covered).toBe(true);
     expect(prefab.eutrCovered).toBe(true);
 
     const frames = checkProductScope('4414');
     expect(frames.covered).toBe(true);
-    expect(frames.eutrCovered).toBe(false);
+    expect(frames.eutrCovered).toBe(true);
 
     expect(eudrRules.countryBenchmarking.tiers.HIGH_RISK.annualCheckRatePercent).toBe(9);
     expect(eudrRules.countryBenchmarking.tiers.HIGH_RISK.annualQuantityCheckRatePercent).toBe(9);
+  });
+
+  it('verifies country log export bans, active RoC VPA, SNTBG naming, and SIGIF 2 paper bridge', () => {
+    const countries = getAllCountries();
+    const cm = countries.find((c) => c.iso2 === 'CM');
+    const cg = countries.find((c) => c.iso2 === 'CG');
+    const ga = countries.find((c) => c.iso2 === 'GA');
+    const gq = countries.find((c) => c.iso2 === 'GQ');
+
+    expect(cg?.vpaSigned).toBe(true);
+    expect(cg?.vpaTerminatedDate).toBeUndefined();
+    expect(cg?.roundLogExportBanActive).toBe(true);
+    expect(gq?.roundLogExportBanActive).toBe(true);
+    expect(ga?.roundLogExportBanActive).toBe(true);
+    expect(ga?.traceabilitySystem).toBe('SNTBG');
+    expect(ga?.traceabilityStatus).toMatch(/TRACER-Nkok suspended/i);
+    expect(cm?.requiresPaperToDigitalBridge).toBe(true);
   });
 
   it('displays footer credit, Legal Disclaimer modal, and Meet the Team page', () => {

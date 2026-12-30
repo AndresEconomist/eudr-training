@@ -17,13 +17,13 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
       'Our 22-ton Sapelli batch is mapped and physically separated. Now we must prove the trees were harvested legally under national law—and avoid the three paperwork traps that stall containers at EU ports.',
     learningGoalsFr: [
       'Couvrir les 8 piliers exacts de l’article 2(40) (incl. plan de régénération post-récolte et CLIP/FPIC)',
-      'Relier chaque pays à son portail (SIGIF 2, SIVL, STMINEF, SIGEF) ou au Pont Papier-Numérique',
+      'Relier chaque pays à son portail (SIGIF 2, SIVL, SNTBG, SIGEF) ou au Pont Papier-Numérique',
       'Distinguer APV et licence FLEGT (seuls l’Indonésie et le Ghana depuis le 8 oct. 2025 en délivrent ; légalité uniquement)',
       'Anticiper les délais CITES Annexe II (Doussié, Padouk, Acajou, Assamela) et l’effondrement Art. 13(2)'
     ],
     learningGoalsEn: [
       'Map all 8 legal pillars (including post-harvest regeneration plans and signed community consent minutes)',
-      'Match each country to its national timber portal (SIGIF 2, SIVL, STMINEF, SIGEF) or Paper-to-Digital Bridge',
+      'Match each country to its national timber portal (SIGIF 2, SIVL, SNTBG, SIGEF) or Paper-to-Digital Bridge',
       'Distinguish a VPA trade agreement from an active FLEGT license (only Indonesia and Ghana issue them)',
       'Calculate CITES Appendix II permit lead times for protected species before loading any container'
     ],
@@ -77,12 +77,12 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
         titleEn: 'National Portals, Paper-to-Digital Bridge & Why VPA ≠ FLEGT',
         legalCitation: 'TRAFFIC (2023); ATIBT (2025); Council Decision (EU) 2025/1976; Art. 10(3) & Guidance v3',
         paragraphsFr: [
-          'Pourquoi les acheteurs européens vérifient-ils aussi minutieusement les papiers même dans les pays classés à Faible Risque ? Parce que nos six pays du Bassin du Congo obtiennent un score bas sur les indices internationaux de gouvernance — un critère explicitement examiné par les douanes européennes. Là où les portails numériques ne sont pas encore actifs (RCA, Guinée équatoriale), les scieries utilisent un Pont Papier-Numérique (PDF propres et classés par pilier). Bon à savoir au Cameroun : la Loi de Finances 2026 accorde une taxe d’abattage réduite (2,5 % certifié vs 5 % non certifié) et 20 % de rabais sur les droits de sortie pour le bois certifié sans déforestation.',
-          'Règle absolue APV vs FLEGT : le Congo et la RCA ont un APV, et l’APV du Cameroun a pris fin le 30 novembre 2025 (Décision (UE) 2025/1976). AUCUN pays du Bassin du Congo n’émet de licence FLEGT (seuls l’Indonésie et le Ghana — depuis le 8 octobre 2025 — en délivrent). Et même une licence FLEGT ne couvre que la légalité (art. 10(3)), jamais le GeoJSON ni la non-déforestation.'
+          'Pourquoi les acheteurs européens vérifient-ils aussi minutieusement les papiers même dans les pays classés à Faible Risque ? Parce que nos six pays du Bassin du Congo obtiennent un score bas sur les indices internationaux de gouvernance — un critère explicitement examiné par les douanes européennes. Là où les portails numériques ne sont pas encore actifs (RCA, Guinée équatoriale) ou comportent des points de contrôle hors ligne (Cameroun — conservez toujours les originaux papier en complément de SIGIF 2), les scieries utilisent un Pont Papier-Numérique (PDF propres et classés par pilier). Au Gabon, appuyez-vous sur le système national SNTBG : TRACER-Nkok a été de nouveau suspendu par ses opérateurs en décembre 2025. Bon à savoir au Cameroun : la Loi de Finances 2026 accorde une taxe d’abattage réduite (2,5 % certifié vs 5 % non certifié) et 20 % de rabais sur les droits de sortie pour le bois certifié sans déforestation.',
+          'Règle absolue APV vs FLEGT : la République du Congo et la RCA ont un APV actif, tandis que l’APV du Cameroun a pris fin le 30 novembre 2025 (Décision (UE) 2025/1976). AUCUN pays du Bassin du Congo n’émet de licence FLEGT (seuls l’Indonésie et le Ghana — depuis le 8 octobre 2025 — en délivrent). Et même une licence FLEGT ne couvre que la légalité (art. 10(3)), jamais le GeoJSON ni la non-déforestation.'
         ],
         paragraphsEn: [
-          'Why do EU buyers inspect paperwork closely even from Low-Risk Congo Basin states? Because all six countries score 30/100 or lower on Transparency International’s Corruption Perceptions Index—a risk signal flagged in EU Guidance. Where national portals are offline (CAR, Equatorial Guinea), SMEs use a Paper-to-Digital Bridge: clean PDF scans sorted by pillar. In Cameroon, the 2026 Finance Law rewards certified firms with a 2.5% felling tax (vs. 5% uncertified) and a 20% export-duty rebate.',
-          'Voluntary Partnership Agreements (VPAs) are not FLEGT licenses. RoC and CAR hold VPAs—while Cameroon’s VPA was formally terminated effective 30 November 2025 (Council Decision (EU) 2025/1976). NO Congo Basin country issues FLEGT licenses today (only Indonesia and Ghana—since 8 Oct 2025—do). Even a FLEGT license covers legality only, never plot GeoJSON or deforestation-free proof.'
+          'Why do EU buyers inspect paperwork closely even from Low-Risk Congo Basin states? Because all six countries score 30/100 or lower on Transparency International’s Corruption Perceptions Index—a risk signal flagged in EU Guidance. Where national portals are offline (CAR, Equatorial Guinea) or rely on offline checkpoints (Cameroon—always keep signed paper backups alongside SIGIF 2 exports), SMEs use a Paper-to-Digital Bridge: clean PDF scans sorted by pillar. In Gabon, align with the national SNTBG system—do not rely on TRACER-Nkok, which was suspended again by its operators in December 2025. In Cameroon, the 2026 Finance Law rewards certified firms with a 2.5% felling tax (vs. 5% uncertified) and a 20% export-duty rebate.',
+          'Voluntary Partnership Agreements (VPAs) are not FLEGT licenses. Republic of Congo and CAR hold active VPAs—while Cameroon’s VPA was formally terminated effective 30 November 2025 (Council Decision (EU) 2025/1976). NO Congo Basin country issues FLEGT licenses today (only Indonesia and Ghana—since 8 Oct 2025—do). Even a FLEGT license covers legality only, never plot GeoJSON or deforestation-free proof.'
         ],
         callout: {
           variant: 'amber',
@@ -235,7 +235,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
       'ATIBT (2025). Rapport d’Activité 2025 (CITES CoP20 outcomes, EU Member State permit processing times, Cameroon 2026 Finance Law incentives).',
       'European Commission (2023–2026). Regulation (EU) 2023/1115 (Arts. 2(40), 3, 9, 10, 11, 13, 29, 31); Impl. Reg. 2025/1093; Guidance §6; FAQs 1.28, 3.3, 5.1, 7.29.',
       'European Forest Institute (EFI). Unpacking Legality Requirements under the EUDR (Factsheets_Legality_EN.pdf).',
-      'Momballa-Mbun, C., et al. / TRAFFIC (2023). Overview of Timber Traceability Systems in the Congo Basin (SIGIF 2, SIVL, STMINEF, SIGEF, CPI 2020).',
+      'Momballa-Mbun, C., et al. / TRAFFIC (2023). Overview of Timber Traceability Systems in the Congo Basin (SIGIF 2, SIVL, SNTBG [formerly STMINEF], SIGEF, CPI 2020).',
       'World Bank (2026). SCBFE Phase 1 PAD (P505923) & Anonymized Practitioner Compendium (Excerpts 3.4, 4.3, 4.4).'
     ]
   },

@@ -41,9 +41,9 @@
     "includedHsPrefixes": [
       {
         "hs": "44",
-        "description": "Wood and articles of wood (EUTR headings apply Dec 2026; non-EUTR 4402/4414/4417/4419–4421 defer to June 2027 for micro/small)",
-        "descriptionFr": "Bois et ouvrages en bois (positions ex-RBUE dès déc. 2026 ; 4402/4414/4417/4419–4421 en juin 2027 pour micro/petites)",
-        "descriptionEs": "Madera y manufacturas de madera (partidas ex-EUTR en dic. 2026; 4402/4414/4417/4419–4421 en jun. 2027 para micro/pequeñas)",
+        "description": "Wood and articles of wood (EUTR headings incl. 4414 apply Dec 2026; non-EUTR 4402/4417/4419–4421 defer to June 2027 for micro/small)",
+        "descriptionFr": "Bois et ouvrages en bois (positions ex-RBUE incl. 4414 dès déc. 2026 ; 4402/4417/4419–4421 en juin 2027 pour micro/petites)",
+        "descriptionEs": "Madera y manufacturas de madera (partidas ex-EUTR incl. 4414 en dic. 2026; 4402/4417/4419–4421 en jun. 2027 para micro/pequeñas)",
         "eutrCovered": true,
         "notes": "Standalone ex 4415 pallets sold as goods are IN scope; ex 4415 packaging/pallets supporting another good are exempt."
       },
@@ -106,11 +106,10 @@
       },
       {
         "hs": "4414",
-        "description": "Wooden frames for paintings, photographs, mirrors (non-EUTR)",
-        "descriptionFr": "Cadres en bois pour tableaux, photographies, miroirs (hors RBUE)",
-        "descriptionEs": "Marcos de madera para cuadros, fotografías o espejos (fuera de EUTR)",
-        "eutrCovered": false,
-        "addedByEudr": true
+        "description": "Wooden frames for paintings, photographs, mirrors (EUTR Annex 4414 00)",
+        "descriptionFr": "Cadres en bois pour tableaux, photographies, miroirs (Annexe RBUE 4414 00)",
+        "descriptionEs": "Marcos de madera para cuadros, fotografías o espejos (Anexo EUTR 4414 00)",
+        "eutrCovered": true
       },
       {
         "hs": "4418",
@@ -327,8 +326,8 @@
         "iso2": "CM",
         "riskTier": "STANDARD_RISK",
         "traceabilitySystem": "SIGIF 2",
-        "traceabilityStatus": "Operational / Mandatory",
-        "requiresPaperToDigitalBridge": false,
+        "traceabilityStatus": "Operational / Mandatory (keep paper backups for offline checkpoints)",
+        "requiresPaperToDigitalBridge": true,
         "vpaSigned": false,
         "vpaTerminatedDate": "2025-11-30",
         "issuesFlegtLicenses": false,
@@ -375,10 +374,9 @@
         "traceabilitySystem": "LAS / SGBD",
         "traceabilityStatus": "Concept / Paper-to-Digital Bridge",
         "requiresPaperToDigitalBridge": true,
-        "vpaSigned": false,
-        "vpaTerminatedDate": "2025-11-30",
+        "vpaSigned": true,
         "issuesFlegtLicenses": false,
-        "roundLogExportBanActive": false,
+        "roundLogExportBanActive": true,
         "scbfePhase1Participant": true,
         "highScrutinyInPractice": true,
         "typicalTransitCorridor": "CF->CM->DOUALA",
@@ -423,10 +421,9 @@
         "traceabilitySystem": "SIVL",
         "traceabilityStatus": "Developed (17 modules) / Mandatory",
         "requiresPaperToDigitalBridge": true,
-        "vpaSigned": false,
-        "vpaTerminatedDate": "2025-11-30",
+        "vpaSigned": true,
         "issuesFlegtLicenses": false,
-        "roundLogExportBanActive": false,
+        "roundLogExportBanActive": true,
         "scbfePhase1Participant": true,
         "scbfeSupportInstruments": ["Wood Service Parks", "Wood Exchange Centers", "Matching Grants", "SIVL Deployment"],
         "pillarEvidenceExamples": {
@@ -466,9 +463,9 @@
         "nameEs": "Gabón",
         "iso2": "GA",
         "riskTier": "LOW_RISK",
-        "traceabilitySystem": "STMINEF / Tracer Nkok",
-        "traceabilityStatus": "Piloted / Mandatory (Nkok SEZ)",
-        "requiresPaperToDigitalBridge": false,
+        "traceabilitySystem": "SNTBG",
+        "traceabilityStatus": "Mandatory national system (SNTBG); TRACER-Nkok suspended again Dec 2025",
+        "requiresPaperToDigitalBridge": true,
         "vpaSigned": false,
         "issuesFlegtLicenses": false,
         "roundLogExportBanActive": true,
@@ -477,32 +474,32 @@
         "pillarEvidenceExamples": {
           "a": "CFAD (Concession Forestière sous Aménagement Durable) or PFA title",
           "b": "Approved ESIA & environmental clearance",
-          "c": "STMINEF / Tracer Nkok felling permit & regeneration plan",
+          "c": "SNTBG felling permit & regeneration plan (do not rely on TRACER-Nkok; suspended Dec 2025)",
           "d": "Local community benefit-sharing contract (cahier des charges)",
           "e": "CNSS & occupational safety records",
           "f": "Human rights compliance verification",
           "g": "Signed FPIC consultation minutes",
-          "h": "STMINEF transport waybill, tax receipts & Owendo/Nkok customs docs"
+          "h": "SNTBG transport waybill, tax receipts & Owendo/Nkok customs docs"
         },
         "pillarEvidenceExamplesFr": {
           "a": "Titre CFAD (Concession Forestière sous Aménagement Durable) ou PFA",
           "b": "Étude d'Impact Environnemental (EIE) approuvée",
-          "c": "Permis d'abattage STMINEF / Tracer Nkok et Plan de régénération",
+          "c": "Permis d'abattage SNTBG et Plan de régénération (ne pas compter sur TRACER-Nkok, suspendu en déc. 2025)",
           "d": "Cahier des charges contractuel avec les communautés riveraines",
           "e": "Dossiers CNSS et registres d'hygiène et sécurité au travail",
           "f": "Vérification de conformité aux droits humains",
           "g": "Procès-verbaux de consultation CLIP/FPIC signés",
-          "h": "Feuille de route STMINEF, quittances fiscales et douane Owendo/Nkok"
+          "h": "Feuille de route SNTBG, quittances fiscales et douane Owendo/Nkok"
         },
         "pillarEvidenceExamplesEs": {
           "a": "Título CFAD (Concesión Forestal bajo Ordenación Sostenible) o PFA",
           "b": "Estudio de Impacto Ambiental (EIA) aprobado",
-          "c": "Permiso de tala STMINEF / Tracer Nkok y Plan de regeneración",
+          "c": "Permiso de tala SNTBG y Plan de regeneración (no depender de TRACER-Nkok, suspendido en dic. 2025)",
           "d": "Contrato de reparto de beneficios comunitarios (pliego de condiciones)",
           "e": "Registros CNSS y seguridad e higiene laboral",
           "f": "Verificación de cumplimiento en derechos humanos",
           "g": "Actas firmadas de consulta CLPI/FPIC",
-          "h": "Hoja de ruta STMINEF, recibos fiscales y aduana de Owendo/Nkok"
+          "h": "Hoja de ruta SNTBG, recibos fiscales y aduana de Owendo/Nkok"
         }
       },
       "CD": {
@@ -561,7 +558,7 @@
         "requiresPaperToDigitalBridge": true,
         "vpaSigned": false,
         "issuesFlegtLicenses": false,
-        "roundLogExportBanActive": false,
+        "roundLogExportBanActive": true,
         "scbfePhase1Participant": false,
         "pillarEvidenceExamples": {
           "a": "Forest concession / land-use authorization",
