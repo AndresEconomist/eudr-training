@@ -179,7 +179,7 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
             <circle cx="600" cy="42" r="10" fill="#D97706" />
             <text x="600" y="22" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="800">{deadlineNonEutr}</text>
             <text x="600" y="68" textAnchor="middle" fill="#92400E" fontSize="9.5" fontWeight="600">
-              {t3('Micro-PME hors ex-RBUE seul.', 'Non-EUTR Micro/Small Only', 'Solo micro/pequeñas fuera ex-RBUE')}
+              {t3('Micro-PME hors ex-RBUE seul.', 'Non-EUTR Micro/Small Only', 'Solo micro/pequeñas fuera ex-EUTR')}
             </text>
 
             {/* 3 Padlocks */}
@@ -205,7 +205,7 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
                 fill: '#FEF3C7',
                 stroke: '#D97706',
                 t1: t3('VERROU 3 · DÉCLARATION', 'LOCK 3 · FILING', 'CANDADO 3 · DECLARACIÓN'),
-                t2: t3('DDR déposée dans TRACES-NT', 'DDS Filed in TRACES-NT', 'DDS presentada en TRACES-NT'),
+                t2: t3('DDR déposée dans TRACES-NT', 'DDS Filed in TRACES-NT', 'DDD presentada en TRACES-NT'),
                 t3: t3('avec GeoJSON parcellaire', 'with plot-level GeoJSON', 'con GeoJSON por parcela')
               }
             ].map((card, i) => (
@@ -233,13 +233,13 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
             {t3(
               'Avant (RBUE) vs Maintenant (RDUE) — Ce qui change concrètement',
               'Before (EUTR) vs. Now (EUDR) — Concrete Shift',
-              'Antes (RBUE) vs. Ahora (EUDR) — El cambio concreto'
+              'Antes (EUTR) vs. Ahora (EUDR) — El cambio concreto'
             )}
           </div>
           <svg viewBox="0 0 700 175" className="h-auto w-full" role="img" aria-label="EUTR vs EUDR Comparison">
             <rect x="12" y="10" width="315" height="152" rx="10" fill="#F1F5F9" stroke="#94A3B8" strokeWidth="1.5" />
             <text x="170" y="34" textAnchor="middle" fill="#475569" fontSize="11" fontWeight="800">
-              {t3('ANCIEN MONDE : RBUE (2013)', 'OLD WORLD: EUTR (2013)', 'MUNDO ANTERIOR: RBUE (2013)')}
+              {t3('ANCIEN MONDE : RBUE (2013)', 'OLD WORLD: EUTR (2013)', 'MUNDO ANTERIOR: EUTR (2013)')}
             </text>
             <text x="28" y="60" fill="#334155" fontSize="10.5">• {t3('Volume UE contrôlé : ~132 M m³', 'EU wood checked: ~132M m³', 'Volumen UE controlado: ~132 M m³')}</text>
             <text x="28" y="82" fill="#334155" fontSize="10.5">• {t3('Carte globale de concession suffisante', 'Concession-wide map accepted', 'Mapa global de concesión aceptado')}</text>
@@ -259,7 +259,7 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
             <text x="390" y="82" fill="#D1FAE5" fontSize="10.5">✓ {t3('Polygone GPS par parcelle (6 déc.)', 'Plot-level GeoJSON Polygon (6 dec.)', 'Polígono GPS por parcela (6 dec.)')}</text>
             <text x="390" y="104" fill="#D1FAE5" fontSize="10.5">✓ {t3('Ségrégation physique 100 % stricte', '100% strict physical segregation', 'Segregación física 100 % estricta')}</text>
             <text x="390" y="126" fill="#D1FAE5" fontSize="10.5">✓ {t3('8 piliers (incl. CLIP, droits humains)', '8 pillars (incl. FPIC, human rights)', '8 pilares (incl. CLPI, derechos humanos)')}</text>
-            <text x="390" y="148" fill="#FCD34D" fontSize="10.5" fontWeight="700">✓ {t3('DDR électronique TRACES-NT pré-douane', 'Electronic TRACES-NT DDS pre-border', 'DDS electrónica TRACES-NT preaduana')}</text>
+            <text x="390" y="148" fill="#FCD34D" fontSize="10.5" fontWeight="700">✓ {t3('DDR électronique TRACES-NT pré-douane', 'Electronic TRACES-NT DDS pre-border', 'DDD electrónica TRACES-NT preaduana')}</text>
           </svg>
         </div>
       );
@@ -274,8 +274,8 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
       const steps = [
         { fr: 'Parcelle', en: 'Plot', es: 'Parcela', subFr: 'GeoJSON + 8 piliers', subEn: 'GeoJSON + 8 Pillars', subEs: 'GeoJSON + 8 pilares' },
         { fr: 'Scierie', en: 'Sawmill', es: 'Aserradero', subFr: 'Tri & Rendement', subEn: 'Segregation & Yield', subEs: 'Triaje y rendimiento' },
-        { fr: 'Export FOB/CIF', en: 'FOB/CIF Port', es: 'Export FOB/CIF', subFr: 'Envoie Data Pack', subEn: 'Sends Data Pack', subEs: 'Envía Data Pack' },
-        { fr: 'Importateur UE', en: 'EU Importer', es: 'Importador UE', subFr: 'Dépose DDR (EORI)', subEn: 'Files DDS (EORI)', subEs: 'Presenta DDS (EORI)' },
+        { fr: 'Export FOB/CIF', en: 'FOB/CIF Port', es: 'Export FOB/CIF', subFr: 'Envoie dossier acheteur', subEn: 'Sends Data Pack', subEs: 'Envía paquete de datos' },
+        { fr: 'Importateur UE', en: 'EU Importer', es: 'Importador UE', subFr: 'Dépose DDR (EORI)', subEn: 'Files DDS (EORI)', subEs: 'Presenta DDD (EORI)' },
         { fr: 'Douane UE', en: 'EU Customs', es: 'Aduana UE', subFr: 'Contrôle N° Réf.', subEn: 'Checks Ref. No.', subEs: 'Verifica N.º Ref.' }
       ];
       return (
@@ -591,14 +591,14 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
         <div className="my-4 rounded-xl border border-[#E2DFD7] bg-[#FBF9F5] p-4">
           <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-[#0C291E]">
             {t3(
-              'Arbre de décision DDR & Fenêtre de 72h',
+              'Arbre de décision DDR & Fenêtre de 72 h',
               'DDS Grouping Decision Tree & 72h Edit Window',
-              'Árbol de decisión DDS y Ventana de 72h'
+              'Árbol de decisión DDD y Ventana de 72 h'
             )}
           </div>
           <svg viewBox="0 0 700 155" className="h-auto w-full" role="img" aria-label="DDS Decision Tree">
             {[
-              { x: 12, title: t3('1. DDR UNIQUE', '1. SINGLE DDS', '1. DDS ÚNICA'), desc1: t3('1 conteneur · < 25 Mo', '1 container · < 25 MB', '1 contenedor · < 25 MB'), desc2: t3('Modifiable 72h avant douane', 'Editable 72h pre-customs', 'Editable 72h preaduana'), c: '#FFFFFF', b: '#059669' },
+              { x: 12, title: t3('1. DDR UNIQUE', '1. SINGLE DDS', '1. DDD ÚNICA'), desc1: t3('1 conteneur · < 25 Mo', '1 container · < 25 MB', '1 contenedor · < 25 MB'), desc2: t3('Modifiable 72 h avant douane', 'Editable 72h pre-customs', 'Editable 72 h preaduana'), c: '#FFFFFF', b: '#059669' },
               { x: 242, title: t3('2. MULTI-LOTS', '2. MULTI-BATCH', '2. MULTILOTES'), desc1: t3('Flux réguliers <= 12 mois', 'Repeat lots <= 12 months', 'Flujos regulares <= 12 meses'), desc2: t3('Même essence / origine', 'Same species / origin', 'Misma especie / origen'), c: '#EFF6FF', b: '#2563EB' },
               { x: 472, title: '3. GROUP HEAD', desc1: t3('Fichiers > 25 Mo scindés', 'GeoJSON > 25 MB split', 'GeoJSON > 25 MB dividido'), desc2: t3('Membres figés (GROUPED)', 'Members lock (GROUPED)', 'Miembros fijados (GROUPED)'), c: '#FEF3C7', b: '#D97706' }
             ].map((k, idx) => (
@@ -612,9 +612,9 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
             <rect x="12" y="106" width="676" height="38" rx="8" fill="#0C291E" />
             <text x="350" y="129" textAnchor="middle" fill="#FCD34D" fontSize="10" fontWeight="700">
               {t3(
-                'Règle d’or : Dès que le N° de Référence passe en douane UE, la DDR est verrouillée à vie (même avant 72h) !',
+                'Règle d’or : Dès que le N° de Référence passe en douane UE, la DDR est verrouillée à vie (même avant 72 h) !',
                 'Golden Rule: Once the Reference Number enters EU customs, the DDS locks permanently (even before 72h)!',
-                'Regla de oro: ¡En cuanto el N.º de Referencia entra en aduana UE, la DDS se bloquea de por vida (incluso antes de 72h)!'
+                'Regla de oro: ¡En cuanto el N.º de referencia entra en aduana UE, la DDD se bloquea de por vida (incluso antes de 72 h)!'
               )}
             </text>
           </svg>
@@ -712,7 +712,7 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
               <span>{t3('Accord équilibré + SCBFE ✅', 'Balanced Deal + SCBFE Finance ✅', 'Acuerdo equilibrado + SCBFE ✅')}</span>
             </div>
             <ul className="mt-2 space-y-1.5 text-[11px] text-emerald-950">
-              <li>• {t3('Délai Data Pack 5–7j avant embarquement FOB/CIF', '5–7 day Data Pack delivery pre-loading', 'Plazo Data Pack 5–7 días antes del embarque FOB/CIF')}</li>
+              <li>• {t3('Délai dossier acheteur 5 à 7 jours avant embarquement FOB/CIF', '5–7 day Data Pack delivery pre-loading', 'Plazo paquete de datos 5–7 días antes del embarque FOB/CIF')}</li>
               <li>• {t3('geoLocationConfidential = TRUE + partage selon la faute', 'geoLocationConfidential = TRUE + fault-based hold split', 'geoLocationConfidential = TRUE + reparto según culpa')}</li>
               <li>• {t3('Cofinancement Art. 11(1) + Garantie Crédit RCA 60 %/70 %', 'Art. 11(1) co-funding + CAR 60%/70% Credit Guarantee', 'Cofinanciación Art. 11(1) + Garantía Crédito RCA 60 %/70 %')}</li>
             </ul>
@@ -801,7 +801,7 @@ export const ModuleVisualDiagram: React.FC<ModuleVisualDiagramProps> = ({
               { title: '30% M4', subFr: 'GeoJSON (VERROU)', subEn: 'GeoJSON (LOCKED)', subEs: 'GeoJSON (CANDADO)', tone: 'bg-red-50 border-red-300 text-red-950 font-bold' },
               { title: '20% M5', subFr: 'Ségrégation (FSC/PAFC)', subEn: 'Segregation (CoC)', subEs: 'Segregación (CdC)', tone: 'bg-amber-50 border-amber-300 text-amber-950' },
               { title: '20% M6–M7', subFr: 'Légalité (OLB/FSC)', subEn: 'Legality (Audit)', subEs: 'Legalidad (Audit)', tone: 'bg-amber-50 border-amber-300 text-amber-950' },
-              { title: '15% M8–M10', subFr: 'Data Pack & DDR', subEn: 'Data Pack & DDS', subEs: 'Data Pack y DDS', tone: 'bg-emerald-50 border-emerald-200 text-emerald-950' }
+              { title: '15% M8–M10', subFr: 'Dossier acheteur & DDR', subEn: 'Data Pack & DDS', subEs: 'Paquete y DDD', tone: 'bg-emerald-50 border-emerald-200 text-emerald-950' }
             ].map((g) => (
               <div key={g.title} className={`rounded-lg border p-2.5 text-center ${g.tone}`}>
                 <div className="font-bold">{g.title}</div>
@@ -954,7 +954,7 @@ export const CapstoneReadinessGauge: React.FC<{
       locked: hardLocks.includes('cites_permits_missing')
     },
     {
-      label: t3('M8–10 Data Pack & DDR', 'M8–10 Data Pack & DDS', 'M8–10 Data Pack y DDS'),
+      label: t3('M8–10 Dossier acheteur & DDR', 'M8–10 Data Pack & DDS', 'M8–10 Paquete y DDD'),
       val: pillarScores.dataPackAndDds,
       max: 15,
       locked: false

@@ -65,7 +65,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     executiveSummaryEs:
       'Las importaciones de madera de la Unión Europea procedentes de los seis países de la Cuenca del Congo sumaron 772,6 millones USD en 2023. Este módulo explica por qué las PYME madereras no tienen prórroga más allá del {{deadline_eutr}} para la madera ex-EUTR, cómo funcionan los 3 candados acumulativos del artículo 3 y los 8 pilares de legalidad (art. 2(40)), y cómo evitar la «trampa del bajo riesgo».',
     storyBridgeEs:
-      'Capítulo 1: Antes de abrir un formulario o mapa GPS, entendamos por qué el mercado europeo aplica hoy el EUDR y qué cambia en la práctica para su empresa en la Cuenca del Congo.',
+      'Capítulo 1: Antes de abrir un formulario o mapa GPS, entendamos por qué el mercado europeo aplica hoy el EUDR y qué cambia en la práctica para tu empresa en la Cuenca del Congo.',
     learningGoalsEs: [
       'Comprender la exposición comercial de la Cuenca del Congo (772,6 M USD) y la regla de cero prórroga PYME ({{deadline_eutr}})',
       'Dominar los 3 pilares acumulativos (art. 3) y distinguir deforestación, degradación forestal y legalidad',
@@ -95,7 +95,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           roleEs: 'Representante de productores de madera tropical',
           quoteEs:
             'La madera hoy ya no es una materia prima neutra como hace décadas; es un producto regulado. Un lote sin documentación y un lote con expediente completo son dos productos totalmente distintos en el mercado.',
-          takeawayEs: 'Sin expediente de trazabilidad completo, su madera pierde acceso y valor en Europa.'
+          takeawayEs: 'Sin expediente de trazabilidad completo, tu madera pierde acceso y valor en Europa.'
         },
         callout: {
           titleEs: 'Un solo envío, tres filtros obligatorios',
@@ -106,12 +106,12 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Los 3 Candados',
         titleEs: 'Los 3 candados acumulativos (Art. 3) y deforestación vs. degradación',
         paragraphsEs: [
-          'Imagine la entrada al mercado europeo como una puerta con tres cerraduras que deben abrirse JUNTAS: (1) Libre de deforestación Y degradación forestal desde el {{cutoff}} (art. 3(a)); (2) Producida legalmente en el país de aprovechamiento (art. 3(b)); y (3) Cubierta por una Declaración de Diligencia Debida electrónica en TRACES-NT (art. 3(c)).',
+          'Imagina la entrada al mercado europeo como una puerta con tres cerraduras que deben abrirse JUNTAS: (1) Libre de deforestación Y degradación forestal desde el {{cutoff}} (art. 3(a)); (2) Producida legalmente en el país de aprovechamiento (art. 3(b)); y (3) Cubierta por una Declaración de Diligencia Debida electrónica en TRACES-NT (art. 3(c)).',
           'La madera afronta una prueba más estricta que el cacao o la soja: además de cero deforestación (conversión agrícola), debe superar la prueba de degradación forestal (sin conversión de bosque primario o regenerado naturalmente en plantación u otra tierra boscosa). La tala selectiva sostenible bajo plan de manejo aprobado sigue siendo plenamente conforme.'
         ],
         explorable: {
-          titleEs: 'Simulador interactivo: Pruebe los 3 candados del Artículo 3',
-          promptEs: 'Seleccione un escenario de campo para ver si la puerta del mercado UE se abre o se bloquea:',
+          titleEs: 'Simulador interactivo: Prueba los 3 candados del Artículo 3',
+          promptEs: 'Selecciona un escenario de campo para ver si la puerta del mercado UE se abre o se bloquea:',
           states: [
             {
               id: 'legal_clearing',
@@ -151,7 +151,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Los 8 ámbitos legales (Art. 2(40)), Anexo I y control CITES',
         paragraphsEs: [
           'El EUDR amplía la legalidad mucho más allá de los permisos forestales: el artículo 2(40) exige pruebas verificables en 8 ámbitos legales del país de cosecha (uso de tierra, medio ambiente, reglas forestales/regeneración, derechos de terceros, trabajo, derechos humanos, CLPI/FPIC y fiscalidad/aduanas).',
-          'En paralelo, ejecute dos filtros inmediatos: (1) código SA (capítulo 44 incl. carbón 4402, madera perfilada 4409, tableros 4410–4411, marcos 4414, carpintería 4418, construcciones prefabricadas de madera 9406 10, pasta/papel 47–48, asientos de madera ex 9401 y muebles 9403 están DENTRO; libros impresos Cap. 49, envases usados solo para transportar otra mercancía ex 4415 y madera 100 % reciclada están EXCLUIDOS), y (2) nombre comercial y científico en latín validado en EPPO (art. 9(1)(a) y FAQ 7.29) para detectar especies CITES Apéndice II (#15: tope 10 kg/envío; #17: exclusión de muebles acabados; el ébano africano Diospyros crassiflora no es CITES).'
+          'En paralelo, ejecuta dos filtros inmediatos: (1) código SA (capítulo 44 incl. carbón 4402, madera perfilada 4409, tableros 4410–4411, marcos 4414, carpintería 4418, construcciones prefabricadas de madera 9406 10, pasta/papel 47–48, asientos de madera ex 9401 y muebles 9403 están DENTRO; libros impresos Cap. 49, envases usados solo para transportar otra mercancía ex 4415 y madera 100 % reciclada están EXCLUIDOS), y (2) nombre comercial y científico en latín validado en EPPO (art. 9(1)(a) y FAQ 7.29) para detectar especies CITES Apéndice II (#15: tope 10 kg/envío; #17: exclusión de muebles acabados; el ébano africano Diospyros crassiflora no es CITES).'
         ],
         table: {
           headersEs: ['Categoría', 'Códigos SA / Especies exactas', 'Consecuencia operativa'],
@@ -179,24 +179,24 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         deepDive: {
           titleEs: 'Hoja de ruta inmediata en 5 pasos y Dos casos prácticos (Camerún y RCA)',
           paragraphsEs: [
-            'Caso A — Aserradero camerunés (Sapelli SA 4407 FOB Duala): Camerún = Riesgo Estándar. El importador belga presenta la DDS; el aserradero camerunés NO abre cuenta TRACES-NT, pero entrega registros SIGIF 2 + GeoJSON de 6 decimales + 8 pilares.',
+            'Caso A — Aserradero camerunés (Sapelli SA 4407 FOB Duala): Camerún = Riesgo Estándar. El importador belga presenta la DDD (DDS); el aserradero camerunés NO abre cuenta TRACES-NT, pero entrega registros SIGIF 2 + GeoJSON de 6 decimales + 8 pilares.',
             'Caso B — Exportador de RCA (Padouk vía Duala): Aunque RCA es Bajo Riesgo, el Padouk activa CITES Apéndice II (Export + Import UE + NDF) y el tránsito por Camerún exige precintos de corredor CEMAC bajo el Art. 13(1).'
           ],
           table: {
             headersEs: ['Paso', 'Acción concreta hoy'],
             rowsEs: [
-              ['1. Rol', 'Confirmar FOB/CIF (proveedor de Data Pack) vs. DDP (EORI UE + TRACES-NT).'],
+              ['1. Rol', 'Confirmar FOB/CIF (proveedor de paquete de datos) vs. DDP (EORI UE + TRACES-NT).'],
               ['2. GPS', 'Capturar WGS84 con 6 decimales (<= 4 ha punto, > 4 ha polígono cerrado).'],
               ['3. Legalidad', 'Indexar los 8 pilares Art. 2(40) + permisos CITES cuando corresponda.'],
               ['4. Patio de trozas', 'Separar físicamente madera UE vs. mercado local (cero balance de masas).'],
-              ['5. Data Pack', 'Comprimir PDF (< 2 MB) y GeoJSON (< 25 MB) antes del embarque.']
+              ['5. Paquete de datos', 'Comprimir PDF (< 2 MB) y GeoJSON (< 25 MB) antes del embarque.']
             ]
           }
         },
         quickCheck: {
-          personaEs: 'Mensaje de su transitario en Duala',
+          personaEs: 'Mensaje de tu transitario en Duala',
           questionEs:
-            '«¡Buenas noticias! La RCA está clasificada como Bajo Riesgo por la UE. Podemos embarcar su contenedor de Padouk sin polígonos GPS ni permiso de importación CITES UE, ¿verdad?»',
+            '«¡Buenas noticias! La RCA está clasificada como Bajo Riesgo por la UE. Podemos embarcar tu contenedor de Padouk sin polígonos GPS ni permiso de importación CITES UE, ¿verdad?»',
           options: [
             { id: 'A', labelEs: 'Sí: el Bajo Riesgo exime del GPS y agiliza la aduana.' },
             {
@@ -213,7 +213,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     takeawaysEs: [
       '772,6 M USD en exportaciones de madera de la Cuenca del Congo afrontan la fecha vinculante {{deadline_eutr}} (sin prórroga PYME 2027 para madera EUTR).',
       'Tres candados acumulativos: cero deforestación/degradación post-{{cutoff}}, 8 pilares legales (Art. 2(40)) y DDS previa a aduana.',
-      'Abra ahora el taller práctico para inicializar su perfil compartido de envío en 60 segundos.'
+      'Abre ahora el taller práctico para inicializar tu perfil compartido de envío en 60 segundos.'
     ]
   },
 
@@ -223,7 +223,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     executiveSummaryEs:
       'Aproximadamente la mitad del trabajo del EUTR (2013–2023) sigue siendo útil, pero el EUDR multiplica por más de 6,5 el volumen de madera regulado (de 132 M a >860 M m³ RWE/año; Köthke et al., 2023) y sustituye los expedientes en papel a posteriori por DDS electrónicas preaduana vinculadas al Código Aduanero de la Unión (CAU).',
     storyBridgeEs:
-      'Capítulo 2: Su perfil de envío está listo. Paradójicamente, los exportadores con experiencia sufren las trampas más duras al asumir que sus viejos hábitos EUTR o FSC bastan. Separemos lo que continúa de lo que cambia.',
+      'Capítulo 2: Tu perfil de envío está listo. Paradójicamente, los exportadores con experiencia sufren las trampas más duras al asumir que sus viejos hábitos EUTR o FSC bastan. Separemos lo que continúa de lo que cambia.',
     learningGoalsEs: [
       'Separar las 3 bases reutilizables del EUTR de los 7 cambios estructurales del EUDR',
       'Comprender el salto ×6,5 en volumen regulado (132 M → 860 M m³ RWE, 87 % → 93 %)',
@@ -235,7 +235,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Cambio ×6,5',
         titleEs: 'La mitad del trabajo se conserva — la otra mitad crece 6,5 veces',
         paragraphsEs: [
-          'Buena noticia para empresas familiarizadas con el antiguo EUTR: cerca de la mitad de sus archivos de legalidad siguen sirviendo (prohibición de madera ilegal, control de país de cosecha, archivo de permisos).',
+          'Buena noticia para empresas familiarizadas con el antiguo EUTR: cerca de la mitad de tus archivos de legalidad siguen sirviendo (prohibición de madera ilegal, control de país de cosecha, archivo de permisos).',
           'Sin embargo, la escala cambia drásticamente: al sumar el comercio intra-UE, las exportaciones desde la UE y nuevos productos (carbón vegetal 4402, asientos 9401), el EUDR multiplica por más de 6,5 el volumen regulado — ¡de 132 millones a más de 860 millones de m³ RWE al año!'
         ],
         chart: {
@@ -273,26 +273,26 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Stock transitorio',
         titleEs: 'Existencias transitorias: gestión de trozas cortadas antes del 29 de junio de 2023',
         paragraphsEs: [
-          'Dos fechas rigen cada lote antiguo: la fecha de aprovechamiento y la fecha de introducción en el mercado UE. El operador soporta la carga de la prueba (partes de corta, conocimientos de embarque, CMR, aduanas). Al reexportar stock transitorio exento, declare la referencia convencional {{transitional_ref}} (FAQ 9.2).',
+          'Dos fechas rigen cada lote antiguo: la fecha de aprovechamiento y la fecha de introducción en el mercado UE. El operador soporta la carga de la prueba (partes de corta, conocimientos de embarque, CMR, aduanas). Al reexportar stock transitorio exento, declara la referencia convencional {{transitional_ref}} (FAQ 9.2).',
           'Trampa de mezcla (FAQ 9.3–9.4): mezclar trozas de 2022 sin geolocalización con trozas nuevas de 2027 sin separación verificable por lote anula la exención transitoria de todo el envío.'
         ],
         explorable: {
-          titleEs: 'Explorador de stock transitorio: ¿Qué ley rige su lote?',
-          promptEs: 'Elija fecha de cosecha y fecha de entrada en la UE para un lote de madera aserrada (SA 4407):',
+          titleEs: 'Explorador de stock transitorio: ¿Qué ley rige tu lote?',
+          promptEs: 'Elige fecha de cosecha y fecha de entrada en la UE para un lote de madera aserrada (SA 4407):',
           states: [
             {
               id: 'pre2023_in_2027',
               labelEs: 'Cosechada antes del 29 jun 2023 → Introducida en 2027',
-              headlineEs: 'Aplica EUTR (Exenta de DDS hasta {{transitional_end}})',
+              headlineEs: 'Aplica EUTR (Exenta de DDD hasta {{transitional_end}})',
               explanationEs:
-                'Conserve pruebas fechadas (partes de corta / conocimiento de embarque). En reexportación, declare el código convencional {{transitional_ref}}.'
+                'Conserva pruebas fechadas (partes de corta / conocimiento de embarque). En reexportación, declara el código convencional {{transitional_ref}}.'
             },
             {
               id: '2024_in_2027',
               labelEs: 'Cosechada en 2024 → Introducida en febrero de 2027',
               headlineEs: 'EUDR COMPLETO OBLIGATORIO (Cero prórroga PYME)',
               explanationEs:
-                'Toda madera cortada desde el 29 de junio de 2023 e introducida en la UE desde el {{deadline_eutr}} exige DDS completa, GeoJSON de parcela y 8 pilares legales.'
+                'Toda madera cortada desde el 29 de junio de 2023 e introducida en la UE desde el {{deadline_eutr}} exige DDD completa, GeoJSON de parcela y 8 pilares legales.'
             },
             {
               id: 'mixed_yard',
@@ -318,11 +318,11 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         callout: {
           titleEs: 'Sin prórroga PYME 2027 para madera cubierta por el EUTR',
-          bodyEs: 'Si su aserradero exporta trozas, madera aserrada, tableros o muebles ya cubiertos por el EUTR, la fecha límite del {{deadline_eutr}} aplica aunque sea una pequeña empresa.'
+          bodyEs: 'Si tu aserradero exporta trozas, madera aserrada, tableros o muebles ya cubiertos por el EUTR, la fecha límite del {{deadline_eutr}} aplica aunque sea una pequeña empresa.'
         },
         quickCheck: {
           personaEs: 'Gerente de aserradero en Camerún',
-          questionEs: 'Su aserradero tiene 18 empleados y exporta madera aserrada de Sapelli (código SA 4407) a Amberes. ¿Cuál es su fecha límite vinculante bajo el EUDR?',
+          questionEs: 'Tu aserradero tiene 18 empleados y exporta madera aserrada de Sapelli (código SA 4407) a Amberes. ¿Cuál es tu fecha límite vinculante bajo el EUDR?',
           options: [
             { id: 'sme_2027', labelEs: '{{deadline_non_eutr}} (por ser pequeña empresa)' },
             { id: 'eutr_2026', labelEs: '{{deadline_eutr}} (sin prórroga PYME para madera ya cubierta por EUTR)' },
@@ -335,7 +335,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     takeawaysEs: [
       'Aproximadamente el 50 % del trabajo EUTR se reutiliza, pero el volumen regulado se multiplica por 6,5 (860 M+ m³ RWE).',
       'Abandone 5 hábitos obsoletos: prórroga PYME 2027 para madera EUTR, mapa global de concesión, DUA casilla 44, vía verde y mezcla de stocks antiguos.',
-      'En el taller práctico, ponga a prueba sus reflejos con 5 tarjetas trampa y el asistente de stock transitorio.'
+      'En el taller práctico, pon a prueba tus reflejos con 5 tarjetas trampa y el asistente de stock transitorio.'
     ]
   },
 
@@ -372,7 +372,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           roleEs: 'Representante del comercio europeo de madera',
           quoteEs:
             'Con las simplificaciones del EUDR, los únicos que ahora cargan con toda la responsabilidad son los importadores — y nuestros miembros importadores son casi todos pequeñas empresas, no grandes multinacionales.',
-          takeawayEs: 'Por eso los compradores europeos exigen Data Packs impecables: su pequeña empresa asume el 100 % del riesgo legal.'
+          takeawayEs: 'Por eso los compradores europeos exigen paquetes de datos impecables: su pequeña empresa asume el 100 % del riesgo legal.'
         }
       },
       'm3-ch2': {
@@ -380,32 +380,32 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Incoterms (FOB/CIF vs. DDP), puerta EORI y llevar «dos sombreros»',
         paragraphsEs: [
           'Una empresa fuera de la UE solo puede acceder a TRACES-NT si posee un número EORI emitido por un Estado miembro UE (o prefijo «XI» de Irlanda del Norte), lo cual solo ocurre cuando despacha en aduana UE por sí misma (típicamente en venta DDP).',
-          'En DDP se activa la regla de Doble Operador del Art. 7: el exportador no-UE presenta una DDS con su EORI Y el primer comprador establecido en la UE que revende madera Anexo I también se considera Operador. Los Representantes Autorizados (Art. 6) deben estar establecidos en la UE, y el operador mandante conserva la responsabilidad legal íntegra.'
+          'En DDP se activa la regla de Doble Operador del Art. 7: el exportador no-UE presenta una DDD (DDS) con su EORI Y el primer comprador establecido en la UE que revende madera Anexo I también se considera Operador. Los Representantes Autorizados (Art. 6) deben estar establecidos en la UE, y el operador mandante conserva la responsabilidad legal íntegra.'
         ],
         explorable: {
-          titleEs: 'Enrutador de rol interactivo: Cambie el Incoterm o el centro de proceso',
-          promptEs: 'Observe cómo cambian al instante las obligaciones de EORI y TRACES-NT:',
+          titleEs: 'Enrutador de rol interactivo: Cambia el Incoterm o el centro de proceso',
+          promptEs: 'Observa cómo cambian al instante las obligaciones de EORI y TRACES-NT:',
           states: [
             {
               id: 'fob',
               labelEs: 'Aserradero CEMAC → FOB Duala / CIF Amberes',
               headlineEs: 'No necesita cuenta TRACES-NT ni número EORI',
               explanationEs:
-                'Su comprador UE es el Operador Aguas Arriba. Su trabajo: entregar un Data Pack completo (GeoJSON < 25 MB, especie en latín, netWeight kg, legalidad en 8 pilares y tránsito).'
+                'Tu comprador UE es el Operador Aguas Arriba. Tu trabajo: entregar un paquete de datos completo (GeoJSON < 25 MB, especie en latín, netWeight kg, legalidad en 8 pilares y tránsito).'
             },
             {
               id: 'ddp',
               labelEs: 'Exportador CEMAC que despacha aduana en la UE (DDP)',
               headlineEs: 'Operador No-UE (Art. 7): EORI UE/XI + DDS obligatorios',
               explanationEs:
-                'Debe presentar la DDS en TRACES-NT antes de aduana. Además, su primer cliente UE que revenda madera Anexo I también se considera Operador.'
+                'Debes presentar la DDD (DDS) en TRACES-NT antes de aduana. Además, tu primer cliente UE que revenda madera Anexo I también se considera Operador.'
             },
             {
               id: 'third_country',
               labelEs: 'Trozas Gabón → Fábrica en China → Muebles en Róterdam',
               headlineEs: 'Trampa 2: El comprador UE es Operador AGUAS ARRIBA (¡no aguas abajo!)',
               explanationEs:
-                'Ninguna DDS previa cubre muebles fabricados en un tercer país: el importador europeo debe recopilar los polígonos GeoJSON y pruebas legales originales de Gabón.'
+                'Ninguna DDD (DDS) previa cubre muebles fabricados en un tercer país: el importador europeo debe recopilar los polígonos GeoJSON y pruebas legales originales de Gabón.'
             }
           ]
         },
@@ -413,11 +413,11 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           roleEs: 'Concesionario y exportador de madera tropical (grupo integrado)',
           quoteEs:
             'Llevamos dos sombreros. Nuestras empresas en países productores están fuera de la UE: solo entregan datos. Luego nuestra pequeña oficina comercial en un Estado miembro importa de nuestras propias empresas y lleva el sombrero de Operador UE.',
-          takeawayEs: 'Separe claramente la preparación de datos en el aserradero africano del envío en TRACES-NT por la filial europea.'
+          takeawayEs: 'Separa claramente la preparación de datos en el aserradero africano del envío en TRACES-NT por la filial europea.'
         },
         callout: {
           titleEs: 'FOB/CIF frente a DDP: una línea legal nítida',
-          bodyEs: 'Si vende FOB Duala o CIF Amberes, su comprador UE presenta la Declaración en TRACES-NT. Usted solo abre cuenta TRACES-NT si vende DDP y despacha aduana dentro de Europa.'
+          bodyEs: 'Si vendes FOB Duala o CIF Amberes, tu comprador UE presenta la Declaración en TRACES-NT. Tú solo abre cuenta TRACES-NT si vende DDP y despacha aduana dentro de Europa.'
         }
       },
       'm3-ch3': {
@@ -430,7 +430,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         deepDive: {
           titleEs: 'Respuesta lista para usar ante un comprador UE mal informado',
           paragraphsEs: [
-            'Utilice o descargue este texto listo siempre que un comprador europeo exija erróneamente un acceso TRACES-NT o ID de Declaración Simplificada en un contrato FOB/CIF:'
+            'Usa o descarga este texto listo siempre que un comprador europeo exige erróneamente un acceso TRACES-NT o ID de Declaración Simplificada en un contrato FOB/CIF:'
           ],
           table: {
             headersEs: ['Paso', 'Modelo en Francés (Exportador FOB/CIF)', 'English Model (FOB/CIF Exporter)'],
@@ -446,7 +446,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
                 'Your company, as first placer on the EU market, is the Upstream Operator responsible for submitting the DDS prior to customs (Art. 2(15)).'
               ],
               [
-                '3. Data Pack',
+                '3. Paquete de datos',
                 'Ci-joint notre Data Pack complet : GeoJSON WGS84 (<25 Mo), nom latin & CITES, netWeight (kg) et preuves indexées des 8 piliers Art. 2(40).',
                 'Attached is our complete Buyer-Ready Data Pack: validated WGS84 GeoJSON (<25 MB), Latin species & CITES, netWeight (kg), and indexed 8-pillar legality & transit proofs.'
               ]
@@ -455,20 +455,20 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         quickCheck: {
           personaEs: 'Director comercial en Bata',
-          questionEs: 'Vende un contenedor de madera aserrada CIF Valencia (España). Su comprador exige que usted abra una cuenta TRACES-NT y presente la Declaración antes del embarque. ¿Quién es el Operador legal?',
+          questionEs: 'Vende un contenedor de madera aserrada CIF Valencia (España). Su comprador exige que tú abra una cuenta TRACES-NT y presente la Declaración antes del embarque. ¿Quién es el Operador legal?',
           options: [
-            { id: 'fob_mill', labelEs: 'Su aserradero, porque la madera procede de fuera de la UE.' },
+            { id: 'fob_mill', labelEs: 'Tu aserradero, porque la madera procede de fuera de la UE.' },
             { id: 'eu_buyer', labelEs: 'Su comprador español, porque él despacha la aduana en la UE.' },
             { id: 'both_file', labelEs: 'Ambos deben presentar Declaraciones separadas para el mismo contenedor.' }
           ],
-          explanationEs: 'Bajo FOB o CIF, el importador UE que despacha aduana en Europa es el Operador que presenta en TRACES-NT. Usted entrega un Data Pack completo.'
+          explanationEs: 'Bajo FOB o CIF, el importador UE que despacha aduana en Europa es el Operador que presenta en TRACES-NT. Tú entrega un paquete de datos completo.'
         }
       }
     },
     takeawaysEs: [
       'El cumplimiento fluye hacia atrás desde la aduana UE (N.º Ref. DDS) hasta la parcela forestal.',
       'FOB/CIF = sin cuenta TRACES-NT ni EORI; DDP = Operador No-UE (Art. 7) con EORI UE/XI obligatorio.',
-      'En el taller práctico, responda al correo del comprador mal informado y fije su rol compartido.'
+      'En el taller práctico, responde al correo del comprador mal informado y fije tu rol compartido.'
     ]
   },
 
@@ -506,7 +506,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         voice: {
           roleEs: 'Representante de una federación europea de comercio de madera',
           quoteEs:
-            'Las concesiones tropicales tienen toda la información y un SIG con sus coordenadas. Todo está ahí, pero no saben exactamente qué entregar y envían 500 megabytes y 100 documentos que desbordan a los equipos europeos.',
+            'Las concesiones tropicales tienen toda la información y un SIG con tus coordenadas. Todo está ahí, pero no saben exactamente qué entregar y envían 500 megabytes y 100 documentos que desbordan a los equipos europeos.',
           takeawayEs: 'Exporte solo las parcelas activas aprovechadas (assiettes de coupe), nunca archivos de toda la concesión.'
         }
       },
@@ -514,7 +514,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: '8 Errores GeoJSON',
         titleEs: 'Los 8 errores GeoJSON rechazados por TRACES-NT y la trampa de truncamiento',
         paragraphsEs: [
-          'TRACES-NT exige estrictamente RFC 7946 GeoJSON en WGS84 (EPSG:4326), en orden [longitud, latitud] con 6 decimales (~10 cm). Para la Cuenca del Congo, invertir a [latitud, longitud] ¡desplaza su bosque al océano Índico frente a Somalia!',
+          'TRACES-NT exige estrictamente RFC 7946 GeoJSON en WGS84 (EPSG:4326), en orden [longitud, latitud] con 6 decimales (~10 cm). Para la Cuenca del Congo, invertir a [latitud, longitud] ¡desplaza tu bosque al océano Índico frente a Somalia!',
           'Trampa sutil de truncamiento (§9.5): TRACES-NT trunca los dígitos más allá del 6.º decimal. Dos puntos demasiado próximos (-5.8227391234 y -5.8227394567) colapsan en un solo punto (-5.822739) y generan una autointersección fatal. En bordes rectos, 7 vértices limpios superan a 168 puntos redundantes (FAQ 7.16) para mantenerse muy por debajo de 25 MB.'
         ],
         table: {
@@ -530,7 +530,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         explorable: {
           titleEs: 'Probador de geometría TRACES-NT: ¿Pasa este archivo?',
-          promptEs: 'Haga clic en una geometría habitual de la Cuenca del Congo para ver el veredicto del validador:',
+          promptEs: 'Haz clic en una geometría habitual de la Cuenca del Congo para ver el veredicto del validador:',
           states: [
             {
               id: 'point_5ha',
@@ -551,13 +551,13 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
               labelEs: 'Polígono AAC cerrado · [lon, lat] · 6 dec. · Area numérico',
               headlineEs: 'VALIDADO — Listo para subir a TRACES-NT (< 25 MB)',
               explanationEs:
-                'Cero cruces (turf.kinks = 0), anillo exterior cerrado, 6 decimales limpios y Area numérico: listo para adjuntar a la DDS.'
+                'Cero cruces (turf.kinks = 0), anillo exterior cerrado, 6 decimales limpios y Area numérico: listo para adjuntar a la DDD (DDS).'
             }
           ]
         },
         callout: {
-          titleEs: 'Trunque a 6 decimales — nunca redondee ni envíe toda la concesión',
-          bodyEs: 'TRACES-NT limita cada carga a 25 MB. Envíe solo las parcelas activas aprovechadas con coordenadas truncadas a 6 decimales y sin huecos.'
+          titleEs: 'Trunque a 6 decimales — nunca redondee ni envía toda la concesión',
+          bodyEs: 'TRACES-NT limita cada carga a 25 MB. Envía solo las parcelas activas aprovechadas con coordenadas truncadas a 6 decimales y sin huecos.'
         }
       },
       'm4-ch3': {
@@ -577,7 +577,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         deepDive: {
           titleEs: 'Procedimiento de campo en 5 pasos (del bloque de corta al comprador UE)',
-          paragraphsEs: ['Aplique este protocolo 100 % sin conexión en cada parcela anual de corta (assiette de coupe):'],
+          paragraphsEs: ['Aplica este protocolo 100 % sin conexión en cada parcela anual de corta (assiette de coupe):'],
           table: {
             headersEs: ['Paso', 'Acción en campo / aserradero', 'Objetivo de verificación'],
             rowsEs: [
@@ -591,7 +591,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         quickCheck: {
           personaEs: 'Técnico SIG forestal',
-          questionEs: 'Su equipo midió un bloque de corta de 6 hectáreas (6 ha) que rodea un pequeño enclave agrícola. ¿Cómo debe exportar el GeoJSON para TRACES-NT?',
+          questionEs: 'Tu equipo midió un bloque de corta de 6 hectáreas (6 ha) que rodea un pequeño enclave agrícola. ¿Cómo debe exportar el GeoJSON para TRACES-NT?',
           options: [
             { id: 'center_point', labelEs: 'Un único punto GPS en el centro de la parcela de 6 ha.' },
             { id: 'polygon_hole', labelEs: 'Un polígono único con un agujero interior para el enclave.' },
@@ -604,7 +604,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     takeawaysEs: [
       'Mapee solo las parcelas activas aprovechadas (no cada árbol ni toda la concesión) en WGS84 con 6 decimales.',
       '<= 4 ha = Punto o Polígono; > 4 ha = Polígono cerrado sin huecos ni cruces, <= 25 MB.',
-      'En el taller práctico, repare un GeoJSON dañado sin conexión en el lienzo esquemático.'
+      'En el taller práctico, repara un GeoJSON dañado sin conexión en el lienzo esquemático.'
     ]
   },
 
@@ -614,7 +614,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     executiveSummaryEs:
       'Un GeoJSON impecable fracasa al instante si trozas sin GPS se mezclan en la puerta del aserradero. Este módulo explica por qué el EUDR prohíbe el balance de masas (incluido FSC Mix Credit), cómo la «declaración en exceso» permite aserrar por lotes sin etiquetar cada tabla a un árbol, cómo la tolerancia FAO ±15 % detecta el blanqueo y cómo documentar los 5 puestos exclusivos CEMAC del corredor RCA–Duala.',
     storyBridgeEs:
-      'Capítulo 5: Sus parcelas están validadas. Ahora las trozas entran al patio del aserradero y viajan hacia el puerto. Veamos cómo evitar que un solo camión sin verificar descalifique todo su envío.',
+      'Capítulo 5: Sus parcelas están validadas. Ahora las trozas entran al patio del aserradero y viajan hacia el puerto. Veamos cómo evitar que un solo camión sin verificar descalifique todo tu envío.',
     learningGoalsEs: [
       'Entender por qué los aserraderos usan segregación por lotes (y no trazabilidad tabla por árbol)',
       'Aplicar la prohibición del balance de masas y la «declaración en exceso» acotada (FIFO 200 %)',
@@ -657,7 +657,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         explorable: {
           titleEs: 'Prueba de estrés de Cadena de Custodia: Mezcla y Rendimiento',
-          promptEs: 'Seleccione un escenario de aserradero para ver si el contenedor supera la auditoría aduanera:',
+          promptEs: 'Selecciona un escenario de aserradero para ver si el contenedor supera la auditoría aduanera:',
           states: [
             {
               id: 'mix_20pct',
@@ -688,10 +688,10 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Hubs en terceros países (China/India) y el corredor RCA → Camerún → Duala',
         paragraphsEs: [
           'Los datos WITS 2024 confirman importantes flujos de la Cuenca del Congo procesados en China e India antes de entrar en Bélgica, Chequia y Austria. Regla estricta: el nivel de riesgo sigue siempre al país de COSECHA (p. ej., Gabón Bajo Riesgo), nunca al centro de transformación, y el GeoJSON debe llegar intacto al importador UE.',
-          'En RCA (sin salida al mar; ~11 % del PIB y ~13 % de exportaciones; TRAFFIC, 2023), la madera cruza Camerún (Riesgo Estándar) hacia Duala. Bajo la Orden camerunesa N.º 00135/MINFOF/CAB (22 oct. 2020), 5 de sus 19 puestos son de tránsito CEMAC exclusivo obligatorio. Para cumplir el Art. 13(1), reúna carta de porte RCA, visados de los 5 puestos CEMAC, registro continuo de precintos y manifiesto de Duala.'
+          'En RCA (sin salida al mar; ~11 % del PIB y ~13 % de exportaciones; TRAFFIC, 2023), la madera cruza Camerún (Riesgo Estándar) hacia Duala. Bajo la Orden camerunesa N.º 00135/MINFOF/CAB (22 oct. 2020), 5 de sus 19 puestos son de tránsito CEMAC exclusivo obligatorio. Para cumplir el Art. 13(1), reúne carta de porte RCA, visados de los 5 puestos CEMAC, registro continuo de precintos y manifiesto de Duala.'
         ],
         table: {
-          headersEs: ['Etapa corredor RCA–Duala', 'Regla regulatoria', 'Prueba para el Data Pack'],
+          headersEs: ['Etapa corredor RCA–Duala', 'Regla regulatoria', 'Prueba para el paquete de datos'],
           rowsEs: [
             ['1. Punto carga RCA', 'Segregación física + carta de porte en papel LAS/AVA RCA', 'Carta de porte firmada, ID lote, precinto inicial'],
             ['2. Puestos CEMAC Camerún', 'Orden 00135: 5 puestos exclusivos de 19 + códigos de barras SIGIF 2', 'Sello de entrada fronteriza + registro puesto CEMAC'],
@@ -709,14 +709,14 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           titleEs: 'Protocolo de planta en 4 pasos: Segregación física en aserradero PYME',
           paragraphsEs: [
             '1. Patio dedicado: delimite físicamente una zona «LOTE UE — GPS VERIFICADO» con código de pintura vinculado a números de tala SIGIF/SIVL.',
-            '2. Turno de aserrado dedicado: limpie la línea antes de cortar un lote UE; registre hora inicio/fin, entrada de trozas (m³), salida aserrada (m³) y netWeight pesado (kg, sin palés).',
+            '2. Turno de aserrado dedicado: limpie la línea antes de cortar un lote UE; registra hora inicio/fin, entrada de trozas (m³), salida aserrada (m³) y netWeight pesado (kg, sin palés).',
             '3. Puerta de cuarentena inmediata: cualquier camión sin polígonos validados o con precinto roto pasa al patio «NO-UE» — jamás se mezcla.',
             '4. Dosier tránsito RCA → Duala: escanee y agrupe carta de porte RCA, visados de los 5 puestos CEMAC (Orden 00135), registro de precintos y B/L de Duala.'
           ]
         },
         quickCheck: {
           personaEs: 'Jefe de aserradero en Camerún',
-          questionEs: 'Su aserradero recibe 100 m³ de trozas de Sapelli y reporta 72 m³ de madera aserrada (72 % de rendimiento). ¿Qué sucede en el control volumétrico?',
+          questionEs: 'Tu aserradero recibe 100 m³ de trozas de Sapelli y reporta 72 m³ de madera aserrada (72 % de rendimiento). ¿Qué sucede en el control volumétrico?',
           options: [
             { id: 'pass_72', labelEs: 'Pasa sin problema: mayor rendimiento significa mayor eficiencia.' },
             { id: 'flag_72', labelEs: 'Alerta antiblanqueo: supera el margen FAO (±15 % sobre ~42 %) y sugiere entrada oculta de trozas sin GPS.' },
@@ -727,9 +727,9 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
       }
     },
     takeawaysEs: [
-      'Cero balance de masas: ponga en cuarentena inmediata cualquier camión con madera sin geolocalizar.',
+      'Cero balance de masas: pon en cuarentena inmediata cualquier camión con madera sin geolocalizar.',
       'Concilie los rendimientos (35–48 %, tope FAO +15 %) y el peso neto pesado (netWeight kg).',
-      'En el taller práctico, supere la simulación de 72 h en aserradero y tránsito y exporte su ficha de pruebas.'
+      'En el taller práctico, supera la simulación de 72 h en aserradero y tránsito y exporta tu ficha de pruebas.'
     ]
   },
 
@@ -779,11 +779,11 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           roleEs: 'Representante del comercio europeo de madera',
           quoteEs:
             'Con una licencia FLEGT, la parte de legalidad está cubierta, pero aun así tiene que recopilar los datos de geolocalización e introducirlo todo en el sistema.',
-          takeawayEs: 'Reutilice las matrices de legalidad AVA como prueba Art. 2(40), pero nunca prometa una licencia FLEGT.'
+          takeawayEs: 'Reusa las matrices de legalidad AVA como prueba Art. 2(40), pero nunca prometas una licencia FLEGT.'
         },
         explorable: {
           titleEs: 'Detector de trampas legales: Bajo Riesgo, AVA y CITES II',
-          promptEs: 'Haga clic en una afirmación habitual para verificar qué exigen exactamente el EUDR y CITES:',
+          promptEs: 'Haz clic en una afirmación habitual para verificar qué exigen exactamente el EUDR y CITES:',
           states: [
             {
               id: 'low_risk_no_geo',
@@ -804,13 +804,13 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
               labelEs: '«Cargamos Doussié (Afzelia) ahora y sacamos el CITES UE en ruta»',
               headlineEs: 'INCAUTACIÓN ADUANERA — ¡CITES UE tarda hasta 26–30 meses!',
               explanationEs:
-                'Afzelia, Pterocarpus, Khaya y Pericopsis elata son CITES Apéndice II: obtenga Permiso Export + NDF + Permiso Import UE ANTES de embarcar.'
+                'Afzelia, Pterocarpus, Khaya y Pericopsis elata son CITES Apéndice II: obtén Permiso Export + NDF + Permiso Import UE ANTES de embarcar.'
             }
           ]
         },
         callout: {
           titleEs: 'Ningún país de la Cuenca del Congo emite licencias FLEGT',
-          bodyEs: 'Incluso con un AVA firmado, nunca prometa una licencia FLEGT al comprador UE. Use las matrices AVA para ordenar los 8 pilares y adjunte siempre su GeoJSON.'
+          bodyEs: 'Incluso con un AVA firmado, nunca prometas una licencia FLEGT al comprador UE. Usa las matrices AVA para ordenar los 8 pilares y adjunta siempre tu GeoJSON.'
         }
       },
       'm6-ch3': {
@@ -818,7 +818,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Retrasos CITES en la UE (¡hasta 30 meses!) y Plantilla bilingüe de requerimiento',
         paragraphsEs: [
           'CITES opera por una vía jurídica totalmente separada del EUDR. Según el Informe ATIBT 2025, los plazos de permisos de importación CITES en Estados miembros UE varían enormemente: hasta 26 meses en Bélgica (y más de 30 meses en expedientes multipaís), frente a ~4 meses en Francia y menos de 1 mes en España. El Padouk ha sufrido bloqueos de hasta 10 meses.',
-          'NUNCA cargue un contenedor de especies CITES Apéndice II hasta tener en mano el Permiso de Exportación, el dictamen de extracción no perjudicial (DENP/NDF) y el Permiso de Importación UE emitido.'
+          'NUNCA carga un contenedor de especies CITES Apéndice II hasta tener en mano el Permiso de Exportación, el dictamen de extracción no perjudicial (DENP/NDF) y el Permiso de Importación UE emitido.'
         ],
         chart: {
           titleEs: 'Plazos documentados de permisos de importación CITES en la UE (ATIBT 2025)',
@@ -831,7 +831,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         deepDive: {
           titleEs: 'Plantilla bilingüe lista para solicitar documentos faltantes',
           paragraphsEs: [
-            'Utilice estas fórmulas exactas para cerrar brechas de legalidad, CITES o tránsito de forma clara:'
+            'Usa estas fórmulas exactas para cerrar brechas de legalidad, CITES o tránsito de forma clara:'
           ],
           table: {
             headersEs: ['Documento faltante', 'Solicitud en Francés', 'English Request'],
@@ -849,16 +849,16 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
               [
                 'CITES Apéndice II',
                 'Merci de transmettre Permis d’Exportation CITES, ACNP et confirmation du Permis d’Importation UE avant embarquement.',
-                'Please share CITES Export Permit, ACNP, and EU Import Permit confirmation prior to loading.'
+                'Please share CITES Export Permit, NDF, and EU Import Permit confirmation prior to loading.'
               ]
             ]
           }
         },
         quickCheck: {
           personaEs: 'Responsable de cumplimiento en aserradero',
-          questionEs: 'Un comprador propone embarcar Doussié (Afzelia) en Duala mientras el permiso de importación CITES belga sigue «en trámite». ¿Cuál es su decisión?',
+          questionEs: 'Un comprador propone embarcar Doussié (Afzelia) en Duala mientras el permiso de importación CITES belga sigue «en trámite». ¿Cuál es tu decisión?',
           options: [
-            { id: 'load_now', labelEs: 'Embarcar el contenedor: el Bajo Riesgo o la DDS bastan en aduana.' },
+            { id: 'load_now', labelEs: 'Embarcar el contenedor: el Bajo Riesgo o la DDD (DDS) bastan en aduana.' },
             { id: 'hold_loading', labelEs: 'Detener el embarque: esperar el Permiso de Exportación, DENP (NDF) y Permiso de Importación UE.' },
             { id: 'flegt_instead', labelEs: 'Adjuntar una carta AVA-FLEGT para sustituir el permiso CITES.' }
           ],
@@ -869,7 +869,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     takeawaysEs: [
       'Los 8 pilares Art. 2(40) siguen siendo obligatorios incluso para RCA, Gabón y Congo (Bajo Riesgo).',
       'Ningún país de la Cuenca del Congo emite licencias FLEGT; CITES Apéndice II corre por una vía aduanera independiente.',
-      'En el taller práctico, audite un expediente de legalidad y exporte su solicitud de documentos.'
+      'En el taller práctico, audita un expediente de legalidad y exporta tu solicitud de documentos.'
     ]
   },
 
@@ -877,7 +877,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     subtitleEs:
       'Cerrar la brecha hacia «riesgo despreciable»: auditoría piloto NVWA (4/20), 5 bloques Art. 10(2), mitigación Art. 11, alertas Art. 31 y plazo BLE de 2 semanas',
     executiveSummaryEs:
-      'En auditorías piloto de la autoridad neerlandesa (NVWA) a 20 empresas madereras, 12 presentaron una DDS pero solo 4 de 20 (20 %) cumplieron plenamente — cayendo bruscamente en el Art. 10 (3/14 suficientes) y el Art. 11 (5/20). Este módulo explica cómo responder a alertas Art. 31 (que anulan la exención de Bajo Riesgo bajo el Art. 13(2)) con pruebas específicas en lugar de volcados de 450 MB.',
+      'En auditorías piloto de la autoridad neerlandesa (NVWA) a 20 empresas madereras, 12 presentaron una DDD (DDS) pero solo 4 de 20 (20 %) cumplieron plenamente — cayendo bruscamente en el Art. 10 (3/14 suficientes) y el Art. 11 (5/20). Este módulo explica cómo responder a alertas Art. 31 (que anulan la exención de Bajo Riesgo bajo el Art. 13(2)) con pruebas específicas en lugar de volcados de 450 MB.',
     storyBridgeEs:
       'Capítulo 7: Sus 8 pilares legales están mapeados. Aprenda ahora a demostrar «riesgo despreciable» ante inspectores europeos (BLE, NVWA) — incluso cuando una ONG presenta una preocupación fundada del Art. 31.',
     learningGoalsEs: [
@@ -891,7 +891,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Tasa 20 % NVWA',
         titleEs: 'Por qué el 80 % de empresas madereras suspendió la auditoría piloto UE (NVWA)',
         paragraphsEs: [
-          'Muchas empresas creen que lo más difícil es entrar en TRACES-NT. Las auditorías piloto de la NVWA sobre 20 operadores madereros demuestran lo contrario: el 60 % (12/20) envió una DDS, pero solo 3 de 14 superaron la evaluación de riesgo Art. 10, 5 de 20 mitigaron bien bajo el Art. 11 y solo 4 de 20 (20 %) fueron plenamente conformes.',
+          'Muchas empresas creen que lo más difícil es entrar en TRACES-NT. Las auditorías piloto de la NVWA sobre 20 operadores madereros demuestran lo contrario: el 60 % (12/20) envió una DDD (DDS), pero solo 3 de 14 superaron la evaluación de riesgo Art. 10, 5 de 20 mitigaron bien bajo el Art. 11 y solo 4 de 20 (20 %) fueron plenamente conformes.',
           'Escribir «riesgo bajo porque conocemos bien al proveedor» fracasa de inmediato: el artículo 10(2) exige análisis documentado de 14 criterios legales (5 bloques operativos), revisado al menos una vez al año.'
         ],
         chart: {
@@ -921,8 +921,17 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         voice: {
           roleEs: 'Representante de Autoridad Competente UE',
           quoteEs:
-            'A las empresas les preocupa no tener una lista fija única. El problema es que cada situación es demasiado específica: corresponde al operador demostrar cómo su diligencia debida aborda los riesgos concretos.',
-          takeawayEs: 'Empareje cada bandera roja Art. 10(2) con 1 prueba Art. 11 específica, y conserve todo 5 años (Art. 12(5)).'
+            'A las empresas les preocupa no tener una lista fija única. El problema es que cada situación es demasiado específica: corresponde al operador demostrar cómo tu diligencia debida aborda los riesgos concretos.',
+          takeawayEs: 'Asocia cada bandera roja Art. 10(2) con 1 prueba Art. 11 específica, y conserva todo 5 años (Art. 12(5)).'
+        },
+        table: {
+          captionEs: 'Respuesta de auditoría: kit dirigido de 3 pruebas frente a envío masivo de 450 MB',
+          headersEs: ['Enfoque de respuesta', 'Tamaño y estructura', 'Decisión del inspector UE'],
+          rowsEs: [
+            ['Envío masivo sin indexar', 'ZIP de 450 MB con mapas generales de la concesión', 'Retención prolongada: no vincula este lote concreto con precintos ni rendimiento'],
+            ['Alegar exención de «Riesgo Bajo»', 'Carta citando el art. 13 para RCA', 'Rechazado: una preocupación fundada (art. 31) anula de inmediato el art. 13(2)'],
+            ['Kit dirigido de 3 pruebas', '< 6 MB: carta de porte + visados CEMAC + registro de precintos y rendimiento', 'Levante concedido: riesgo residual reducido a despreciable (art. 11)']
+          ]
         },
         explorable: {
           titleEs: 'Simulador de retención Art. 31: Cómo responder en 3 días hábiles',
@@ -954,19 +963,19 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         deepDive: {
           titleEs: 'Los 14 criterios legales del Artículo 10(2) en 5 bloques operativos',
           paragraphsEs: [
-            'Para no suspender como 17 de 20 empresas en las pruebas NVWA, organice su matriz Art. 10(2) en 5 bloques documentados (revisados al menos cada año):',
+            'Para no suspender como 17 de 20 empresas en las pruebas NVWA, organice tu matriz Art. 10(2) en 5 bloques documentados (revisados al menos cada año):',
             '1. Riesgo país y bosque (a–c): nivel de riesgo UE y prevalencia de deforestación/degradación local. 2. Derechos y gobernanza (d–f): cumplimiento CLPI indígena, riesgo de corrupción (IPC <= 30), fiabilidad documental. 3. Complejidad de cadena (g–j): intermediarios, riesgo de mezcla en aserradero o tránsito (corredor Camerún). 4. Señales externas (k–l): alertas ONG Art. 31, sanciones previas. 5. Verificación cruzada (m–n): coherencia entre permisos, masa/volumen, rendimiento y GeoJSON.'
           ]
         },
         quickCheck: {
           personaEs: 'Director de exportación en Duala',
-          questionEs: 'Una ONG presenta una preocupación fundada Art. 31 contra su lote de Sapelli de RCA (país de Bajo Riesgo). ¿Qué cambia de inmediato?',
+          questionEs: 'Una ONG presenta una preocupación fundada Art. 31 contra tu lote de Sapelli de RCA (país de Bajo Riesgo). ¿Qué cambia de inmediato?',
           options: [
             { id: 'skip_art10', labelEs: 'Nada: RCA sigue siendo Bajo Riesgo y los Arts. 10 y 11 continúan exentos.' },
             { id: 'collapse_art13', labelEs: 'Cae la exención Art. 13: son obligatorios el análisis Art. 10 y pruebas específicas Art. 11.' },
             { id: 'dump_450', labelEs: 'Enviar todo el archivo SIG de 450 MB para mostrar buena fe.' }
           ],
-          explanationEs: 'Bajo el Art. 13(2), una preocupación fundada anula la simplificación de Bajo Riesgo. Responda con 3 pruebas específicas que vinculen ese lote exacto con precintos y rendimiento.'
+          explanationEs: 'Bajo el Art. 13(2), una preocupación fundada anula la simplificación de Bajo Riesgo. Responde con 3 pruebas específicas que vinculen ese lote exacto con precintos y rendimiento.'
         }
       }
     },
@@ -979,11 +988,11 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
 
   8: {
     subtitleEs:
-      'Convertir permisos en papel, GeoJSON y cartas de porte en un Data Pack estándar de 5 carpetas (< 8 MB) auditable en 5 minutos',
+      'Convertir permisos en papel, GeoJSON y cartas de porte en un paquete de datos estándar de 5 carpetas (< 8 MB) auditable en 5 minutos',
     executiveSummaryEs:
       'Entrevistas con grandes importadores europeos revelan que los envíos rara vez se detienen por falta de leyes forestales: se detienen por formatos incoherentes, fotos borrosas al revés y volcados de 500 MB. Este módulo detalla los 8 campos del Anexo II, la estructura de 5 carpetas + doble Hoja de Portada (.pdf/.json), escaneos < 2 MB para redes 3G y un correo de envío bilingüe.',
     storyBridgeEs:
-      'Capítulo 8: Sus registros de geolocalización, segregación, legalidad y mitigación están listos. Empaquetémoslos de forma limpia para que el comprador europeo apruebe su envío en minutos.',
+      'Capítulo 8: Tus registros de geolocalización, segregación, legalidad y mitigación están listos. Empaquetémoslos de forma limpia para que el comprador europeo aprueba tu envío en minutos.',
     learningGoalsEs: [
       'Eliminar los 4 defectos de envío señalados por importadores UE',
       'Suministrar los 8 campos obligatorios Anexo II (especie en latín, netWeight kg sin palés, fechas de cosecha)',
@@ -992,7 +1001,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     ],
     chapters: {
       'm8-ch1': {
-        shortTitleEs: 'Data Pack 5 carpetas',
+        shortTitleEs: 'Paquete en 5 carpetas',
         titleEs: 'Por qué los archivos desordenados — y no la falta de leyes — detienen madera conforme',
         paragraphsEs: [
           'Los grandes mayoristas europeos confirman que los permisos casi siempre existen en papel en el aserradero, pero la falta de estandarización obliga a sus equipos a descifrar adjuntos dispersos.',
@@ -1002,7 +1011,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           roleEs: 'Representante de mayorista europeo de madera',
           quoteEs:
             'Los proveedores envían la información en formatos muy dispares: documentos escaneados, formularios manuscritos, hojas de cálculo, archivos SIG. Esta falta de estandarización crea una carga enorme para los importadores.',
-          takeawayEs: 'Un paquete limpio en 5 carpetas indexadas sin espacios diferencia de inmediato a su aserradero.'
+          takeawayEs: 'Un paquete limpio en 5 carpetas indexadas sin espacios diferencia de inmediato a tu aserradero.'
         },
         callout: {
           titleEs: 'La regla de los 5 minutos del comprador',
@@ -1013,11 +1022,11 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Caso RCA → Amberes',
         titleEs: 'Reparar un expediente RCA → Amberes en 48 h y Correo de transmisión',
         paragraphsEs: [
-          'Vigile dos detalles tras el envío: (1) marcar «geoLocationConfidential = TRUE» en su Hoja de Portada indica al comprador UE que oculte coordenadas a competidores aguas abajo (FAQ 3.6); (2) bajo la FAQ 5.8, si la masa final entregada difiere de la declarada (secado, cepillado, rotura), documente y archive esa explicación de variación durante 5 años.'
+          'Vigila dos detalles tras el envío: (1) marcar «geoLocationConfidential = TRUE» en tu Hoja de Portada indica al comprador UE que oculte coordenadas a competidores aguas abajo (FAQ 3.6); (2) bajo la FAQ 5.8, si la masa final entregada difiere de la declarada (secado, cepillado, rotura), documenta y archiva esa explicación de variación durante 5 años.'
         ],
         table: {
           captionEs: 'Caso práctico: 5 defectos corregidos antes del corte de buque (500 MB → < 8 MB)',
-          headersEs: ['Defecto del borrador', 'Corrección exacta en el Data Pack'],
+          headersEs: ['Defecto del borrador', 'Corrección exacta en el paquete de datos'],
           rowsEs: [
             ['1. IMG_4921.jpg (foto al revés)', 'Enderezar, comprimir a PDF (< 2 MB) → CAR_2026_01_Waybill_Segregation.pdf (Carpeta 03).'],
             ['2. Concession_500MB.zip', 'Extraer solo parcelas reales aprovechadas → CAR_2026_01_CF_plots.geojson (1,42 MB, Carpeta 01).'],
@@ -1027,15 +1036,15 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           ]
         },
         explorable: {
-          titleEs: 'Inspector de Data Pack: ¿Frenará este archivo a su comprador UE?',
-          promptEs: 'Pruebe 3 errores habituales de empaquetado antes de comprimir su dossier:',
+          titleEs: 'Inspector de paquete de datos: ¿Frenará este archivo a tu comprador UE?',
+          promptEs: 'Prueba 3 errores habituales de empaquetado antes de comprimir tu dossier:',
           states: [
             {
               id: 'gross_weight',
               labelEs: 'Declarar 24.100 kg brutos (incluyendo palés y flejes)',
               headlineEs: 'ERROR DE PESO — TRACES-NT exige masa neta sin embalaje',
               explanationEs:
-                'Descuente siempre la tara de palés y flejes, y archive cualquier nota de variación de humedad por secado (FAQ 5.8).'
+                'Descuente siempre la tara de palés y flejes, y archiva cualquier nota de variación de humedad por secado (FAQ 5.8).'
             },
             {
               id: 'oversized_scan',
@@ -1049,14 +1058,14 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
               labelEs: 'ZIP < 8 MB · 5 carpetas · Doble Portada (.pdf + .json) · Privacidad TRUE',
               headlineEs: 'LISTO PARA COMPRADOR — Ingestión sin fricción en la UE',
               explanationEs:
-                'El importador UE sube su GeoJSON (< 25 MB), marca geoLocationConfidential = TRUE y le devuelve el N.º de Referencia DDS.'
+                'El importador UE sube tu GeoJSON (< 25 MB), marca geoLocationConfidential = TRUE y te devuelve el N.º de Referencia DDD (DDS).'
             }
           ]
         },
         deepDive: {
           titleEs: 'Correo bilingüe listo para enviar y Solicitud de privacidad',
           paragraphsEs: [
-            'ES/EN — «Adjuntamos nuestro EUDR Data Pack estandarizado (.zip) para el lote [BatchID] ([NetWeight] kg / [Volume] m³), con Hoja de Portada Anexo II, GeoJSON WGS84 de 6 decimales validado (< 25 MB), archivos indexados de los 8 pilares Art. 2(40) y registros volumétricos/de tránsito. Según la FAQ EUDR 3.6, solicitamos activar geoLocationConfidential = TRUE en TRACES-NT y compartir el N.º de Referencia DDS para nuestro archivo de 5 años.»',
+            'ES/EN — «Adjuntamos nuestro EUDR paquete de datos estandarizado (.zip) para el lote [BatchID] ([NetWeight] kg / [Volume] m³), con Hoja de Portada Anexo II, GeoJSON WGS84 de 6 decimales validado (< 25 MB), archivos indexados de los 8 pilares Art. 2(40) y registros volumétricos/de tránsito. Según la FAQ EUDR 3.6, solicitamos activar geoLocationConfidential = TRUE en TRACES-NT y compartir el N.º de Referencia DDS para nuestro archivo de 5 años.»',
             'FR — « Veuillez trouver ci-joint notre dossier EUDR standardisé (.zip) pour le lot [BatchID] ([PoidsNet] kg / [Volume] m³), comprenant la fiche Annexe II, le GeoJSON WGS84 à 6 décimales (< 25 Mo), les preuves indexées des 8 piliers Art. 2(40) et les registres de rendement/transit. Conformément à la FAQ EUDR 3.6, nous vous prions d’activer geoLocationConfidential = TRUE dans TRACES-NT et de nous communiquer le N° de référence DDS pour notre archivage de 5 ans. »'
           ]
         },
@@ -1074,22 +1083,22 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     },
     takeawaysEs: [
       '5 carpetas indexadas + doble Hoja de Portada (.pdf + .json) + nombres de archivo ASCII sin espacios.',
-      'Excluya siempre los palés del netWeight (kg) y mantenga cada PDF escaneado bajo 2 MB.',
-      'En el taller práctico, corrija los 5 defectos y genere su archivo .ZIP sin conexión.'
+      'Excluya siempre los palés del netWeight (kg) y mantén cada PDF escaneado bajo 2 MB.',
+      'En el taller práctico, corrige los 5 defectos y genera tu archivo .ZIP sin conexión.'
     ]
   },
 
   9: {
     subtitleEs:
-      'Promesa vinculante Art. 4(3), 7 bloques Anexo II, Multilote (1 año) vs. Group Head (>25 MB), ciclo de 7 estados y 4 bloqueos de 72 horas',
+      'Promesa vinculante Art. 4(3), 7 bloques Anexo II, Multilote (1 año) vs. declaración principal (declaración principal (Group Head) > 25 MB), ciclo de 7 estados y 4 bloqueos de 72 horas',
     executiveSummaryEs:
-      'Una DDS no es un trámite aduanero rutinario: es una declaración jurídica vinculante (Art. 4(3)) cuyo Número de Referencia debe obtenerse ANTES de presentar la declaración aduanera en la UE (Art. 26(4)). Este módulo contrasta estrategias Única, Multilote (12 meses) y Group Head (>25 MB — que bloquea los miembros en GROUPED sin sumar pesos automáticamente) y detalla los 4 candados dentro de la ventana de 72 horas.',
+      'Una DDS no es un trámite aduanero rutinario: es una declaración jurídica vinculante (Art. 4(3)) cuyo Número de Referencia debe obtenerse ANTES de presentar la declaración aduanera en la UE (Art. 26(4)). Este módulo contrasta estrategias Única, Multilote (12 meses) y declaración principal (Group Head) (>25 MB — que bloquea los miembros en GROUPED sin sumar pesos automáticamente) y detalla los 4 candados dentro de la ventana de 72 horas.',
     storyBridgeEs:
-      'Bloque 4 · Capítulo 9: Su Data Pack llega al importador europeo (o usted despacha en DDP). Antes de hacer clic en TRACES-NT, dominemos la mecánica legal y el ciclo de vida de una Declaración de Diligencia Debida (DDS).',
+      'Bloque 4 · Capítulo 9: Tu paquete de datos llega al importador europeo (o tú despachas en DDP). Antes de hacer clic en TRACES-NT, dominemos la mecánica legal y el ciclo de vida de una Declaración de Diligencia Debida (DDS).',
     learningGoalsEs: [
       'Comprender la promesa legal en 3 partes del Art. 4(3) y las ventanas de presentación (post-cosecha, preaduana)',
       'Verificar los 7 bloques obligatorios Anexo II y la regla de no duplicar DDS (FAQ 5.19)',
-      'Elegir con seguridad entre DDS Única, Multilote (12 meses) y Group Head (>25 MB, inmutabilidad GROUPED)',
+      'Elegir con seguridad entre DDD única, Multilote (12 meses) y declaración principal (Group Head) (>25 MB, inmutabilidad GROUPED)',
       'Navegar los 7 estados del ciclo de vida, 4 bloqueos de 72 horas y diferencia entre N.º de Referencia y Verificación'
     ],
     chapters: {
@@ -1097,30 +1106,39 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         shortTitleEs: 'Promesa Art. 4(3)',
         titleEs: 'Una promesa legal vinculante (Art. 4(3)) y los 7 bloques obligatorios del Anexo II',
         paragraphsEs: [
-          'Presentar una DDS vincula legalmente al operador en 3 puntos: diligencia debida completada (Art. 8), riesgo nulo o despreciable constatado (Art. 3a y 3b) y plena responsabilidad jurídica. Calendario estricto: los árboles ya deben estar cosechados antes de presentar (FAQ 5.21), y el Número de Referencia debe obtenerse ANTES de presentar la declaración aduanera UE (FAQ 5.20).',
-          'Nota (FAQ 5.19): el mismo operador no puede cubrir la misma madera física con varias DDS, y los 7 bloques Anexo II (EORI, Actividad IMPORT/EXPORT/DOMESTIC sin TRADE, Código SA, Nombre común + latín EPPO, netWeight kg sin palés, GeoJSON <= 25 MB, geoLocationConfidential) deben coincidir con aduana.'
+          'Presentar una DDD (DDS) vincula legalmente al operador en 3 puntos: diligencia debida completada (Art. 8), riesgo nulo o despreciable constatado (Art. 3a y 3b) y plena responsabilidad jurídica. Calendario estricto: los árboles ya deben estar cosechados antes de presentar (FAQ 5.21), y el Número de Referencia debe obtenerse ANTES de presentar la declaración aduanera UE (FAQ 5.20).',
+          'Nota (FAQ 5.19): el mismo operador no puede cubrir la misma madera física con varias DDD, y los 7 bloques Anexo II (EORI, Actividad IMPORT/EXPORT/DOMESTIC sin TRADE, Código SA, Nombre común + latín EPPO, netWeight kg sin palés, GeoJSON <= 25 MB, geoLocationConfidential) deben coincidir con aduana.'
         ]
       },
       'm9-ch2': {
         shortTitleEs: 'Agrupación y 72 h',
-        titleEs: 'Multilote (1 año) vs. Group Head (>25 MB) y los 4 bloqueos duros de 72 horas',
+        titleEs: 'Multilote (1 año) vs. declaración principal (declaración principal (Group Head) > 25 MB) y los 4 bloqueos duros de 72 horas',
         paragraphsEs: [
-          'No confunda: (1) una DDS Multilote cubre varios contenedores hasta 12 meses, pero cualquier medida oficial afecta a todos los lotes vinculados; (2) un Group Head agrupa hasta 1.000 DDS AVAILABLE (2.000 en API V3) cuando el GeoJSON supera 25 MB — pero los miembros pasan a estado GROUPED (inmutables) y TRACES-NT NO suma automáticamente los pesos netos en el Group Head.',
+          'No confundas: (1) una DDD (DDS) Multilote cubre varios contenedores hasta 12 meses, pero cualquier medida oficial afecta a todos los lotes vinculados; (2) una declaración principal (declaración principal (Group Head)) agrupa hasta 1.000 DDS AVAILABLE (2.000 en API V3) cuando el GeoJSON supera 25 MB — pero los miembros pasan a estado GROUPED (inmutables) y TRACES-NT NO suma automáticamente los pesos netos en la declaración principal (declaración principal (Group Head)).',
           'Ciclo de vida: NEW → DRAFT → SUBMITTED → AVAILABLE (autoarchivado a los 6 meses). Una vez AVAILABLE, los operadores tienen 72 horas para enmendar o retirar — salvo que se active antes uno de los 4 bloqueos duros.'
         ],
+        table: {
+          captionEs: 'Comparativa: DDD única vs. multilote (12 meses) vs. declaración principal (declaración principal (Group Head) > 25 MB)',
+          headersEs: ['Estructura', 'Cuándo usarla', 'Trampa principal a evitar'],
+          rowsEs: [
+            ['DDD única', '1 envío o conocimiento de embarque (< 25 MB GeoJSON)', 'No presentes nunca 2 DDD distintas para la misma madera física'],
+            ['DDD multilote', 'Envíos repetidos del mismo origen y especie (máx. 12 meses)', 'Una alerta oficial sobre 1 contenedor bloquea toda la DDD'],
+            ['Declaración principal (declaración principal (Group Head))', 'Polígonos > 25 MB divididos en DDD miembro', 'Las miembro quedan bloqueadas como GROUPED; introduce el netWeight total a mano']
+          ]
+        },
         explorable: {
-          titleEs: 'Simulador del ciclo de vida DDS: ¿Aún puede corregir este error?',
-          promptEs: 'Haga clic en un escenario posterior a la presentación para ver la respuesta exacta de TRACES-NT:',
+          titleEs: 'Simulador del ciclo de vida DDD (DDS): ¿Aún puedes corregir este error?',
+          promptEs: 'Haz clic en un escenario posterior a la presentación para ver la respuesta exacta de TRACES-NT:',
           states: [
             {
-              id: 'pre_customs_24h',
+              id: 'pre_customs_24 h',
               labelEs: '24 h tras envío · Antes del despacho aduanero',
               headlineEs: 'ENMIENDA PERMITIDA (Conserva el mismo N.º de Referencia)',
               explanationEs:
                 '24 h <= 72 h, estado AVAILABLE, sin bloqueo aduanero: netWeight se actualiza limpiamente en el acto.'
             },
             {
-              id: 'customs_lock_29h',
+              id: 'customs_lock_29 h',
               labelEs: '29 h tras envío · Ya declarado en aduana',
               headlineEs: 'BLOQUEADO — Bloqueo Aduanero permanente (Customs Lock)',
               explanationEs:
@@ -1128,29 +1146,29 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
             },
             {
               id: 'grouped_member',
-              labelEs: '40 h tras envío · Miembro dentro de un Group Head',
+              labelEs: '40 h tras envío · Miembro dentro de una declaración principal (declaración principal (Group Head))',
               headlineEs: 'BLOQUEADO — EUDR-GROUPING-NOT-ALLOWED-ON-AMEND (GROUPED)',
               explanationEs:
-                'Una vez vinculado a un Group Head, las declaraciones miembro pasan a GROUPED y no pueden editarse ni retirarse por separado.'
+                'Una vez vinculado a una declaración principal (declaración principal (Group Head)), las declaraciones miembro pasan a GROUPED y no pueden editarse ni retirarse por separado.'
             }
           ]
         },
         deepDive: {
-          titleEs: 'Referencia rápida: Group Head (> 25 MB) y N.º de Referencia vs. Verificación',
+          titleEs: 'Referencia rápida: declaración principal (declaración principal (Group Head) > 25 MB) y N.º de Referencia vs. Verificación',
           paragraphsEs: [
             '1. Dos códigos distintos (FAQ 3.6.1): el Número de Referencia (p. ej., 26EU0019283746) es obligatorio en aduana y para el cliente aguas abajo. El Número de Verificación es un código de seguridad opcional que desbloquea la geometría oculta — compártalo solo si se exige expresamente.',
-            '2. Regla del Group Head (User Guide §7): cuando las parcelas superan 25 MB, divida en DDS miembro (< 25 MB cada una), vincúlelas bajo un Group Head y ESCRIBA MANUALMENTE el netWeight (kg) total en el Group Head — TRACES-NT nunca suma automáticamente los pesos de los miembros.'
+            '2. Regla dla declaración principal (declaración principal (Group Head)) (User Guide §7): cuando las parcelas superan 25 MB, divida en DDD miembro (< 25 MB cada una), vincúlelas bajo una declaración principal (declaración principal (Group Head)) y ESCRIBA MANUALMENTE el netWeight (kg) total en la declaración principal (declaración principal (Group Head)) — TRACES-NT nunca suma automáticamente los pesos de los miembros.'
           ]
         },
         callout: {
-          titleEs: 'El Group Head nunca suma pesos automáticamente',
-          bodyEs: 'Al vincular 3 declaraciones miembro en un Group Head (> 25 MB), debe escribir manualmente el netWeight (kg) total en el Group Head — y los miembros quedan bloqueados como GROUPED.'
+          titleEs: 'La declaración principal (declaración principal (Group Head)) nunca suma pesos automáticamente',
+          bodyEs: 'Al vincular 3 declaraciones miembro en una declaración principal (declaración principal (Group Head)) (> 25 MB), debe escribir manualmente el netWeight (kg) total en la declaración principal (declaración principal (Group Head)) — y los miembros quedan bloqueados como GROUPED.'
         },
         quickCheck: {
           personaEs: 'Importador PYME en Róterdam',
-          questionEs: 'Presentó una DDS hace 29 horas (dentro de la ventana de 72 h), pero su agente aduanero ya incluyó el N.º de Referencia en la declaración de importación. ¿Aún puede corregir el peso neto?',
+          questionEs: 'Presentaste una DDD (DDS) hace 29 horas (dentro de la ventana de 72 h), pero tu agente aduanero ya incluyó el N.º de Referencia en la declaración de importación. ¿Aún puedes corregir el peso neto?',
           options: [
-            { id: 'yes_72h', labelEs: 'Sí, porque 29 horas sigue dentro de la ventana de 72 horas.' },
+            { id: 'yes_72 h', labelEs: 'Sí, porque 29 horas sigue dentro de la ventana de 72 horas.' },
             { id: 'no_customs_lock', labelEs: 'No: introducir el N.º de Referencia en aduana activa un bloqueo aduanero permanente.' },
             { id: 'create_second', labelEs: 'Sí, presentando una segunda DDS duplicada para la misma madera.' }
           ],
@@ -1159,9 +1177,9 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
       }
     },
     takeawaysEs: [
-      'Obtenga el N.º de Referencia antes de aduana; compartir el N.º de Verificación es opcional (FAQ 3.6.1).',
-      'En un Group Head (> 25 MB), introduzca siempre manualmente los totales de netWeight.',
-      'En el taller práctico, repare 3 expedientes DDS rotos y pruebe la puerta del ciclo de vida de 72 h.'
+      'Obtén el N.º de Referencia antes de aduana; compartir el N.º de Verificación es opcional (FAQ 3.6.1).',
+      'En una declaración principal (declaración principal (Group Head)) (> 25 MB), introduce siempre manualmente los totales de netWeight.',
+      'En el taller práctico, repara 3 expedientes DDS rotos y prueba la puerta del ciclo de vida de 72 h.'
     ]
   },
 
@@ -1184,52 +1202,61 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Portales Acceptance vs. Production y las 4 reglas innegociables de EU Login',
         paragraphsEs: [
           'La Comisión Europea opera dos entornos sin conexión entre sí: el entorno de pruebas Acceptance (acceptance.eudr.webcloud.ec.europa.eu/tracesnt/) y Production real (eudr.webcloud.ec.europa.eu/tracesnt/). Las cuentas NO se sincronizan entre ambos.',
-          'Cuatro reglas frenan el alta: (1) solo correo nominal personal (nunca info@ ni export@; enlace de contraseña caduca en 90 min); (2) 2FA por SMS está RECHAZADO (use la app EU Login Mobile); (3) busque siempre en «Actors» antes de pulsar «+ Create a new operator»; (4) los exportadores DDP se registran como «Operator» (nunca Authorised Representative).'
+          'Cuatro reglas frenan el alta: (1) solo correo nominal personal (nunca info@ ni export@; enlace de contraseña caduca en 90 min); (2) 2FA por SMS está RECHAZADO (usa la app EU Login Mobile); (3) busca siempre en «Actors» antes de pulsar «+ Create a new operator»; (4) los exportadores DDP se registran como «Operator» (nunca Authorised Representative).'
         ],
+        table: {
+          captionEs: 'Servidor Acceptance (pruebas) vs. Production (real) y reglas de EU Login',
+          headersEs: ['Parámetro', 'Acceptance (entorno de pruebas)', 'Production (real)'],
+          rowsEs: [
+            ['Finalidad', 'Prácticas seguras sin efecto legal', 'Despacho aduanero real en la UE y responsabilidad legal'],
+            ['Sincronización', 'Sin enlace: las cuentas no se transfieren', 'Requiere perfil EORI / Operador verificado'],
+            ['Correo y 2FA', 'Correo personal nominal + app EU Login (sin SMS)', 'Correo personal nominal + app EU Login (sin SMS)']
+          ]
+        },
         explorable: {
           titleEs: 'Probador EU Login y V3: ¿Funcionará esta configuración en TRACES-NT?',
-          promptEs: 'Pruebe 3 configuraciones típicas antes de crear su cuenta real en Production:',
+          promptEs: 'Prueba 3 configuraciones típicas antes de crear tu cuenta real en Production:',
           states: [
             {
               id: 'generic_sms',
               labelEs: 'Buzón compartido export@aserradero.cm + 2FA por SMS',
               headlineEs: 'BLOQUEADO — Correo genérico y SMS rechazados por EU Login',
               explanationEs:
-                'Registre un correo nominal por empleado y configure la app EU Login Mobile (o llave de seguridad FIDO2).'
+                'Registra un correo nominal por empleado y configure la app EU Login Mobile (o llave de seguridad FIDO2).'
             },
             {
               id: 'bad_ref_place',
               labelEs: 'Ref. Interna «Lot Duala 01» + Lugar de Actividad = Camerún',
               headlineEs: 'RECHAZADO — Espacios prohibidos y Lugar de Actividad erróneo',
               explanationEs:
-                'Quite espacios (CM-SAP-2026-01, <= 35 car.) e indique el Estado miembro UE de entrada aduanera (p. ej., BE o NL) en el Campo 4.'
+                'Quita espacios (CM-SAP-2026-01, <= 35 car.) e indica el Estado miembro UE de entrada aduanera (p. ej., BE o NL) en el Campo 4.'
             },
             {
               id: 'clean_v3',
               labelEs: 'Correo nominal + App EU Login + Ref. sin espacios + Entrada BE',
               headlineEs: 'CONFORME — Listo para enviar y guardar PDF de verificación 5 años',
               explanationEs:
-                'Nada más enviar, pulse «Generate Pdf» y archive el registro de verificación durante 5 años junto con su Data Pack.'
+                'Nada más enviar, pulsa «Generate Pdf» y archiva el registro de verificación durante 5 años junto con tu paquete de datos.'
             }
           ]
         },
         callout: {
           titleEs: 'Vendedores FOB/CIF: no necesitan cuenta en TRACES-NT',
-          bodyEs: 'Si vende FOB Duala/Bata o CIF Amberes, usted no presenta en TRACES-NT. Su labor es entregar un Data Pack limpio al comprador UE y archivar su N.º de Referencia.'
+          bodyEs: 'Si vendes FOB Duala/Bata o CIF Amberes, tú no presentas en TRACES-NT. Tu tarea es entregar un paquete de datos limpio al comprador UE y archivar su N.º de Referencia.'
         }
       },
       'm10-ch2': {
         shortTitleEs: 'Formulario V3 y 2 sem.',
         titleEs: 'Anatomía del formulario V3 en 7 partes, Copy As New y auditorías en 2 semanas',
         paragraphsEs: [
-          'Errores administrativos frecuentes: Referencia Interna (máx. 35 caracteres en V3) con CERO espacios (use CAR-SAPELLI-2026-01); Campo 4 (Lugar de Actividad) es el Estado miembro de entrada en la UE (p. ej. BE, NL), NO Camerún/RCA; máx. 50 borradores simultáneos; no hay carpeta de plantillas — pulse «Copy As New» para clonar envíos recurrentes.',
-          'El autoarchivado del portal a los 6 meses NO sustituye la retención legal: descargue el PDF de verificación y archive localmente su expediente completo al menos 5 años (Art. 12(5)).'
+          'Errores administrativos frecuentes: Referencia Interna (máx. 35 caracteres en V3) con CERO espacios (use CAR-SAPELLI-2026-01); Campo 4 (Lugar de Actividad) es el Estado miembro de entrada en la UE (p. ej. BE, NL), NO Camerún/RCA; máx. 50 borradores simultáneos; no hay carpeta de plantillas — pulsa «Copy As New» para clonar envíos recurrentes.',
+          'El autoarchivado del portal a los 6 meses NO sustituye la retención legal: descarga el PDF de verificación y archiva localmente tu expediente completo al menos 5 años (Art. 12(5)).'
         ],
         voice: {
           roleEs: 'Representante de Autoridad Competente de Estado miembro UE',
           quoteEs:
             'Tendrán un plazo de dos semanas: primero reciben la orden de examen y luego los datos de acceso al Portal de Servicio. Recuerden que son controles ex-post tras la puesta en el mercado para evitar retenciones aduaneras.',
-          takeawayEs: 'Archivar su PDF de Verificación junto al Data Pack del Módulo 8 convierte una auditoría de 2 semanas en una subida de 10 minutos.'
+          takeawayEs: 'Archivar tu PDF de Verificación junto al paquete de datos del Módulo 8 convierte una auditoría de 2 semanas en una subida de 10 minutos.'
         },
         deepDive: {
           titleEs: 'Referencia de los 7 campos del formulario DDS V3 (TRACES-NT)',
@@ -1239,7 +1266,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         quickCheck: {
           personaEs: 'Declarante de exportación DDP',
-          questionEs: 'Al rellenar una DDS V3 para Sapelli camerunés que entra por Amberes, ¿qué país va en el Campo 4 (Lugar de Actividad)?',
+          questionEs: 'Al rellenar una DDD (DDS) V3 para Sapelli camerunés que entra por Amberes, ¿qué país va en el Campo 4 (Lugar de Actividad)?',
           options: [
             { id: 'cameroon_harvest', labelEs: 'Camerún (país de corta y aserradero)' },
             { id: 'belgium_entry', labelEs: 'Bélgica (BE — Estado miembro UE de despacho aduanero)' },
@@ -1252,7 +1279,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     takeawaysEs: [
       'FOB/CIF: no necesita cuenta TRACES-NT. DDP / Importador UE: primero Acceptance, correo personal, 2FA sin SMS.',
       'Ref. Interna sin espacios (<= 35 car.), Lugar de Actividad = puerto de entrada UE y verificar pesos ANTES de aduana.',
-      'En el taller práctico, corrija un borrador fallido y ejecute el bucle de Verificación y Bloqueo +48 h.'
+      'En el taller práctico, corrija un borrador fallido y ejecuta el bucle de Verificación y Bloqueo +48 h.'
     ]
   },
 
@@ -1262,7 +1289,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     executiveSummaryEs:
       'Los compradores europeos no pagan prima automática por EUDR (0–10 % histórico en FSC/PEFC) mientras temen multas del Art. 25 (>=4 % de facturación UE) y demoras portuarias diarias. Este módulo ofrece 4 cláusulas contractuales equilibradas, una guía de cofinanciación Art. 11(1) y los términos verificados de SCBFE Fase 1 (MPA de 1.020 M USD, aprobado el 31 de marzo de 2026) — sin prometer recortes ficticios de tasas de interés.',
     storyBridgeEs:
-      'Capítulo 11: Ya sabe preparar y presentar expedientes impecables. Protejamos ahora la liquidez de su aserradero frente a adendas unilaterales de compradores y desbloqueemos financiación SCBFE del Banco Mundial.',
+      'Capítulo 11: Ya sabe preparar y presentar expedientes impecables. Protejamos ahora la liquidez de tu aserradero frente a adendas unilaterales de compradores y desbloqueemos financiación SCBFE del Banco Mundial.',
     learningGoalsEs: [
       'Comprender la presión sobre márgenes (cero prima automática al consumidor) y el mínimo sancionador >= 4 % facturación UE (Art. 25)',
       'Negociar 4 cláusulas (plazo 5–7d, geoLocationConfidential = TRUE, reparto de demoras según culpa, Art. 11(1))',
@@ -1275,13 +1302,13 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Presión de márgenes, multas >= 4 % y 4 cláusulas contractuales esenciales',
         paragraphsEs: [
           'La evidencia del mercado es clara: el consumidor europeo no paga una prima automática EUDR. Entretanto, el temor a multas del Art. 25 (>=4 % de la facturación anual en la UE) y a demoras portuarias diarias durante retenciones de 3 días hábiles impulsa anexos contractuales muy agresivos.',
-          'Negocie 4 cláusulas equilibradas (tabla inferior) e invoque el último párrafo del Artículo 11(1) (FAQ 1.11), que reconoce formalmente el apoyo financiero y técnico del comprador a sus proveedores como medida oficial de mitigación de riesgos.'
+          'Negocia 4 cláusulas equilibradas (tabla inferior) e invoque el último párrafo del Artículo 11(1) (FAQ 1.11), que reconoce formalmente el apoyo financiero y técnico del comprador a tus proveedores como medida oficial de mitigación de riesgos.'
         ],
         voice: {
           roleEs: 'Representante de una federación europea de comercio de madera',
           quoteEs:
             'Todo el mundo habla del 4 % de facturación. Una empresa europea mediana dijo públicamente: «Puedo soportarlo una vez; a la segunda nos borran del mapa». Y el barco parado cuesta dinero cada día mientras el consumidor paga cero prima.',
-          takeawayEs: 'Separe sus deberes de Data Pack aguas arriba de una responsabilidad ilimitada por demoras portuarias en la UE.'
+          takeawayEs: 'Separa tus obligaciones de paquete de datos aguas arriba de una responsabilidad ilimitada por demoras portuarias en la UE.'
         },
         table: {
           headersEs: ['Cláusula', 'Resumen modelo en Francés', 'Resumen modelo en Inglés'],
@@ -1309,20 +1336,20 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
           ]
         },
         explorable: {
-          titleEs: 'Prueba de estrés contractual: ¿Debe firmar su aserradero esta adenda?',
-          promptEs: 'Haga clic en un borrador de cláusula del comprador UE para ver su impacto en la caja:',
+          titleEs: 'Prueba de estrés contractual: ¿Debe firmar tu aserradero esta adenda?',
+          promptEs: 'Haz clic en un borrador de cláusula del comprador UE para ver su impacto en tu caja:',
           states: [
             {
               id: 'unlimited_demurrage',
               labelEs: '«El Vendeur paga el 100 % de demoras portuarias y multas Art. 25»',
-              headlineEs: 'ALERTA DE RECHAZO — Responsabilidad ilimitada fuera de su control',
+              headlineEs: 'ALERTA DE RECHAZO — Responsabilidad ilimitada fuera de tu control',
               explanationEs:
-                'Controles rutinarios aleatorios (1 %/3 %/9 %) o retrasos del comprador al presentar la DDS no pueden trasladarse a un aserradero FOB/CIF.'
+                'Controles rutinarios aleatorios (1 %/3 %/9 %) o retrasos del comprador al presentar la DDD (DDS) no pueden trasladarse a un aserradero FOB/CIF.'
             },
             {
               id: 'public_coords',
-              labelEs: '«El Comprador puede publicar libremente sus polígonos y N.º Verificación»',
-              headlineEs: 'RIESGO COMERCIAL — Exija geoLocationConfidential = TRUE',
+              labelEs: '«El Comprador puede publicar libremente tus polígonos y N.º Verificación»',
+              headlineEs: 'RIESGO COMERCIAL — Exige geoLocationConfidential = TRUE',
               explanationEs:
                 'La FAQ 3.6 permite ocultar las coordenadas de origen a competidores aguas abajo sin ocultarlas a las autoridades.'
             },
@@ -1337,13 +1364,13 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         },
         quickCheck: {
           personaEs: 'Propietario de aserradero exportador',
-          questionEs: 'Un comprador UE exige que su aserradero pague el 100 % de las demoras portuarias, incluso si aduana retiene el buque por un control aleatorio (1 % / 3 % / 9 %). ¿Qué contracláusula es justa?',
+          questionEs: 'Un comprador UE exige que tu aserradero pague el 100 % de las demoras portuarias, incluso si aduana retiene el buque por un control aleatorio (1 % / 3 % / 9 %). ¿Qué contracláusula es justa?',
           options: [
             { id: 'accept_100', labelEs: 'Aceptar el 100 % de las demoras para conservar el contrato.' },
-            { id: 'fault_based', labelEs: 'Reparto según culpa: Vendedor paga si el Data Pack es defectuoso; Comprador si la DDS es tardía o hay control aleatorio.' },
+            { id: 'fault_based', labelEs: 'Reparto según culpa: Vendedor paga si el paquete de datos es defectuoso; Comprador si la DDD (DDS) es tardía o hay control aleatorio.' },
             { id: 'double_price', labelEs: 'Exigir una prima obligatoria del 30 % al consumidor bajo el EUDR.' }
           ],
-          explanationEs: 'Un aserradero FOB/CIF no controla la presentación tardía de la DDS ni controles aleatorios en la UE. El reparto según culpa protege su liquidez.'
+          explanationEs: 'Un aserradero FOB/CIF no controla la presentación tardía de la DDD (DDS) ni controles aleatorios en la UE. El reparto según culpa protege tu liquidez.'
         }
       },
       'm11-ch2': {
@@ -1351,7 +1378,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Financiación SCBFE Fase 1 del Banco Mundial (P505923) y Salvaguardias ESF',
         paragraphsEs: [
           'Aprobado el 31 de marzo de 2026 (MPA 1.020 M USD; 394,83 M USD Fase 1 en Camerún, RCA, Congo, CEMAC/COMIFAC; Gabón Fase 2; RDC Fase 3), SCBFE combina 26,25 M USD en trazabilidad nacional con más de 64 M USD de apoyo directo en el Componente 3.',
-          'Regla de precisión: nunca prometa una reducción garantizada de tasas de interés bancarias por una garantía de crédito — apóyese únicamente en parámetros verificados del PAD (cobertura 60 %/70 % mujeres-jóvenes, comisión 2,0–2,5 %, 0 % comisión compromiso, stop-loss 12 %) y las 3 salvaguardias ESF.'
+          'Regla de precisión: nunca prometas una reducción garantizada de tasas de interés bancarias por una garantía de crédito — apóyese únicamente en parámetros verificados del PAD (cobertura 60 %/70 % mujeres-jóvenes, comisión 2,0–2,5 %, 0 % comisión compromiso, stop-loss 12 %) y las 3 salvaguardias ESF.'
         ],
         chart: {
           titleEs: 'Asignaciones IDA clave de SCBFE Fase 1 del Banco Mundial (Millones USD)',
@@ -1378,9 +1405,9 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
       }
     },
     takeawaysEs: [
-      'El EUDR asegura acceso al mercado sin prima automática: proteja sus márgenes mediante contrato.',
-      'Combine cofinanciación Art. 11(1) del comprador con instrumentos verificados SCBFE (PCG 60/70 % RCA; subvenciones 50 % CM/CG).',
-      'En el taller práctico, negocie 4 rondas frente a un comprador UE y exporte su resumen contractual.'
+      'El EUDR asegura acceso al mercado sin prima automática: proteja tus márgenes mediante contrato.',
+      'Combina cofinanciación Art. 11(1) del comprador con instrumentos verificados SCBFE (PCG 60/70 % RCA; subvenciones 50 % CM/CG).',
+      'En el taller práctico, negocia 4 rondas frente a un comprador UE y exporta tu resumen contractual.'
     ]
   },
 
@@ -1390,7 +1417,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
     executiveSummaryEs:
       'La certificación de terceros (FSC / FSC Trace, PEFC / PAFC >4 M ha, Bureau Veritas OLB, TLV, PBN) aporta auditorías sociales/CLPI que los satélites no ven, pero NUNCA crea una «vía verde» que exima del GeoJSON de parcela (Art. 8). Este módulo final detalla los 5 filtros de la Guía UE, el Índice de Preparación en 5 pilares (bloqueo duro del 30 % en GeoJSON), tasas de superficie diferenciadas (300 vs. 900 FCFA/ha) y 50 M USD en infraestructura compartida SCBFE.',
     storyBridgeEs:
-      'Capítulo 12 (Final): Ha recorrido toda la cadena desde la parcela de corta hasta el contrato. Maximicemos sus certificaciones existentes sin caer en la «Trampa del Certificado» y aprovechemos la infraestructura pública.',
+      'Capítulo 12 (Final): Has recorrido toda la cadena desde la parcela de corta hasta el contrato. Maximicemos tus certificaciones existentes sin caer en la «Trampa del Certificado» y aprovechemos la infraestructura pública.',
     learningGoalsEs: [
       'Aplicar los 5 criterios de la Guía UE (C(2026) 3896) y rechazar esquemas de autodeclaración',
       'Entender la ponderación del Índice de Preparación (40 % asistido por auditoría vs. 30 % bloqueo duro GeoJSON)',
@@ -1403,13 +1430,13 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
         titleEs: 'Por qué la certificación nunca crea una «Vía Verde» y los 5 filtros de la Guía UE',
         paragraphsEs: [
           'La Comisión Europea, la BLE alemana, las autoridades belgas y FSC International coinciden: los esquemas voluntarios auditan más de 70 requisitos de campo (sociales, biodiversidad, CLPI) invisibles por satélite y ayudan en el Art. 10 — pero NUNCA eximen de la responsabilidad del Art. 8 ni del GeoJSON de parcela. En junio de 2026, DG Environment confirmó dos próximos repositorios de referencia UE.',
-          'Desconfíe de software genérico de «caja negra» creado sin experiencia forestal tropical: verifique que comprenda los títulos AAC/UFA/CFAD de la Cuenca del Congo y la segregación física.'
+          'Desconfíe de software genérico de «caja negra» creado sin experiencia forestal tropical: verifica que comprenda los títulos AAC/UFA/CFAD de la Cuenca del Congo y la segregación física.'
         ],
         voice: {
           roleEs: 'Auditor independiente de certificación y especialista en trazabilidad',
           quoteEs:
             'Hace cinco años solo dos o tres construíamos software de diligencia debida; hoy hay cientos — algunos creados por personas que nunca han pisado un bosque tropical y no entienden nada de falsificación documental local.',
-          takeawayEs: 'Combine auditorías de campo creíbles (FSC, PAFC, OLB) con verificación estricta de GeoJSON por parcela.'
+          takeawayEs: 'Combina auditorías de campo creíbles (FSC, PAFC, OLB) con verificación estricta de GeoJSON por parcela.'
         },
         chart: {
           titleEs: 'Ponderación final de preparación (100 % — Bloqueo duro GeoJSON 30 %)',
@@ -1418,12 +1445,12 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
             { labelEs: '3. Segregación y Tránsito (Asistido por CdC)' },
             { labelEs: '4. Legalidad Art. 2(40) y Mitigación (Asistido por auditoría)' },
             { labelEs: '1. Elegibilidad y Rol (M1–M3)' },
-            { labelEs: '5. Preparación Data Pack / DDS (M8–M10)' }
+            { labelEs: '5. Preparación paquete de datos / DDD (M8–M10)' }
           ]
         },
         explorable: {
           titleEs: 'Detector de mitos de Certificación: ¿Hasta dónde le llevan FSC / PAFC / OLB?',
-          promptEs: 'Haga clic en una combinación certificado + expediente para ver el veredicto del Panel Final:',
+          promptEs: 'Haz clic en una combinación certificado + expediente para ver el veredicto del Panel Final:',
           states: [
             {
               id: 'fsc_no_geo',
@@ -1441,7 +1468,7 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
             },
             {
               id: 'pafc_plus_geo',
-              labelEs: 'Segregación física PAFC/FSC + GeoJSON AAC validado + Data Pack completo',
+              labelEs: 'Segregación física PAFC/FSC + GeoJSON AAC validado + paquete de datos completo',
               headlineEs: 'VERDE (>= 85 %) — Listo para comprador UE y auditoría BLE/NVWA',
               explanationEs:
                 'La certificación refuerza la evaluación de riesgo Art. 10 mientras el GeoJSON validado despeja todos los bloqueos.'
@@ -1484,14 +1511,14 @@ export const SPANISH_LESSON_OVERLAY: Record<number, SpanishLessonOverlay> = {
             { id: 'send_aac_plots', labelEs: 'Extraer y enviar los polígonos exactos de parcelas AAC aprovechadas: el GeoJSON sigue siendo obligatorio.' },
             { id: 'mix_70_30', labelEs: 'Declarar «70 % FSC / 30 % sin GPS» en la misma DDS.' }
           ],
-          explanationEs: 'La certificación nunca crea una «vía verde»: exporte siempre polígonos exactos de parcelas aprovechadas cubriendo el 100 % de la madera física.'
+          explanationEs: 'La certificación nunca crea una «vía verde»: exporta siempre polígonos exactos de parcelas aprovechadas cubriendo el 100 % de la madera física.'
         }
       }
     },
     takeawaysEs: [
       'FSC, PEFC/PAFC y OLB aceleran hasta el 40 % de la preparación (Ámbar), nunca el bloqueo duro del 30 % de GeoJSON.',
       'Solo los envíos con >= 85 % y cero bloqueos críticos logran estado Verde «Listo para comprador UE».',
-      'En el taller práctico, pruebe sus certificados y exporte su plan de acción final en PDF.'
+      'En el taller práctico, prueba tus certificados y exporta tu plan de acción final en PDF.'
     ]
   }
 };

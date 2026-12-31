@@ -272,7 +272,7 @@ export const ModuleWorkspaceLayout: React.FC<ModuleWorkspaceLayoutProps> = ({
                   {tri(
                     'Complétez le Module 1 (< 60 s) pour préremplir automatiquement tous les modules.',
                     'Complete Module 1 (<60s) to auto-fill your origin, species, and role across all modules.',
-                    'Complete el Módulo 1 (< 60 s) para rellenar automáticamente su país, especie y rol en todos los módulos.'
+                    'Completa el Módulo 1 (< 60 s) para rellenar automáticamente tu país, especie y rol en todos los módulos.'
                   )}
                 </p>
                 {moduleId !== 1 && (

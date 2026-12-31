@@ -172,7 +172,7 @@ export const Module1View: React.FC = () => {
             {tri(
               'Répondez à 3 questions simples pour initialiser votre lot et vérifier vos délais réels.',
               'Answer 3 operational checks to initialize your shared shipment profile and deadlines.',
-              'Responda a 3 verificaciones operativas para inicializar su lote y comprobar sus plazos reales.'
+              'Responde a 3 verificaciones operativas para inicializar tu lote y comprobar tus plazos reales.'
             )}
           </p>
         </div>
@@ -676,7 +676,7 @@ export const Module1View: React.FC = () => {
                   {tri(
                     '1. Éligibilité ≠ conformité : le GeoJSON parcellaire, la légalité 8 piliers (art. 2(40)) et la DDR restent obligatoires.',
                     '1. Eligibility ≠ compliance: plot GeoJSON, 8-pillar legality (Art. 2(40)), and EU DDS are still required.',
-                    '1. Elegibilidad ≠ cumplimiento: el GeoJSON por parcela, los 8 pilares legales (Art. 2(40)) y la DDS UE siguen siendo obligatorios.'
+                    '1. Elegibilidad ≠ cumplimiento: el GeoJSON por parcela, los 8 pilares legales (Art. 2(40)) y la DDD (DDS) UE siguen siendo obligatorios.'
                   )}
                 </span>
               </li>
@@ -704,9 +704,9 @@ export const Module1View: React.FC = () => {
                 <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
                 <span>
                   {tri(
-                    `4. Les acheteurs UE sont tenus dès le ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} (aucun report PME 2027 pour le bois ex-RBUE).`,
+                    `4. Les acheteurs UE sont tenus dès le ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} (aucun report PME 2027 pour le bois ex-EUTR).`,
                     `4. EU buyers are bound from ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} (no 2027 SME grace period for EUTR-covered wood).`,
-                    `4. Los compradores UE están obligados desde el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} (sin prórroga PYME 2027 para madera ex-RBUE).`
+                    `4. Los compradores UE están obligados desde el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} (sin prórroga PYME 2027 para madera ex-EUTR).`
                   )}
                 </span>
               </li>

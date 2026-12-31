@@ -4,7 +4,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
   9: {
     moduleId: 9,
     subtitleFr:
-      'Engagement légal Art. 4(3), 7 blocs Annexe II, DDR Multi-lots (1 an) vs Group Head (>25 Mo), machine à 7 états et 4 verrous des 72 heures',
+      'Engagement légal Art. 4(3), 7 blocs Annexe II, DDR Multi-lots (1 an) vs déclaration mère (Group Head > 25 Mo), machine à 7 états et 4 verrous des 72 heures',
     subtitleEn:
       'Binding Art. 4(3) promise, 7 Annex II blocks, Multi-Batch (1-yr) vs. Group Head (>25 MB), 7-state lifecycle, and 4 hard 72-hour locks',
     executiveSummaryFr:
@@ -12,14 +12,14 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
     executiveSummaryEn:
       'A Due Diligence Statement (DDS) is not routine customs paperwork—it is a binding legal promise (Article 4(3)) whose Reference Number must be ready BEFORE filing the EU customs declaration. Learn when to use a Single DDS, a Multi-Batch DDS (up to 12 months), or a Group Head (> 25 MB), and avoid the 4 hard locks inside the 72-hour edit window.',
     storyBridgeFr:
-      'Bloc 4 · Chapitre 9 : Votre Data Pack arrive chez l’importateur européen (ou vous dédouanez en DDP). Avant d’ouvrir TRACES-NT, maîtrisons les règles juridiques et le cycle de vie d’une Déclaration de Diligence Raisonnée (DDR).',
+      'Bloc 4 · Chapitre 9 : Votre dossier acheteur arrive chez l’importateur européen (ou vous dédouanez en DDP). Avant d’ouvrir TRACES-NT, maîtrisons les règles juridiques et le cycle de vie d’une Déclaration de Diligence Raisonnée (DDR).',
     storyBridgeEn:
       'Our 22-ton Sapelli Data Pack has arrived at the EU buyer (or your DDP customs broker). Before logging into TRACES-NT, let’s master how a Due Diligence Statement works and when a Reference Number locks.',
     learningGoalsFr: [
       'Comprendre la promesse en 3 parties de l’article 4(3) et les fenêtres de dépôt (avant douane / après récolte)',
       'Vérifier les 7 blocs obligatoires Annexe II et l’absence de cumul de DDR sur un même lot (FAQ 5.19)',
-      'Choisir entre DDR Unique, Multi-lots (12 mois) et Group Head (>25 Mo) sans tomber dans le verrou GROUPED',
-      'Maîtriser les 7 états (NEW → ARCHIVED), les 4 verrous des 72h et la différence Référence vs Vérification'
+      'Choisir entre DDR Unique, Multi-lots (12 mois) et déclaration mère (Group Head > 25 Mo) sans tomber dans le verrou GROUPED',
+      'Maîtriser les 7 états (NEW → ARCHIVED), les 4 verrous des 72 h et la différence Référence vs Vérification'
     ],
     learningGoalsEn: [
       'Verify the 3-part legal promise and strict filing window (after harvest, before EU customs)',
@@ -51,16 +51,16 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             'Beaucoup d’exportateurs pensent que le N° de Référence DDR s’obtient après le dédouanement. En réalité, notre déclarant en douane ne peut même pas valider l’entrée sans ce numéro en Case 44.',
           quoteEn:
             'Many exporters think the DDS Reference Number can be added after customs arrival. In reality, our customs broker cannot even submit the import declaration without that number upfront.',
-          takeawayFr: 'Transmettez votre Data Pack 5 à 7 jours avant embarquement pour que l’acheteur génère le N° de Référence à temps.',
+          takeawayFr: 'Transmettez votre dossier acheteur 5 à 7 jours avant embarquement pour que l’acheteur génère le N° de Référence à temps.',
           takeawayEn: 'Send your Data Pack 5–7 days before vessel loading so the EU buyer can generate the Reference Number in time.',
           sourceRef: 'World Bank / EU Importer Consultations (2026)'
         },
       },
       {
         id: 'm9-ch2',
-        shortTitleFr: 'Groupage & 72h',
+        shortTitleFr: 'Groupage & 72 h',
         shortTitleEn: 'Grouping & 72h',
-        titleFr: 'Multi-lots (1 an) vs Group Head (>25 Mo) & les 4 verrous de la fenêtre 72h',
+        titleFr: 'Multi-lots (1 an) vs déclaration mère (> 25 Mo) & les 4 verrous de la fenêtre 72 h',
         titleEn: 'Multi-Batch (1-Yr) vs. Group Head (>25 MB) & The 4 Hard 72-Hour Locks',
         legalCitation: 'User Guide §3 & §7; Operator API v1.2 §4.1.3; FAQ 3.6 & 5.19',
         paragraphsFr: [
@@ -73,20 +73,20 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
         ],
         callout: {
           variant: 'amber',
-          titleFr: 'Le Group Head n’additionne jamais les poids automatiquement',
+          titleFr: 'La déclaration mère (Group Head) n’additionne jamais les poids automatiquement',
           titleEn: 'Group Head Never Auto-Sums Member Weights',
-          bodyFr: 'Si vous regroupez 3 DDR membres dans un Group Head (>25 Mo), saisissez toujours manuellement le poids net total (netWeight kg) sur le Group Head, et sachez que les membres deviennent immuables (GROUPED).',
+          bodyFr: 'Si vous regroupez 3 DDR membres dans une déclaration mère (> 25 Mo), saisissez toujours manuellement le poids net total (netWeight en kg) sur la déclaration mère, et sachez que les membres deviennent immuables (GROUPED).',
           bodyEn: 'When linking 3 member statements into a Group Head (> 25 MB), you must type the combined netWeight (kg) manually on the Group Head—and member statements lock permanently as GROUPED.'
         },
         table: {
-          captionFr: 'Comparatif : DDR Unique vs Multi-lots (12 mois) vs Group Head (> 25 Mo)',
+          captionFr: 'Comparatif : DDR Unique vs Multi-lots (12 mois) vs déclaration mère (> 25 Mo)',
           captionEn: 'Comparison: Single DDS vs. Multi-Batch (12-Mo) vs. Group Head (> 25 MB)',
           headersFr: ['Option', 'Quand l’utiliser', 'Piège principal'],
           headersEn: ['Structure', 'When to Use It', 'Key Trap to Avoid'],
           rowsFr: [
             ['DDR Unique', '1 lot ou 1 connaissement (< 25 Mo GeoJSON)', 'Ne jamais créer 2 DDR pour le même lot physique'],
             ['DDR Multi-lots', 'Flux réguliers même origine/essence (max 12 mois)', 'Une alerte sur 1 conteneur gèle toute la DDR'],
-            ['Group Head', 'Polygones > 25 Mo scindés en DDR membres', 'Les membres passent à GROUPED ; poids total à saisir à la main']
+            ['Déclaration mère (Group Head)', 'Polygones > 25 Mo scindés en DDR membres', 'Les membres passent à GROUPED ; poids total à saisir à la main']
           ],
           rowsEn: [
             ['Single DDS', '1 consignment or Bill of Lading (< 25 MB GeoJSON)', 'Never file 2 separate DDSs for the same physical wood'],
@@ -97,7 +97,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
         quickCheck: {
           personaFr: 'Importateur PME à Rotterdam',
           personaEn: 'Rotterdam SME Importer',
-          questionFr: 'Vous avez déposé une DDR il y a 29 heures (dans la fenêtre de 72h), mais votre transitaire a déjà inscrit son N° de Référence sur la déclaration en douane. Pouvez-vous encore corriger le poids net ?',
+          questionFr: 'Vous avez déposé une DDR il y a 29 heures (dans la fenêtre de 72 h), mais votre transitaire a déjà inscrit son N° de Référence sur la déclaration en douane. Pouvez-vous encore corriger le poids net ?',
           questionEn: 'You filed a DDS 29 hours ago (inside the 72h window), but your customs broker already entered its Reference Number on the import declaration. Can you still edit the net weight?',
           options: [
             {
@@ -130,42 +130,42 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
           states: [
             {
               id: 'pre_customs_24h',
-              labelFr: '24h après dépôt · Avant passage en douane',
+              labelFr: '24 h après dépôt · Avant passage en douane',
               labelEn: '24h Post-Filing · Pre-Customs Clearance',
               outcomeTone: 'success',
               headlineFr: 'MODIFICATION AUTORISÉE (même N° de Référence conservé)',
               headlineEn: 'AMEND ALLOWED (Retains Same Reference Number)',
-              explanationFr: '24h <= 72h, statut AVAILABLE, aucun verrou douanier : vous corrigez le netWeight en place.',
+              explanationFr: '24 h <= 72 h, statut AVAILABLE, aucun verrou douanier : vous corrigez le netWeight en place.',
               explanationEn: '24h <= 72h, status AVAILABLE, no customs lock: netWeight updates cleanly in place.'
             },
             {
               id: 'customs_lock_29h',
-              labelFr: '29h après dépôt · Déjà déclaré en douane',
+              labelFr: '29 h après dépôt · Déjà déclaré en douane',
               labelEn: '29h Post-Filing · Already Lodged in Customs',
               outcomeTone: 'danger',
-              headlineFr: 'BLOQUÉ — Verrou Douanier permanent (Customs Lock)',
+              headlineFr: 'BLOQUÉ — Verrou douanier permanent (Customs Lock)',
               headlineEn: 'BLOCKED — Permanent Customs Lock',
-              explanationFr: 'Même à 29h (< 72h), l’inscription du N° de Référence sur la déclaration en douane verrouille définitivement la DDR.',
+              explanationFr: 'Même à 29 h (< 72 h), l’inscription du N° de Référence sur la déclaration en douane verrouille définitivement la DDR.',
               explanationEn: 'Even at 29h (< 72h), entering the Reference Number in an EU customs declaration triggers an irrevocable Customs Lock.'
             },
             {
               id: 'grouped_member',
-              labelFr: '40h après dépôt · DDR membre d’un Group Head',
+              labelFr: '40 h après dépôt · DDR membre d’une déclaration mère',
               labelEn: '40h Post-Filing · Member Inside a Group Head',
               outcomeTone: 'danger',
               headlineFr: 'BLOQUÉ — EUDR-GROUPING-NOT-ALLOWED-ON-AMEND (GROUPED)',
               headlineEn: 'BLOCKED — EUDR-GROUPING-NOT-ALLOWED-ON-AMEND (GROUPED)',
-              explanationFr: 'Dès son intégration dans un Group Head, la DDR membre passe à GROUPED et ne peut être modifiée ni retirée seule.',
+              explanationFr: 'Dès son intégration dans une déclaration mère (Group Head), la DDR membre passe à GROUPED et ne peut être modifiée ni retirée seule.',
               explanationEn: 'Once linked to a Group Head, member statements transition to GROUPED and cannot be edited or withdrawn independently.'
             }
           ]
         },
         deepDive: {
-          titleFr: 'Guide rapide du Group Head (> 25 Mo) & N° de Référence vs N° de Vérification',
+          titleFr: 'Guide rapide de la déclaration mère (> 25 Mo) & N° de Référence vs N° de Vérification',
           titleEn: 'Quick Reference: Group Head (> 25 MB) & Reference vs. Verification Numbers',
           paragraphsFr: [
             '1. Deux jetons distincts (FAQ 3.6.1) : le Numéro de Référence (ex. 26EU0019283746) est obligatoire sur la déclaration douanière et transmis au client aval. Le Numéro de Vérification est un jeton de sécurité optionnel permettant d’inspecter les coordonnées cachées — ne le partagez que si votre contrat l’exige.',
-            '2. Règle du Group Head (User Guide §7) : lorsque vos parcelles dépassent 25 Mo, scindez en plusieurs DDR membres (< 25 Mo chacune), créez une DDR « Group Head » qui les référence, et SAISISSEZ MANUELLEMENT le total netWeight (kg) sur le Group Head — TRACES-NT n’additionne jamais les masses des membres automatiquement.'
+            '2. Règle de la déclaration mère (User Guide §7) : lorsque vos parcelles dépassent 25 Mo, scindez en plusieurs DDR membres (< 25 Mo chacune), créez une déclaration mère (Group Head) qui les référence, et SAISISSEZ MANUELLEMENT le total netWeight (kg) — TRACES-NT n’additionne jamais les masses des membres automatiquement.'
           ],
           paragraphsEn: [
             '1. Two Distinct Tokens (FAQ 3.6.1): The Reference Number (e.g., 26EU0019283746) is mandatory for customs clearance and downstream handoff. The Verification Number is an optional security token that unlocks hidden plot geometry—only share it when explicitly required.',
@@ -176,7 +176,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
     ],
     takeawaysFr: [
       'Obtenez le N° de Référence avant la douane ; le N° de Vérification reste un jeton optionnel (FAQ 3.6.1).',
-      'Sur un Group Head (>25 Mo), saisissez toujours les totaux netWeight manuellement.',
+      'Sur une déclaration mère (Group Head > 25 Mo), saisissez toujours les totaux netWeight manuellement.',
       'Dans l’Atelier pratique, corrigez 3 dossiers DDR défectueux et testez la fenêtre de 72 h.'
     ],
     takeawaysEn: [
@@ -194,11 +194,11 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
   10: {
     moduleId: 10,
     subtitleFr:
-      'Portail Acceptance vs Production, sécurité EU Login (hors SMS), formulaire en 7 parties, Copy As New, fenêtre BLE de 2 semaines et boucle à +48h',
+      'Portail Acceptance vs Production, sécurité EU Login (hors SMS), formulaire en 7 parties, Copy As New, fenêtre BLE de 2 semaines et boucle à +48 h',
     subtitleEn:
       'Acceptance vs. Production portals, EU Login security (no SMS), 7-part DDS form, Copy As New, 2-week ex-post audits & +48h consequence loop',
     executiveSummaryFr:
-      'Même avec un Data Pack parfait, une erreur de saisie dans TRACES-NT (e-mail générique export@, 2FA par SMS, espace dans la référence interne, ou mauvais pays dans Lieu d’activité) peut bloquer votre conteneur. Ce module guide pas à pas les importateurs PME UE et exportateurs DDP (tout en offrant un aperçu sans EORI aux vendeurs FOB/CIF) à travers le portail test Acceptance, le formulaire V3 en 7 parties et la vérification à +48 heures.',
+      'Même avec un dossier acheteur parfait, une erreur de saisie dans TRACES-NT (e-mail générique export@, 2FA par SMS, espace dans la référence interne, ou mauvais pays dans Lieu d’activité) peut bloquer votre conteneur. Ce module guide pas à pas les importateurs PME UE et exportateurs DDP (tout en offrant un aperçu sans EORI aux vendeurs FOB/CIF) à travers le portail test Acceptance, le formulaire V3 en 7 parties et la vérification à +48 heures.',
     executiveSummaryEn:
       'Even with clean permits and plot maps, small typing errors inside TRACES-NT—like a shared export@ email, SMS two-factor codes, spaces in Internal Reference, or the wrong Place of Activity—can freeze containers. Walk safely through the Acceptance practice server, the 7-part V3 form, and the 48-hour check loop.',
     storyBridgeFr:
@@ -237,7 +237,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
           variant: 'sky',
           titleFr: 'Vendeurs FOB/CIF : aucun compte TRACES-NT requis',
           titleEn: 'FOB/CIF Sellers Need No TRACES-NT Account',
-          bodyFr: 'Si vous vendez FOB Douala ou CIF Anvers, vous ne déposez pas dans TRACES-NT : votre rôle consiste à livrer un Data Pack propre à l’importateur UE et à récupérer son N° de Référence.',
+          bodyFr: 'Si vous vendez FOB Douala ou CIF Anvers, vous ne déposez pas dans TRACES-NT : votre rôle consiste à livrer un dossier acheteur propre à l’importateur UE et à récupérer son N° de Référence.',
           bodyEn: 'If you sell FOB Douala or CIF Antwerp, you do not file in TRACES-NT. Your job is simply to deliver a clean Data Pack to your EU buyer and archive their Reference Number.'
         },
         table: {
@@ -289,7 +289,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
               outcomeTone: 'success',
               headlineFr: 'CONFORME — Prêt pour soumission & PDF de vérification 5 ans',
               headlineEn: 'COMPLIANT — Ready for Submission & 5-Year Verification PDF',
-              explanationFr: 'Après soumission, téléchargez immédiatement le PDF de vérification et archivez-le 5 ans avec votre Data Pack.',
+              explanationFr: 'Après soumission, téléchargez immédiatement le PDF de vérification et archivez-le 5 ans avec votre dossier acheteur.',
               explanationEn: 'Immediately after submission, click "Generate Pdf" and archive the verification record for 5 years with your Data Pack.'
             }
           ]
@@ -346,7 +346,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             'Vous aurez un délai de deux semaines : vous recevrez l’ordre d’examen puis les identifiants du portail de service. Il s’agit de contrôles ex-post après mise sur le marché afin d’éviter au maximum les blocages en douane.',
           quoteEn:
             'You will have two weeks’ time: you get the examination order first and then the Service Portal login data. Remember these are ex-post controls after placement on the market to avoid customs stoppages.',
-          takeawayFr: 'Archiver votre PDF de vérification avec le Data Pack vous permet de répondre en quelques heures.',
+          takeawayFr: 'Archiver votre PDF de vérification avec le dossier acheteur vous permet de répondre en quelques heures.',
           takeawayEn: 'Archiving your Verification PDF beside your Module 8 Data Pack turns a 2-week audit order into a 10-minute upload.',
           sourceRef: 'Anonymized Practitioner Compendium, Excerpts 3.2 & 3.6'
         },
@@ -395,7 +395,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
       'Our 22-ton Sapelli batch is ready for TRACES-NT—but before signing the sales contract, the EU buyer sends an addendum shifting 100% of port fines onto your mill. Let’s negotiate 4 fair clauses and tap World Bank SCBFE support.',
     learningGoalsFr: [
       'Comprendre la pression sur les marges (0 % prime consommateur) et le plancher d’amende >= 4 % du CA UE (art. 25)',
-      'Négocier 4 clauses bilingues (délai 5–7j, geoLocationConfidential = TRUE, partage des surestaries, art. 11(1))',
+      'Négocier 4 clauses bilingues (délai 5 à 7 jours, geoLocationConfidential = TRUE, partage des surestaries, art. 11(1))',
       'Invoquer l’article 11(1) pour obtenir le cofinancement acheteur du GPS et des audits',
       'Cibler le bon guichet SCBFE (PCG RCA 60/70 % NGIF, Subventions 50 % Cameroun/Congo) et les sauvegardes ESF'
     ],
@@ -436,7 +436,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             },
             {
               id: 'fault_based',
-              labelFr: 'Partage selon la faute : Vendeur si Data Pack défectueux ; Acheteur si DDR tardive ou contrôle aléatoire.',
+              labelFr: 'Partage selon la faute : Vendeur si dossier acheteur défectueux ; Acheteur si DDR tardive ou contrôle aléatoire.',
               labelEn: 'Fault-based split: Seller pays if Data Pack is defective; Buyer pays for late DDS or routine checks.',
               isCorrect: true
             },
@@ -465,9 +465,9 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
           headersFr: ['Clause', 'Formulation modèle (FR)', 'Model Wording (EN)'],
           headersEn: ['Clause Area', 'French Model Summary', 'English Model Summary'],
           rowsFr: [
-            ['1. Délai Data Pack', 'Remise du Data Pack 5–7j avant embarquement FOB/CIF ; l’Acheteur dépose la DDR.', 'Seller delivers Data Pack 5–7 days pre-loading (FOB/CIF); Buyer files DDS.'],
+            ['1. Délai dossier acheteur', 'Remise du dossier acheteur 5 à 7 jours avant embarquement FOB/CIF ; l’Acheteur dépose la DDR.', 'Seller delivers Data Pack 5–7 days pre-loading (FOB/CIF); Buyer files DDS.'],
             ['2. Confidentialité', 'L’Acheteur active geoLocationConfidential = TRUE et ne divulgue ni parcelles ni N° Vérif.', 'Buyer sets geoLocationConfidential = TRUE; no 3rd-party plot or token disclosure.'],
-            ['3. Surestaries (3j)', 'Partage selon la faute : Vendeur si Data Pack défectueux ; Acheteur si DDR tardive ou contrôle de routine.', 'Fault-based split: Seller if Data Pack defective; Buyer if late DDS or routine check.'],
+            ['3. Surestaries (3 jours)', 'Partage selon la faute : Vendeur si dossier acheteur défectueux ; Acheteur si DDR tardive ou contrôle de routine.', 'Fault-based split: Seller if Data Pack defective; Buyer if late DDS or routine check.'],
             ['4. Art. 11(1) & 5 ans', 'Archivage 5 ans par le Vendeur ; cofinancement GPS/audit par l’Acheteur (Art. 11(1)).', '5-year Seller record retrieval; Buyer co-funds initial GPS mapping/audit (Art. 11(1)).']
           ],
           rowsEn: [
@@ -505,7 +505,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             },
             {
               id: 'balanced_art11',
-              labelFr: 'Partage selon la faute + Délai 5–7j + Cofinancement Art. 11(1)',
+              labelFr: 'Partage selon la faute + Délai 5 à 7 jours + Cofinancement Art. 11(1)',
               labelEn: 'Fault-Based Demurrage Split + 5–7d Lead Time + Art. 11(1) Co-Funding',
               outcomeTone: 'success',
               headlineFr: 'ACCORD ÉQUILIBRÉ — Sécurise la trésorerie et la conformité',
@@ -669,7 +669,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             { labelFr: '3. Ségrégation Scierie & Transit (Assisté CoC)', labelEn: '3. Mill Segregation & Transit (CoC-assisted)', valueDisplay: '20%', percentWidth: 67, tone: 'amber' },
             { labelFr: '4. Légalité Art. 2(40) & Atténuation (Assisté Audit)', labelEn: '4. Art. 2(40) Legality & Mitigation (Audit-assisted)', valueDisplay: '20%', percentWidth: 67, tone: 'amber' },
             { labelFr: '1. Éligibilité & Rôle (M1–M3)', labelEn: '1. Eligibility & Role Clarity (M1–M3)', valueDisplay: '15%', percentWidth: 50, tone: 'forest' },
-            { labelFr: '5. Data Pack / DDR (M8–M10)', labelEn: '5. Data Pack / DDS Readiness (M8–M10)', valueDisplay: '15%', percentWidth: 50, tone: 'forest' }
+            { labelFr: '5. Dossier acheteur / DDR (M8–M10)', labelEn: '5. Data Pack / DDS Readiness (M8–M10)', valueDisplay: '15%', percentWidth: 50, tone: 'forest' }
           ]
         },
         explorable: {
@@ -700,7 +700,7 @@ export const BLOCK_4_LESSONS: Record<number, ModuleLesson> = {
             },
             {
               id: 'pafc_plus_geo',
-              labelFr: 'PAFC/FSC Ségrégation Physique + GeoJSON AAC validé + Data Pack complet',
+              labelFr: 'PAFC/FSC Ségrégation Physique + GeoJSON AAC validé + Dossier acheteur complet',
               labelEn: 'PAFC/FSC Physical Segregation + Validated AAC GeoJSON + Complete Data Pack',
               outcomeTone: 'success',
               headlineFr: 'VERT (>= 85 %) — Prêt Acheteur UE & Audit BLE/NVWA',

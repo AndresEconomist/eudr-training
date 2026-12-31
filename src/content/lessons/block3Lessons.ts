@@ -165,7 +165,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
           options: [
             {
               id: 'load_now',
-              labelFr: 'Charger le conteneur : le statut Faible Risque ou le DDS suffit à la douane.',
+              labelFr: 'Charger le conteneur : le statut Faible Risque ou la DDR suffit à la douane.',
               labelEn: 'Load the container: Low-Risk status or a DDS is enough for EU customs.',
               isCorrect: false
             },
@@ -306,14 +306,14 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
       },
       {
         id: 'm7-ch2',
-        shortTitleFr: 'Alerte 72h & Preuves',
+        shortTitleFr: 'Alerte 72 h & Preuves',
         shortTitleEn: '72h Hold & Proofs',
         visualId: 'm7_hold_timeline',
         titleFr: 'Preuve ciblée Art. 11 vs envoi en vrac — Cas vécu RCA → Douala sous alerte ONG',
         titleEn: 'Targeted Art. 11 Proof vs. File Dumps — & Defending a CAR-to-Douala Alert',
         legalCitation: 'Art. 11(1)-(2), Art. 12(5), Art. 13(2), Art. 16, Art. 17, Art. 23, Art. 25, Art. 28(1) & Art. 31',
         paragraphsFr: [
-          'Les contrôles européens reposent sur 3 déclencheurs : (1) plans annuels (1 % opérateurs Faible, 3 % opérateurs Standard, 9 % opérateurs ET 9 % quantité annuelle Haut risque), (2) préoccupations étayées Art. 31 déposées par des ONG ou journalistes, et (3) alertes douanières immédiates Art. 17 (avec interconnexion EU Single Window prévue au 30 juin 2028 sous art. 28(1)). Lors d’un contrôle sur pièces (pratique BLE Allemagne), l’opérateur dispose d’un délai strict de 2 semaines pour déposer son dossier sur le portail national ; à la frontière, la douane peut suspendre la mainlevée pendant 3 jours ouvrés (72h périssables), prolongeables.',
+          'Les contrôles européens reposent sur 3 déclencheurs : (1) plans annuels (1 % opérateurs Faible, 3 % opérateurs Standard, 9 % opérateurs ET 9 % quantité annuelle Haut risque), (2) préoccupations étayées Art. 31 déposées par des ONG ou journalistes, et (3) alertes douanières immédiates Art. 17 (avec interconnexion du guichet unique douanier de l’UE prévue au 30 juin 2028 sous l’art. 28(1)). Lors d’un contrôle sur pièces (pratique BLE Allemagne), l’opérateur dispose d’un délai strict de 2 semaines pour déposer son dossier sur le portail national ; à la frontière, la douane peut suspendre la mainlevée pendant 3 jours ouvrés (72 h périssables), prolongeables.',
           'Face à une alerte Art. 31 accusant un camion RCA–Douala d’avoir ajouté des grumes camerounaises, envoyer 450 Mo de cartes générales échoue. Trois pièces ciblées lèvent le blocage : (a) lettre de voiture RCA + visas des postes CEMAC (Arrêté 00135), (b) journal continu des scellés, et (c) bilan volumétrique (120 m³ grumes → 48,5 m³ sciages à 40,4 %).'
         ],
         paragraphsEn: [
@@ -448,7 +448,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
   8: {
     moduleId: 8,
     subtitleFr:
-      'Transformer permis papier, GeoJSON et lettres de voiture en un Data Pack standardisé en 5 dossiers (< 8 Mo) vérifiable en 5 minutes',
+      'Transformer permis papier, GeoJSON et lettres de voiture en un dossier acheteur (Data Pack) standardisé en 5 dossiers (< 8 Mo) vérifiable en 5 minutes',
     subtitleEn:
       'Turning paper permits, GeoJSON, and waybills into a standardized 5-folder Buyer-Ready Data Pack (< 8 MB) auditable in 5 minutes',
     executiveSummaryFr:
@@ -474,7 +474,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
     chapters: [
       {
         id: 'm8-ch1',
-        shortTitleFr: '5 Dossiers Data Pack',
+        shortTitleFr: 'Dossier en 5 sous-dossiers',
         shortTitleEn: '5-Folder Data Pack',
         visualId: 'm8_visual_folders',
         titleFr: 'Pourquoi des fichiers désorganisés bloquent du bois parfaitement légal',
@@ -512,7 +512,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
         id: 'm8-ch2',
         shortTitleFr: 'Cas RCA → Anvers',
         shortTitleEn: 'CAR → Antwerp Fix',
-        titleFr: 'Réparer un dossier RCA → Anvers en 48h & Modèle de transmission FR/EN',
+        titleFr: 'Réparer un dossier RCA → Anvers en 48 h & Modèle de transmission FR/EN',
         titleEn: 'Fixing a Broken CAR-to-Antwerp Pack in 48h & Bilingual Transmittal Email',
         legalCitation: 'EUDR FAQ 3.6, 5.8; Operator API v1.2; Art. 5(3), 9, 10(4), 11(3)',
         paragraphsFr: [
@@ -553,7 +553,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
         table: {
           captionFr: 'Cas vécu : 5 défauts corrigés avant clôture navire (500 Mo → < 8 Mo)',
           captionEn: 'Worked Case: 5 Defects Repaired Before Cutoff (500 MB → < 8 MB)',
-          headersFr: ['Défaut du brouillon', 'Correction exacte dans le Data Pack'],
+          headersFr: ['Défaut du brouillon', 'Correction exacte dans le dossier acheteur'],
           headersEn: ['Draft Submission Defect', 'Exact Fix in Buyer-Ready Data Pack'],
           rowsFr: [
             ['1. IMG_4921.jpg (photo à l’envers)', 'Redresser, compresser en PDF (< 2 Mo) → CAR_2026_01_Waybill_Segregation.pdf (Dossier 03).'],
@@ -571,7 +571,7 @@ export const BLOCK_3_LESSONS: Record<number, ModuleLesson> = {
           ]
         },
         explorable: {
-          titleFr: 'Contrôleur de Data Pack : Ce fichier bloque-t-il l’acheteur ?',
+          titleFr: 'Contrôleur du dossier acheteur : Ce fichier bloque-t-il l’acheteur ?',
           titleEn: 'Data Pack Inspector: Will This File Stall Your EU Buyer?',
           promptFr: 'Testez 3 erreurs fréquentes de préparation de fichiers avant l’envoi du ZIP :',
           promptEn: 'Test 3 common file-packaging mistakes before zipping your buyer dossier:',

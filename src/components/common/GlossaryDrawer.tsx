@@ -74,7 +74,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
       'Incoterms donde el comprador europeo despacha la aduana en Europa y actúa como Operador que presenta la DDD.',
     exampleFr: 'Vous livrez un dossier acheteur complet 5 à 7 jours avant l’embarquement et n’ouvrez aucun compte TRACES-NT.',
     exampleEn: 'You send a clean Data Pack 5–7 days pre-loading and need no TRACES-NT account.',
-    exampleEs: 'Usted entrega un paquete de datos limpio 5–7 días antes del embarque y no necesita cuenta en TRACES-NT.'
+    exampleEs: 'Entrega un paquete de datos limpio 5–7 días antes del embarque y no necesitas cuenta en TRACES-NT.'
   },
   {
     term: 'DDP',

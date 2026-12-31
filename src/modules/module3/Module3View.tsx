@@ -35,16 +35,16 @@ export const Module3View: React.FC = () => {
       titleEs: 'Importador UE (1.er introductor)',
       descFr: 'Opérateur amont : dépose la DDR avec son EORI.',
       descEn: 'Upstream Operator: files DDS in TRACES-NT with EORI.',
-      descEs: 'Operador Aguas Arriba: presenta la DDS en TRACES-NT con su EORI.'
+      descEs: 'Operador Aguas Arriba: presenta la DDD (DDS) en TRACES-NT con su EORI.'
     },
     {
       num: 3,
       titleFr: 'Exportateur hors UE (FOB vs DDP)',
       titleEn: 'Non-EU Exporter (FOB vs DDP)',
       titleEs: 'Exportador fuera de la UE (FOB vs DDP)',
-      descFr: 'FOB/CIF : envoie Data Pack. DDP : EORI + DDR obligatoires.',
+      descFr: 'FOB/CIF : envoie dossier acheteur. DDP : EORI + DDR obligatoires.',
       descEn: 'FOB/CIF: sends Data Pack. DDP: EORI + DDS mandatory.',
-      descEs: 'FOB/CIF: envía Data Pack. DDP: EORI + DDS obligatorios.'
+      descEs: 'FOB/CIF: envía paquete de datos. DDP: EORI + DDS obligatorios.'
     },
     {
       num: 4,
@@ -110,9 +110,9 @@ export const Module3View: React.FC = () => {
         </h1>
         <p className="mt-1 text-xs text-slate-600">
           {tri(
-            'Remontez de la douane UE jusqu’à la forêt pour savoir qui dépose la DDR et qui fournit le Data Pack.',
+            'Remontez de la douane UE jusqu’à la forêt pour savoir qui dépose la DDR et qui fournit le dossier acheteur.',
             'Trace liability backward from EU customs to the forest plot to clarify who files a DDS vs. who supplies a Data Pack.',
-            'Remonte desde la aduana UE hasta la parcela para saber quién presenta la DDS y quién entrega el Data Pack.'
+            'Remonte desde la aduana UE hasta la parcela para saber quién presenta la DDD (DDS) y quién entrega el paquete de datos.'
           )}
         </p>
       </div>
@@ -159,9 +159,9 @@ export const Module3View: React.FC = () => {
               'Ejemplo resuelto: Aserradero camerunés FOB Duala → Importador de Amberes'
             )}
             body={tri(
-              'L’importateur d’Anvers (Noeud 2) est l’Opérateur Amont qui dépose la DDR avec son EORI. La scierie de Douala (Noeud 3) n’a AUCUN accès TRACES-NT : elle livre le Data Pack amont.',
+              'L’importateur d’Anvers (Noeud 2) est l’Opérateur Amont qui dépose la DDR avec son EORI. La scierie de Douala (Noeud 3) n’a AUCUN accès TRACES-NT : elle livre le dossier acheteur amont.',
               'The Antwerp importer (Node 2) is the Upstream Operator filing the DDS with its EORI. The Douala mill (Node 3) needs NO TRACES-NT account—it delivers the Upstream Data Pack.',
-              'El importador de Amberes (Nodo 2) es el Operador Aguas Arriba que presenta la DDS con su EORI. El aserradero de Duala (Nodo 3) NO necesita cuenta TRACES-NT: entrega el Data Pack.'
+              'El importador de Amberes (Nodo 2) es el Operador Aguas Arriba que presenta la DDD (DDS) con su EORI. El aserradero de Duala (Nodo 3) NO necesita cuenta TRACES-NT: entrega el paquete de datos.'
             )}
             citation="Art. 2(15), Art. 4 & FAQ 3.7"
           />
@@ -209,9 +209,9 @@ export const Module3View: React.FC = () => {
               },
               {
                 id: 'C' as const,
-                fr: 'C) Envoyer le Data Pack amont FOB (GeoJSON + légalité) et rappeler que l’acheteur UE dépose la DDR.',
+                fr: 'C) Envoyer le dossier acheteur amont FOB (GeoJSON + légalité) et rappeler que l’acheteur UE dépose la DDR.',
                 en: 'C) Send the FOB Upstream Data Pack (GeoJSON + legality) and clarify that the EU buyer files the DDS.',
-                es: 'C) Enviar el Data Pack FOB (GeoJSON + legalidad) y aclarar que el comprador UE presenta la DDS.'
+                es: 'C) Enviar el paquete de datos FOB (GeoJSON + legalidad) y aclarar que el comprador UE presenta la DDD (DDS).'
               }
             ].map((opt) => (
               <button
@@ -263,7 +263,7 @@ export const Module3View: React.FC = () => {
                 body={tri(
                   'Vous évitez l’erreur TRACES-NT et livrez exactement les données Annexe II attendues par votre acheteur UE.',
                   'You avoid invalid TRACES-NT registration and deliver the exact Annex II Data Pack your EU buyer needs.',
-                  'Evita un registro inválido en TRACES-NT y entrega exactamente el Data Pack Anexo II que necesita su comprador UE.'
+                  'Evita un registro inválido en TRACES-NT y entrega exactamente el Data Pack Anexo II que necesita tu comprador UE.'
                 )}
               />
               <div className="flex justify-end">
@@ -344,7 +344,7 @@ export const Module3View: React.FC = () => {
               body={tri(
                 'En DDP, vous déposez la DDR avec votre EORI UE/XI, mais le premier client UE qui revend le bois est également réputé Opérateur.',
                 'Under DDP you file the DDS with your EU/XI EORI, and the first EU buyer making those goods available is also deemed an Operator.',
-                'En DDP, usted presenta la DDS con su EORI UE/XI, y el primer cliente UE que revende la madera también se considera Operador.'
+                'En DDP, tú presenta la DDD (DDS) con su EORI UE/XI, y el primer cliente UE que revende la madera también se considera Operador.'
               )}
               citation="EUDR Art. 7"
             />

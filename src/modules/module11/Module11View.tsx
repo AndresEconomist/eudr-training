@@ -68,7 +68,7 @@ export const Module11View: React.FC = () => {
         fb = tri('Optimal : geoLocationConfidential = TRUE protège vos fournisseurs tout en respectant l’art. 5(6).', 'Optimal: geoLocationConfidential = TRUE protects trade secrets while complying with Art. 5(6).', 'Óptimo: geoLocationConfidential = TRUE protege secretos comerciales cumpliendo el art. 5(6).');
       } else {
         da = -40;
-        fb = tri('Illégal : l’opérateur UE ne peut pas déposer de DDR sans coordonnées.', 'Illegal: EU Operator cannot file DDS without coordinates.', 'Ilegal: el Operador UE no puede presentar la DDS sin coordenadas.');
+        fb = tri('Illégal : l’opérateur UE ne peut pas déposer de DDR sans coordonnées.', 'Illegal: EU Operator cannot file DDS without coordinates.', 'Ilegal: el Operador UE no puede presentar la DDD (DDS) sin coordenadas.');
       }
     } else if (round === 3) {
       if (opt === 'A') {
@@ -80,7 +80,7 @@ export const Module11View: React.FC = () => {
         );
       } else if (opt === 'B') {
         dc = +15; dp = +5; da = +5;
-        fb = tri('Optimal : partage selon la faute (Data Pack manquant vs DDR tardive acheteur).', 'Optimal: fault-based split (missing Data Pack vs. late buyer DDS).', 'Óptimo: reparto según culpa (Data Pack ausente vs. DDS tardía del comprador).');
+        fb = tri('Optimal : partage selon la faute (dossier acheteur manquant vs DDR tardive acheteur).', 'Optimal: fault-based split (missing dossier acheteur vs. late buyer DDS).', 'Óptimo: reparto según culpa (dossier acheteur ausente vs. DDS tardía del comprador).');
       } else {
         da = -35;
         fb = tri('L’acheteur rejette le contrat.', 'Buyer rejects contract.', 'El comprador rechaza el contrato.');
@@ -242,7 +242,7 @@ export const Module11View: React.FC = () => {
             variant="info"
             title={tri('Exemple résolu : Avenant type CEMAC FOB Douala → Anvers', 'Solved Example: CEMAC FOB Douala → Antwerp Addendum', 'Ejemplo resuelto: Adenda modelo CEMAC FOB Duala → Amberes')}
             body={tri(
-              '1) Data Pack livré 7j avant embarquement ; 2) geoLocationConfidential = TRUE ; 3) Partage selon la faute sur les suspensions de 3 jours ouvrés ; 4) Cofinancement GPS/audit via Art. 11(1).',
+              '1) dossier acheteur livré 7j avant embarquement ; 2) geoLocationConfidential = TRUE ; 3) Partage selon la faute sur les suspensions de 3 jours ouvrés ; 4) Cofinancement GPS/audit via Art. 11(1).',
               '1) Data Pack 7d pre-loading; 2) geoLocationConfidential = TRUE; 3) Fault-based split for 3-working-day holds; 4) Art. 11(1) GPS/audit cost-share.',
               '1) Data Pack 7d antes del embarque; 2) geoLocationConfidential = TRUE; 3) Reparto por culpa en retenciones de 3 días hábiles; 4) Cofinanciación GPS/auditoría Art. 11(1).'
             )}
@@ -268,7 +268,7 @@ export const Module11View: React.FC = () => {
               id: 'unlimited_demurrage',
               badFr: '« Le fournisseur paie 100 % des surestaries même si l’importateur UE dépose la DDR en retard. »',
               badEn: '"Supplier bears 100% of port demurrage even if EU Importer files the DDS late."',
-              badEs: '«El proveedor paga el 100 % de las demoras incluso si el Importador UE presenta tarde la DDS.»',
+              badEs: '«El proveedor paga el 100 % de las demoras incluso si el Importador UE presenta tarde la DDD (DDS).»',
               correct: 'b' as const,
               options: [
                 {
@@ -282,9 +282,9 @@ export const Module11View: React.FC = () => {
                 },
                 {
                   id: 'b' as const,
-                  fr: 'Partage selon la faute : Vendeur si Data Pack défectueux ; Acheteur si DDR tardive ou contrôle aléatoire',
+                  fr: 'Partage selon la faute : Vendeur si dossier acheteur défectueux ; Acheteur si DDR tardive ou contrôle aléatoire',
                   en: 'Fault-based split: Seller if Data Pack defective; Buyer if late DDS or routine check',
-                  es: 'Reparto según culpa: Vendedor si Data Pack defectuoso; Comprador si DDS tardía o control aleatorio',
+                  es: 'Reparto según culpa: Vendedor si paquete de datos defectuoso; Comprador si DDS tardía o control aleatorio',
                   feedbackFr: 'Équilibré : chaque partie assume sa propre responsabilité.',
                   feedbackEn: 'Balanced: each party covers only delays caused by its own failures.',
                   feedbackEs: 'Equilibrado: cada parte asume únicamente sus propios retrasos.'
@@ -309,12 +309,12 @@ export const Module11View: React.FC = () => {
               options: [
                 {
                   id: 'a' as const,
-                  fr: 'Supprimer toutes les coordonnées GPS du Data Pack',
+                  fr: 'Supprimer toutes les coordonnées GPS du dossier acheteur',
                   en: 'Remove all GPS coordinates from the Data Pack',
-                  es: 'Eliminar todas las coordenadas GPS del Data Pack',
+                  es: 'Eliminar todas las coordenadas GPS del paquete de datos',
                   feedbackFr: 'Illégal : l’importateur UE ne peut pas déposer de DDR sans GeoJSON.',
                   feedbackEn: 'Illegal: the EU importer cannot file a DDS without plot GeoJSON.',
-                  feedbackEs: 'Ilegal: el importador UE no puede presentar la DDS sin GeoJSON.'
+                  feedbackEs: 'Ilegal: el importador UE no puede presentar la DDD (DDS) sin GeoJSON.'
                 },
                 {
                   id: 'b' as const,

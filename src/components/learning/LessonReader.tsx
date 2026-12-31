@@ -113,7 +113,7 @@ export const LessonReader: React.FC<LessonReaderProps> = ({
           {tri(
             'Vous ne déposez PAS la DDR et n’ouvrez pas de compte TRACES-NT vous-même. Lisez ce module en 3 minutes pour comprendre comment votre acheteur européen utilise vos fichiers et éviter tout blocage.',
             'You do NOT file the DDS or open a TRACES-NT account yourself. Read this module in 3 minutes simply to see how your EU buyer processes your files.',
-            'Usted NO presenta la DDD (DDS) ni abre una cuenta en TRACES-NT. Lea este módulo en 3 minutos para entender cómo procesa sus archivos el comprador europeo.'
+            'Tú NO presentas la DDD (DDS) ni abres una cuenta en TRACES-NT. Lee este módulo en 3 minutos para entender cómo procesa tus archivos el comprador europeo.'
           )}
         </div>
       )}
@@ -146,7 +146,7 @@ export const LessonReader: React.FC<LessonReaderProps> = ({
             </p>
             <div>
               <div className="text-[10px] font-bold uppercase tracking-widest text-emerald-800">
-                {tri('Ce que vous allez maîtriser :', 'What You Will Master:', 'Lo que dominará:')}
+                {tri('Ce que vous allez maîtriser :', 'What You Will Master:', 'Lo que dominarás:')}
               </div>
               <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-xs text-emerald-950/90">
                 {(lang === 'fr' ? lesson.learningGoalsFr : lesson.learningGoalsEn).map((g, i) => (
@@ -543,7 +543,7 @@ export const LessonReader: React.FC<LessonReaderProps> = ({
               <span>
                 {chapter.quickCheck.personaFr
                   ? bi(chapter.quickCheck.personaFr, chapter.quickCheck.personaEn ?? '')
-                  : tri('Mise en situation — Que décidez-vous ?', 'Active Inoculation Check — Your Move', 'Caso práctico — ¿Qué decide usted?')}
+                  : tri('Mise en situation — Que décidez-vous ?', 'Active Inoculation Check — Your Move', 'Caso práctico — ¿Qué decides?')}
               </span>
             </div>
             <p className="mt-2 text-sm font-semibold text-slate-900">

@@ -58,11 +58,11 @@ export const Module2View: React.FC = () => {
       scenarioEs: `Un aserradero de 12 empleados (${countryLabel}) que exporta madera aserrada (SA 4407) dice a su comprador de Amberes: «Somos una pequeña empresa, el EUDR solo nos aplica el ${eudrRules.deadlines.applicationDateMicroSmallNonEutr}.»`,
       options: [
         { id: 'A', fr: 'Valide — toutes les PME ont un report jusqu’en juin 2027.', en: 'Valid — all SMEs get the June 2027 deferral.', es: 'Válido — todas las PYME tienen prórroga hasta junio de 2027.', isCorrect: false },
-        { id: 'B', fr: `Faux — le bois scié (SH 4407) était couvert par le RBUE : l’échéance est le ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}.`, en: `Breaks — HS 4407 sawnwood was EUTR-covered, so ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} applies with no SME grace period.`, es: `Falso — la madera aserrada (SA 4407) estaba cubierta por el RBUE: rige el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} sin prórroga PYME.`, isCorrect: true }
+        { id: 'B', fr: `Faux — le bois scié (SH 4407) était couvert par le RBUE : l’échéance est le ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}.`, en: `Breaks — HS 4407 sawnwood was EUTR-covered, so ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} applies with no SME grace period.`, es: `Falso — la madera aserrada (SA 4407) estaba cubierta por el EUTR: rige el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber} sin prórroga PYME.`, isCorrect: true }
       ],
       feedbackFr: `Sous le Règlement (UE) 2025/2650 (art. 38(3)), les produits déjà couverts par le RBUE n'ont AUCUN délai supplémentaire au-delà du ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}. Conséquence : l'acheteur UE rejette la cargaison.`,
       feedbackEn: `Under Reg. (EU) 2025/2650 (Art. 38(3)), EUTR-covered timber gets NO extra grace period beyond ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}. Consequence: EU buyer drops supplier or container is blocked.`,
-      feedbackEs: `Bajo el Reg. (UE) 2025/2650 (art. 38(3)), la madera ya cubierta por el RBUE no tiene prórroga adicional tras el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}. Consecuencia: el comprador UE rechaza la carga.`,
+      feedbackEs: `Bajo el Reg. (UE) 2025/2650 (art. 38(3)), la madera ya cubierta por el EUTR no tiene prórroga adicional tras el ${eudrRules.deadlines.applicationDateLargeMediumAndEutrTimber}. Consecuencia: el comprador UE rechaza la carga.`,
       citation: 'Reg. (EU) 2025/2650 Art. 38(3) & FAQ 8.1'
     },
     {
@@ -73,7 +73,7 @@ export const Module2View: React.FC = () => {
       titleEs: 'M2-C2: La trampa FSC / Mapa de concesión',
       scenarioFr: 'Un exportateur envoie son certificat FSC valide, le nom du fournisseur et la carte complète de sa concession CFAD — affirmant que cela passait sous le RBUE depuis 10 ans.',
       scenarioEn: 'An exporter sends an EU buyer its valid FSC certificate, supplier name, and full CFAD concession map—arguing this passed EUTR checks for 10 years.',
-      scenarioEs: 'Un exportador envía su certificado FSC válido, nombre de proveedor y el mapa completo de su concesión CFAD — alegando que eso bastaba bajo el RBUE durante 10 años.',
+      scenarioEs: 'Un exportador envía su certificado FSC válido, nombre de proveedor y el mapa completo de su concesión CFAD — alegando que eso bastaba bajo el EUTR durante 10 años.',
       options: [
         { id: 'A', fr: 'Valide — le FSC et la carte CFAD suffisent.', en: 'Valid — FSC and the CFAD map are sufficient.', es: 'Válido — el FSC y el mapa CFAD bastan.', isCorrect: false },
         { id: 'B', fr: 'Faux — pas de couloir vert FSC, et la carte CFAD globale échoue (GeoJSON parcellaire à 6 décimales requis).', en: 'Breaks — certification is not a green lane, and concession-wide maps fail (plot-level 6-decimal GeoJSON required).', es: 'Falso — no hay vía verde FSC y el mapa global CFAD falla (se exige GeoJSON por parcela de 6 decimales).', isCorrect: true }
@@ -93,7 +93,7 @@ export const Module2View: React.FC = () => {
       scenarioEn: 'A workshop exports wooden chairs (CN 9401) and wood charcoal (HS 4402), alongside printed brochures (Ch. 49) and recycled-wood pallets.',
       scenarioEs: 'Un taller exporta sillas de madera (NC 9401) y carbón vegetal (SA 4402), además de folletos impresos (Cap. 49) y palés de madera reciclada.',
       options: [
-        { id: 'A', fr: 'Les chaises (9401) et le charbon (4402) sont exemptés comme sous le RBUE.', en: 'Chairs (9401) and charcoal (4402) remain exempt like under EUTR.', es: 'Las sillas (9401) y el carbón (4402) siguen exentos como en el RBUE.', isCorrect: false },
+        { id: 'A', fr: 'Les chaises (9401) et le charbon (4402) sont exemptés comme sous le RBUE.', en: 'Chairs (9401) and charcoal (4402) remain exempt like under EUTR.', es: 'Las sillas (9401) y el carbón (4402) siguen exentos como en el EUTR.', isCorrect: false },
         { id: 'B', fr: 'Le RDUE inclut chaises (9401), charbon (4402), pâte/papier (47-48) ; le SH 49 et le bois recyclé sont exclus.', en: 'EUDR adds chairs (9401), charcoal (4402), pulp/paper (47-48); Ch. 49 printed books and recycled wood are excluded.', es: 'El EUDR incluye sillas (9401), carbón (4402) y pasta/papel (47-48); el Cap. 49 y la madera reciclada están excluidos.', isCorrect: true }
       ],
       feedbackFr: 'Le RDUE élargit la couverture à ~93 % (ajout de 4402, ex 9401, 9406 10 ; ch. 47-48 distincts du ch. 44). Le Règlement 2025/2650 a retiré le chapitre 49, et les emballages ex 4415 utilisés exclusivement pour transporter d’autres marchandises ainsi que le bois 100 % recyclé sont exclus.',
@@ -109,7 +109,7 @@ export const Module2View: React.FC = () => {
       titleEs: 'M2-C4: La trampa de la legalidad limitada',
       scenarioFr: 'Le dossier d’un fournisseur ne contient que le permis d’abattage et les quittances de taxes forestières — le pack classique du RBUE.',
       scenarioEn: 'A supplier’s legality dossier contains only a felling permit and forest tax receipt—the standard EUTR forestry-law package.',
-      scenarioEs: 'El expediente legal de un proveedor solo contiene el permiso de corta y recibos de tasas forestales — el paquete clásico del RBUE.',
+      scenarioEs: 'El expediente legal de un proveedor solo contiene el permiso de corta y recibos de tasas forestales — el paquete clásico del EUTR.',
       options: [
         { id: 'A', fr: 'Suffisant — le permis d’abattage et les taxes prouvent la légalité RDUE.', en: 'Sufficient — felling permit and taxes prove EUDR legality.', es: 'Suficiente — el permiso de corta y las tasas prueban la legalidad EUDR.', isCorrect: false },
         { id: 'B', fr: 'Incomplet — l’art. 2(40) exige 8 piliers : foncier, environnement, forêt, tiers, travail, droits humains, CLIP/FPIC et douanes/fiscalité.', en: 'Incomplete — Art. 2(40) expands legality to 8 pillars including FPIC (UNDRIP), labor, human rights, and trade/customs.', es: 'Incompleto — el art. 2(40) exige 8 pilares: tierra, ambiente, bosque, terceros, trabajo, derechos humanos, CLPI/FPIC y aduanas/fiscalidad.', isCorrect: true }
@@ -355,7 +355,7 @@ export const Module2View: React.FC = () => {
           <div className="grid gap-3 sm:grid-cols-2">
             <div className="rounded-lg border border-slate-200 p-3">
               <div className="text-xs font-bold text-slate-700">
-                {tri('Date de récolte du bois (ex-RBUE)', 'Timber Harvest Date (EUTR-listed)', 'Fecha de aprovechamiento (ex-RBUE)')}
+                {tri('Date de récolte du bois (ex-EUTR)', 'Timber Harvest Date (EUTR-listed)', 'Fecha de aprovechamiento (ex-EUTR)')}
               </div>
               <div className="mt-2 flex gap-2">
                 <button
@@ -412,7 +412,7 @@ export const Module2View: React.FC = () => {
                 : tri(
                     'Une DDR électronique complète dans TRACES-NT avec GeoJSON parcellaire est obligatoire.',
                     'A full electronic DDS in TRACES-NT with plot-level GeoJSON is mandatory.',
-                    'Es obligatoria una DDS electrónica completa en TRACES-NT con GeoJSON por parcela.'
+                    'Es obligatoria una DDD (DDS) electrónica completa en TRACES-NT con GeoJSON por parcela.'
                   )
             }
           />

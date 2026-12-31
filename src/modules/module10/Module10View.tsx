@@ -191,7 +191,7 @@ export const Module10View: React.FC = () => {
             body={tri(
               'Votre acheteur UE dépose la DDR. Validez les 3 réflexes de remise de dossier ci-dessous ou ouvrez le simulateur complet pour voir son écran.',
               'Your EU buyer files the DDS. Confirm these 3 handoff checks below, or switch to the Full Simulator to preview their screen.',
-              'Su comprador UE presenta la DDS. Confirme estos 3 controles o abra el simulador completo para ver su pantalla.'
+              'Su comprador UE presenta la DDD (DDS). Confirme estos 3 controles o abra el simulador completo para ver su pantalla.'
             )}
           />
           {[
@@ -209,9 +209,9 @@ export const Module10View: React.FC = () => {
             },
             {
               id: 'fob_archive_ref',
-              fr: 'Je récupère le N° de Référence DDR de mon acheteur et je l’archive 5 ans avec mon Data Pack.',
+              fr: 'Je récupère le N° de Référence DDR de mon acheteur et je l’archive 5 ans avec mon dossier acheteur.',
               en: 'I collect my EU buyer’s DDS Reference Number and archive it for 5 years beside my Data Pack.',
-              es: 'Guardo el N.º de Referencia DDS de mi comprador durante 5 años junto a mi Data Pack.'
+              es: 'Guardo el N.º de Referencia DDS de mi comprador durante 5 años junto a mi paquete de datos.'
             }
           ].map((item) => {
             const ok = fobChecks.includes(item.id);
@@ -473,7 +473,7 @@ export const Module10View: React.FC = () => {
                       <span>{tri('Action A :', 'Action A:', 'Acción A:')} {tri('Vérification Acheteur & Archive 5 ans', 'Buyer Verification & 5-Yr Archive', 'Verificación Comprador y Archivo 5 años')}</span>
                     </div>
                     <p className="text-sky-900">
-                      {tri('L’acheteur UE demande la preuve de validité de la DDR.', 'EU buyer requests proof that the DDS is valid.', 'El comprador UE solicita prueba de validez de la DDS.')}
+                      {tri('L’acheteur UE demande la preuve de validité de la DDR.', 'EU buyer requests proof that the DDS is valid.', 'El comprador UE solicita prueba de validez de la DDD (DDS).')}
                     </p>
                     <button
                       type="button"

@@ -30,17 +30,17 @@ export const Module9View: React.FC = () => {
   const diagnosticItems = [
     {
       id: 'group_head_totals',
-      promptFr: 'Votre Group Head relie 3 DDR membres totalisant 60 000 kg. Que fait TRACES-NT ?',
+      promptFr: 'Votre déclaration mère (Group Head) relie 3 DDR membres totalisant 60 000 kg. Que fait TRACES-NT ?',
       promptEn: 'Your Group Head links 3 member DDSs totaling 60,000 kg. What does TRACES-NT do?',
-      promptEs: 'Su Group Head vincula 3 DDS miembro que suman 60.000 kg. ¿Qué hace TRACES-NT?',
-      optAFr: 'Il additionne automatiquement 60 000 kg sur le Group Head',
+      promptEs: 'Su declaración principal (Group Head) vincula 3 DDS miembro que suman 60.000 kg. ¿Qué hace TRACES-NT?',
+      optAFr: 'Il additionne automatiquement 60 000 kg sur le déclaration mère (Group Head)',
       optAEn: 'It auto-sums 60,000 kg onto the Group Head',
-      optAEs: 'Suma automáticamente 60.000 kg en el Group Head',
-      optBFr: 'Vous devez saisir manuellement 60 000 kg sur le Group Head',
+      optAEs: 'Suma automáticamente 60.000 kg en el declaración principal (Group Head)',
+      optBFr: 'Vous devez saisir manuellement 60 000 kg sur le déclaration mère (Group Head)',
       optBEn: 'You must type 60,000 kg manually on the Group Head',
-      optBEs: 'Debe escribir 60.000 kg manualmente en el Group Head',
+      optBEs: 'Debe escribir 60.000 kg manualmente en el declaración principal (Group Head)',
       correct: 'b' as const,
-      wrongFeedbackFr: 'Faux : TRACES-NT n’additionne jamais automatiquement les masses nettes des membres d’un Group Head.',
+      wrongFeedbackFr: 'Faux : TRACES-NT n’additionne jamais automatiquement les masses nettes des membres d’un déclaration mère (Group Head).',
       wrongFeedbackEn: 'Incorrect: TRACES-NT never auto-sums member netWeights onto a Group Head.',
       wrongFeedbackEs: 'Incorrecto: TRACES-NT nunca suma automáticamente los pesos de los miembros.'
     },
@@ -51,14 +51,14 @@ export const Module9View: React.FC = () => {
       promptEs: 'Una DDS miembro (estado GROUPED) tiene un error 80h tras enviarse. ¿Qué ocurre?',
       optAFr: 'Modifier la DDR membre en place en gardant le N° de Référence',
       optAEn: 'Amend the member DDS in place keeping the Reference Number',
-      optAEs: 'Enmendar la DDS miembro conservando el N.º de Referencia',
-      optBFr: 'Impossible : verrou GROUPED + fenêtre de 72h expirée',
+      optAEs: 'Enmendar la DDD (DDS) miembro conservando el N.º de Referencia',
+      optBFr: 'Impossible : verrou GROUPED + fenêtre de 72 h expirée',
       optBEn: 'Blocked: GROUPED immutability + 72h window expired',
-      optBEs: 'Bloqueado: inmutabilidad GROUPED + ventana de 72h vencida',
+      optBEs: 'Bloqueado: inmutabilidad GROUPED + ventana de 72 h vencida',
       correct: 'b' as const,
-      wrongFeedbackFr: 'Bloqué par EUDR-GROUPING-NOT-ALLOWED-ON-AMEND et dépassement du plafond de 72h.',
+      wrongFeedbackFr: 'Bloqué par EUDR-GROUPING-NOT-ALLOWED-ON-AMEND et dépassement du plafond de 72 h.',
       wrongFeedbackEn: 'Blocked by EUDR-GROUPING-NOT-ALLOWED-ON-AMEND and the 72h edit cap.',
-      wrongFeedbackEs: 'Bloqueado por EUDR-GROUPING-NOT-ALLOWED-ON-AMEND y el límite de 72h.'
+      wrongFeedbackEs: 'Bloqueado por EUDR-GROUPING-NOT-ALLOWED-ON-AMEND y el límite de 72 h.'
     },
     {
       id: 'vietnam_downstream',
@@ -143,7 +143,7 @@ export const Module9View: React.FC = () => {
             {tri(
               'Vous ne déposez pas de DDR dans TRACES-NT. Utilisez le parcours rapide de 3 min ou explorez le simulateur complet.',
               'You do not file a DDS in TRACES-NT. Use the 3-min Buyer Handoff Fast-Track or explore the full EU Importer simulator.',
-              'Usted no presenta la DDS. Use la vía rápida de 3 min o explore el simulador completo de Importador UE.'
+              'Tú no presenta la DDD (DDS). Use la vía rápida de 3 min o explore el simulador completo de Importador UE.'
             )}
           </div>
           <div className="flex gap-1.5">
@@ -176,20 +176,20 @@ export const Module9View: React.FC = () => {
             title={tri(
               'Vérification rapide FOB/CIF : 3 actions pour votre acheteur UE',
               'FOB/CIF Buyer Handoff Check: 3 Actions for Your Mill',
-              'Control rápido FOB/CIF: 3 acciones para su comprador UE'
+              'Control rápido FOB/CIF: 3 acciones para tu comprador UE'
             )}
             body={tri(
               'Cochez les 3 vérifications de remise à l’importateur européen (aucun dépôt TRACES-NT requis de votre part).',
               'Confirm these 3 handoff checks for your EU buyer (zero TRACES-NT filing required from your mill).',
-              'Confirme estos 3 puntos de entrega a su comprador UE (sin trámite en TRACES-NT).'
+              'Confirme estos 3 puntos de entrega a tu comprador UE (sin trámite en TRACES-NT).'
             )}
           />
           {[
             {
               id: 'handoff_pack',
-              fr: 'Envoyer le Data Pack < 8 Mo 5–7 jours avant chargement pour que l’acheteur génère le N° de Référence avant la douane.',
+              fr: 'Envoyer le dossier acheteur < 8 Mo 5–7 jours avant chargement pour que l’acheteur génère le N° de Référence avant la douane.',
               en: 'Send the < 8 MB Data Pack 5–7 days before loading so your EU buyer generates the Reference Number pre-customs.',
-              es: 'Enviar el Data Pack < 8 MB 5–7 días antes de cargar para que el comprador genere el N.º de Referencia.'
+              es: 'Enviar el paquete de datos < 8 MB 5–7 días antes de cargar para que el comprador genere el N.º de Referencia.'
             },
             {
               id: 'handoff_weight',
@@ -252,7 +252,7 @@ export const Module9View: React.FC = () => {
           {tri(
             `Promesse légale Art. 4(3), DDR multi-lots (${tr.multiBatchMaxDurationMonths} mois max), Group Head (>25 Mo, jusqu'à ${tr.maxGroupedDeclarationsUi} membres UI / ${tr.maxGroupedDeclarationsApiV3} API V3) et fenêtre de ${tr.editOrWithdrawWindowHours}h.`,
             `Binding Art. 4(3) promise, multi-batch DDS (up to ${tr.multiBatchMaxDurationMonths} months), Group Head (>25 MB, up to ${tr.maxGroupedDeclarationsUi} UI / ${tr.maxGroupedDeclarationsApiV3} API V3), and ${tr.editOrWithdrawWindowHours}h edit window.`,
-            `Promesa legal Art. 4(3), DDS multilote (hasta ${tr.multiBatchMaxDurationMonths} meses), Group Head (>25 MB, hasta ${tr.maxGroupedDeclarationsUi} UI / ${tr.maxGroupedDeclarationsApiV3} API V3) y ventana de ${tr.editOrWithdrawWindowHours}h.`
+            `Promesa legal Art. 4(3), DDD multilote (hasta ${tr.multiBatchMaxDurationMonths} meses), declaración principal (Group Head) (>25 MB, hasta ${tr.maxGroupedDeclarationsUi} UI / ${tr.maxGroupedDeclarationsApiV3} API V3) y ventana de ${tr.editOrWithdrawWindowHours}h.`
           )}
         </p>
       </div>
@@ -276,7 +276,7 @@ export const Module9View: React.FC = () => {
             body={tri(
               'L’importateur français dépose une DDR multi-lots (12 mois, 68 000 kg netWeight, Entandrophragma cylindricum, geoLocationConfidential = true). La scierie RCA ne dépose rien dans TRACES-NT. Le N° de référence va en douane ; le N° de vérification reste contrôlé.',
               'The French importer files a 1-year multi-batch DDS (68,000 kg netWeight, Entandrophragma cylindricum, geoLocationConfidential = true). The CAR mill does not log into TRACES-NT. Reference Number goes to customs; Verification Number stays controlled.',
-              'El importador francés presenta una DDS multilote anual (68.000 kg netWeight, Entandrophragma cylindricum, geoLocationConfidential = true). El aserradero de RCA no entra en TRACES-NT.'
+              'El importador francés presenta una DDD (DDS) multilote anual (68.000 kg netWeight, Entandrophragma cylindricum, geoLocationConfidential = true). El aserradero de RCA no entra en TRACES-NT.'
             )}
             citation="Art. 4(3), FAQ 3.6 & 5.19"
           />
@@ -286,7 +286,7 @@ export const Module9View: React.FC = () => {
               onClick={() => setStep(2)}
               className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white"
             >
-              <span>{tri('Étape 2 : Réparer le dossier DDR cassé', 'Step 2: Fix Broken DDS Dossier', 'Paso 2: Reparar expediente DDS roto')}</span>
+              <span>{tri('Étape 2 : Réparer le dossier DDR cassé', 'Step 2: Fix Broken DDS Dossier', 'Paso 2: Reparar expediente DDD roto')}</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>
@@ -346,7 +346,7 @@ export const Module9View: React.FC = () => {
                 onClick={() => setStep(3)}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white"
               >
-                <span>{tri('Étape 3 : Bac à sable cycle de vie DDR', 'Step 3: Live DDS Lifecycle Sandbox', 'Paso 3: Simulador ciclo de vida DDS')}</span>
+                <span>{tri('Étape 3 : Bac à sable cycle de vie DDR', 'Step 3: Live DDS Lifecycle Sandbox', 'Paso 3: Simulador ciclo de vida DDD')}</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
@@ -366,8 +366,8 @@ export const Module9View: React.FC = () => {
                 onChange={(e) => setStrategy(e.target.value as typeof strategy)}
                 className="mt-1 w-full rounded-lg border border-slate-300 bg-white p-2 text-xs"
               >
-                <option value="SINGLE">{tri('DDR par expédition', 'Single Shipment DDS', 'DDS por envío')}</option>
-                <option value="MULTI_BATCH_ANNUAL">{tri('DDR Multi-lots (max 12 mois)', 'Multi-Batch Annual DDS (max 12 mo)', 'DDS Multilote anual (máx. 12 meses)')}</option>
+                <option value="SINGLE">{tri('DDR par expédition', 'Single Shipment DDS', 'DDD por envío')}</option>
+                <option value="MULTI_BATCH_ANNUAL">{tri('DDR Multi-lots (max 12 mois)', 'Multi-Batch Annual DDS (max 12 mo)', 'DDD multilote anual (máx. 12 meses)')}</option>
                 <option value="GROUPED_HEAD">{tri('Group Head (>25 Mo — verrouille membres)', 'Group Head (>25 MB — locks members)', 'Group Head (>25 MB — bloquea miembros)')}</option>
               </select>
             </div>
@@ -416,7 +416,7 @@ export const Module9View: React.FC = () => {
                   ? 'success'
                   : 'danger'
               }
-              title={tri('Résultat du moteur de cycle de vie DDR', 'DDS Lifecycle Engine Result', 'Resultado del motor de ciclo de vida DDS')}
+              title={tri('Résultat du moteur de cycle de vie DDR', 'DDS Lifecycle Engine Result', 'Resultado del motor de ciclo de vida DDD')}
               body={amendOutcome}
               citation="API Ref v1.2 §4.1.3"
             />

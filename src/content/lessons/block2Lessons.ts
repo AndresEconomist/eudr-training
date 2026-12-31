@@ -385,7 +385,7 @@ export const BLOCK_2_LESSONS: Record<number, ModuleLesson> = {
           'For landlocked CAR, timber crosses Standard-Risk Cameroon to Douala port. Cameroon reserves 5 of its 19 checkpoints exclusively for CEMAC transit. To satisfy Article 13(1) non-substitution rules, bundle the CAR waybill, CEMAC post stamps, intact container seal logs, and the Douala port manifest.'
         ],
         table: {
-          headersFr: ['Étape corridor RCA–Douala', 'Exigence réglementaire', 'Pièce pour le Data Pack'],
+          headersFr: ['Étape corridor RCA–Douala', 'Exigence réglementaire', 'Pièce pour le dossier acheteur'],
           headersEn: ['CAR–Douala Corridor Stage', 'Regulatory Rule', 'Evidence for Buyer Data Pack'],
           rowsFr: [
             ['1. Scierie RCA', 'Ségrégation physique + lettre de voiture LAS/APV', 'Lettre de voiture signée, identifiant du lot, n° de scellé initial'],

@@ -208,7 +208,7 @@ export const Module8View: React.FC = () => {
             {tri(
               'Module 8 — Assembleur du « Data Pack Prêt pour l’Acheteur »',
               'Module 8 — Standardized "Buyer-Ready Data Pack" Assembler',
-              'Módulo 8 — Ensamblador estándar del «Data Pack Listo para Comprador»'
+              'Módulo 8 — Ensamblador estándar del «Paquete de datos listo para el comprador»'
             )}
           </h1>
           <p className="mt-1 text-xs text-slate-600">
@@ -242,7 +242,7 @@ export const Module8View: React.FC = () => {
           className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-700 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-900 hover:bg-emerald-100"
         >
           <FileDown className="h-3.5 w-3.5" />
-          <span>{tri('Checklist Data Pack (PDF)', '1-Page Checklist (PDF)', 'Lista Data Pack (PDF)')}</span>
+          <span>{tri('Checklist paquete de datos (PDF)', '1-Page Checklist (PDF)', 'Lista del paquete de datos (PDF)')}</span>
         </button>
       </div>
 
@@ -255,7 +255,7 @@ export const Module8View: React.FC = () => {
       {step === 1 && (
         <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="text-xs font-bold uppercase tracking-wider text-emerald-800">
-            {tri('Inspecteur du Data Pack Modèle (22 t Sapelli RCA via Douala)', 'Model Data Pack Inspector (22t CAR Sapelli via Douala)', 'Inspector del Data Pack Modelo (22 t Sapelli RCA vía Duala)')}
+            {tri('Inspecteur du paquete de datos Modèle (22 t Sapelli RCA via Douala)', 'Model paquete de datos Inspector (22t CAR Sapelli via Douala)', 'Inspector del paquete de datos modelo (22 t Sapelli RCA vía Duala)')}
           </div>
           <VisualDataPackFolders lang={lang} />
           <div className="flex justify-end">
@@ -279,7 +279,7 @@ export const Module8View: React.FC = () => {
             body={tri(
               '4 fichiers bloquent l’acheteur et 2 sont déjà conformes. Choisissez « Garder » ou « Corriger » pour chaque pièce.',
               '4 files will stall your buyer and 2 are already compliant. Choose Keep or Flag & Fix for each file.',
-              '4 archivos bloquearán al comprador y 2 ya cumplen. Elija Conservar o Corregir para cada uno.'
+              '4 archivos bloquearán al comprador y 2 ya cumplen. Elige Conservar o Corregir para cada uno.'
             )}
           />
           <div className="space-y-2.5">
@@ -347,7 +347,7 @@ export const Module8View: React.FC = () => {
                 onClick={() => setStep(3)}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white"
               >
-                <span>{tri('Étape 3 : Assembler mon Data Pack', 'Step 3: Assemble Live Data Pack', 'Paso 3: Ensamblar mi Data Pack')}</span>
+                <span>{tri('Étape 3 : Assembler mon paquete de datos', 'Step 3: Assemble Live paquete de datos', 'Paso 3: Ensamblar mi paquete de datos')}</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
@@ -487,7 +487,7 @@ export const Module8View: React.FC = () => {
                 <span>
                   {exporting
                     ? tri('Génération...', 'Bundling...', 'Generando...')
-                    : tri('Télécharger Data Pack .ZIP + PDF', 'Download .ZIP Data Pack + PDF', 'Descargar Data Pack .ZIP + PDF')}
+                    : tri('Télécharger dossier acheteur .ZIP + PDF', 'Download .ZIP dossier acheteur + PDF', 'Descargar dossier acheteur .ZIP + PDF')}
                 </span>
               </button>
 

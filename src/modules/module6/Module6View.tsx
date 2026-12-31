@@ -202,7 +202,7 @@ export const Module6View: React.FC = () => {
             body={tri(
               'Le responsable conformité signale 2 lacunes dans votre dossier et réclame votre « licence FLEGT ». Cochez les 2 piliers incomplets et rejetez la demande FLEGT.',
               'The compliance officer flags 2 gaps in this draft dossier and demands your "FLEGT license". Select the 2 incomplete pillars and reject the false FLEGT request.',
-              'El responsable de cumplimiento señala 2 brechas en este borrador y exige su «licencia FLEGT». Seleccione los 2 pilares incompletos y rechace la falsa exigencia FLEGT.'
+              'El responsable de cumplimiento señala 2 brechas en este borrador y exige su «licencia FLEGT». Selecciona los 2 pilares incompletos y rechace la falsa exigencia FLEGT.'
             )}
           />
 

@@ -70,7 +70,7 @@ export function drawModuleDiagramPdf(
       const milestones = [
         { cx: x + 28, color: [12, 41, 30] as const, date: cutoff, label: t3(lang, 'Seuil forêt', 'Cutoff', 'Corte') },
         { cx: x + width / 2, color: [220, 38, 38] as const, date: deadlineEutr, label: t3(lang, 'BOIS (0 report PME)', 'TIMBER (No Delay)', 'MADERA (0 prórroga)') },
-        { cx: x + width - 28, color: [217, 119, 6] as const, date: deadlineNonEutr, label: t3(lang, 'Micro hors ex-RBUE', 'Non-EUTR Micro', 'Micro fuera ex-RBUE') }
+        { cx: x + width - 28, color: [217, 119, 6] as const, date: deadlineNonEutr, label: t3(lang, 'Micro hors ex-RBUE', 'Non-EUTR Micro', 'Micro fuera ex-EUTR') }
       ];
       milestones.forEach((m) => {
         doc.setFillColor(m.color[0], m.color[1], m.color[2]);
@@ -105,7 +105,7 @@ export function drawModuleDiagramPdf(
           fill: [254, 243, 199] as const,
           stroke: [217, 119, 6] as const,
           t1: t3(lang, 'VERROU 3 · DÉCLARATION', 'LOCK 3 · FILING', 'CANDADO 3 · DECLARACIÓN'),
-          t2: t3(lang, 'DDR TRACES-NT', 'DDS in TRACES-NT', 'DDS en TRACES-NT'),
+          t2: t3(lang, 'DDR TRACES-NT', 'DDS in TRACES-NT', 'DDD en TRACES-NT'),
           t3: t3(lang, 'avec GeoJSON parcellaire', 'with plot GeoJSON', 'con GeoJSON parcela')
         }
       ];
@@ -138,7 +138,7 @@ export function drawModuleDiagramPdf(
           lang,
           'Avant (RBUE) vs Maintenant (RDUE) — Ce qui change concrètement',
           'Before (EUTR) vs. Now (EUDR) — Concrete Shift',
-          'Antes (RBUE) vs. Ahora (EUDR) — El cambio concreto'
+          'Antes (EUTR) vs. Ahora (EUDR) — El cambio concreto'
         ),
         h
       );
@@ -150,7 +150,7 @@ export function drawModuleDiagramPdf(
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(7.5);
       doc.setTextColor(71, 85, 105);
-      doc.text(t3(lang, 'ANCIEN MONDE : RBUE (2013)', 'OLD WORLD: EUTR (2013)', 'MUNDO ANTERIOR: RBUE (2013)'), x + 4 + colW / 2, y + 14, { align: 'center' });
+      doc.text(t3(lang, 'ANCIEN MONDE : RBUE (2013)', 'OLD WORLD: EUTR (2013)', 'MUNDO ANTERIOR: EUTR (2013)'), x + 4 + colW / 2, y + 14, { align: 'center' });
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(7);
       const oldBullets = [
@@ -176,7 +176,7 @@ export function drawModuleDiagramPdf(
         t3(lang, '[OK] Volume x6,5 (>860 M m3)', '[OK] Volume 6.5x (>860M m3)', '[OK] Volumen x6,5 (>860 M m3)'),
         t3(lang, '[OK] Polygone GPS (6 déc.)', '[OK] Plot GeoJSON (6 dec.)', '[OK] Polígono GPS (6 dec.)'),
         t3(lang, '[OK] Ségrégation 100 % stricte', '[OK] 100% physical segregation', '[OK] Segregación 100 % estricta'),
-        t3(lang, '[OK] DDR TRACES-NT pré-douane', '[OK] TRACES-NT DDS pre-border', '[OK] DDS TRACES-NT preaduana')
+        t3(lang, '[OK] DDR TRACES-NT pré-douane', '[OK] TRACES-NT DDS pre-border', '[OK] DDD TRACES-NT preaduana')
       ];
       newBullets.forEach((b, i) => doc.text(normalizePdfText(b), rx + 3, y + 20 + i * 5));
       return h + 4;
@@ -196,8 +196,8 @@ export function drawModuleDiagramPdf(
       const steps = [
         { t: t3(lang, '1. Parcelle', '1. Plot', '1. Parcela'), s: t3(lang, 'GeoJSON + 8 pil.', 'GeoJSON + 8 pil.', 'GeoJSON + 8 pil.') },
         { t: t3(lang, '2. Scierie', '2. Sawmill', '2. Aserradero'), s: t3(lang, 'Tri & Rendement', 'Yard & Yield', 'Triaje y Rend.') },
-        { t: t3(lang, '3. Export FOB', '3. FOB Port', '3. Puerto FOB'), s: t3(lang, 'Data Pack', 'Data Pack', 'Data Pack') },
-        { t: t3(lang, '4. Import. UE', '4. EU Importer', '4. Import. UE'), s: t3(lang, 'DDR (EORI)', 'Files DDS (EORI)', 'DDS (EORI)') },
+        { t: t3(lang, '3. Export FOB', '3. FOB Port', '3. Puerto FOB'), s: t3(lang, 'Dossier acheteur', 'Data Pack', 'Paquete de datos') },
+        { t: t3(lang, '4. Import. UE', '4. EU Importer', '4. Import. UE'), s: t3(lang, 'DDR (EORI)', 'Files DDS (EORI)', 'DDD (EORI)') },
         { t: t3(lang, '5. Douane UE', '5. EU Customs', '5. Aduana UE'), s: t3(lang, 'N° Réf. DDR', 'Checks Ref.', 'Verifica Ref.') }
       ];
       const sw = (width - 20) / 5;
@@ -377,9 +377,9 @@ export function drawModuleDiagramPdf(
       drawBoxTitle(
         t3(
           lang,
-          'Architecture Standardisée du Data Pack (5 Dossiers + Fiche de Garde 00)',
+          'Architecture standardisée du dossier acheteur (5 dossiers + fiche de garde 00)',
           'Standardized Buyer-Ready Data Pack Tree (5 Folders + Cover Sheet 00)',
-          'Estructura Estándar del Data Pack (5 Carpetas + Portada 00)'
+          'Estructura estándar del paquete de datos (5 carpetas + portada 00)'
         ),
         h
       );
@@ -412,14 +412,14 @@ export function drawModuleDiagramPdf(
       drawBoxTitle(
         t3(
           lang,
-          'Arbre de décision DDR & Fenêtre de 72h',
+          'Arbre de décision DDR & Fenêtre de 72 h',
           'DDS Grouping Decision Tree & 72h Edit Window',
-          'Árbol de decisión DDS y Ventana de 72h'
+          'Árbol de decisión DDD y Ventana de 72 h'
         ),
         h
       );
       const cols = [
-        { t: t3(lang, '1. DDR UNIQUE', '1. SINGLE DDS', '1. DDS ÚNICA'), d: t3(lang, '1 conteneur · < 25 Mo', '1 container · < 25 MB', '1 cont. · < 25 MB'), fill: [255, 255, 255] as const, border: [5, 150, 105] as const },
+        { t: t3(lang, '1. DDR UNIQUE', '1. SINGLE DDS', '1. DDD ÚNICA'), d: t3(lang, '1 conteneur · < 25 Mo', '1 container · < 25 MB', '1 cont. · < 25 MB'), fill: [255, 255, 255] as const, border: [5, 150, 105] as const },
         { t: t3(lang, '2. MULTI-LOTS', '2. MULTI-BATCH', '2. MULTILOTES'), d: t3(lang, 'Flux réguliers <= 12 mois', 'Repeat lots <= 12 mos', 'Flujos <= 12 meses'), fill: [239, 246, 255] as const, border: [37, 99, 235] as const },
         { t: '3. GROUP HEAD', d: t3(lang, '>25 Mo -> Membres GROUPED', '>25 MB -> Members GROUPED', '>25 MB -> Miembros GROUPED'), fill: [254, 243, 199] as const, border: [217, 119, 6] as const }
       ];
@@ -446,9 +446,9 @@ export function drawModuleDiagramPdf(
         normalizePdfText(
           t3(
             lang,
-            'Règle d’or : Dès que le N° de Référence passe en douane UE, la DDR est verrouillée à vie (même avant 72h).',
+            'Règle d’or : Dès que le N° de Référence passe en douane UE, la DDR est verrouillée à vie (même avant 72 h).',
             'Golden Rule: Once the Reference Number enters EU customs, the DDS locks permanently (even before 72h).',
-            'Regla de oro: En cuanto el N.º de Referencia entra en aduana UE, la DDS se bloquea de por vida (incluso antes de 72h).'
+            'Regla de oro: En cuanto el N.º de referencia entra en aduana UE, la DDD se bloquea de por vida (incluso antes de 72 h).'
           )
         ),
         x + width / 2,
@@ -528,7 +528,7 @@ export function drawModuleDiagramPdf(
       doc.text(normalizePdfText(t3(lang, '[OK] Accord équilibré + SCBFE', '[OK] Balanced Deal + SCBFE', '[OK] Acuerdo equilibrado + SCBFE')), rx + 3, y + 15);
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(6.8);
-      doc.text(normalizePdfText(t3(lang, '* Délai Data Pack 5-7j + partage selon la faute\n* Cofinancement Art. 11(1) + PCG RCA 60/70 %', '* 5-7d Data Pack + fault-based hold split\n* Art. 11(1) co-funding + CAR 60/70% PCG', '* Plazo Data Pack 5-7d + reparto por culpa\n* Cofinanciación Art. 11(1) + PCG RCA 60/70 %')), rx + 3, y + 20.5);
+      doc.text(normalizePdfText(t3(lang, '* Délai dossier 5-7 j + partage selon la faute\n* Cofinancement Art. 11(1) + PCG RCA 60/70 %', '* 5-7d Data Pack + fault-based hold split\n* Art. 11(1) co-funding + CAR 60/70% PCG', '* Plazo paquete 5-7 d + reparto por culpa\n* Cofinanciación Art. 11(1) + PCG RCA 60/70 %')), rx + 3, y + 20.5);
       return h + 4;
     }
 
@@ -597,9 +597,9 @@ export function drawModuleDiagramPdf(
         normalizePdfText(
           t3(
             lang,
-            '15% Role (M1-M3) | 30% GeoJSON [VERROU DUR] | 20% Scierie (CoC) | 20% Legalite (Audit) | 15% Data Pack & DDR',
+            '15% Role (M1-M3) | 30% GeoJSON [VERROU DUR] | 20% Scierie (CdC) | 20% Legalite (Audit) | 15% Dossier & DDR',
             '15% Role (M1-M3) | 30% GeoJSON [HARD LOCK] | 20% Mill (CoC) | 20% Legality (Audit) | 15% Data Pack & DDS',
-            '15% Rol (M1-M3) | 30% GeoJSON [CANDADO DURO] | 20% Aserradero (CdC) | 20% Legalidad | 15% Data Pack y DDS'
+            '15% Rol (M1-M3) | 30% GeoJSON [BLOQUEO DURO] | 20% Aserradero (CdC) | 20% Legalidad | 15% Paquete y DDD'
           )
         ),
         x + 5,

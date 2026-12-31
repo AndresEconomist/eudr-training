@@ -690,3 +690,76 @@ describe('EUDR 2026 Legal Compliance Regression Suite', () => {
     expect(screen.getByText('Olman Serrano')).toBeInTheDocument();
   });
 });
+
+describe('Multilingual Sector Terminology & Register Audit', () => {
+  it('ensures zero French/English acronym leaks in Spanish drills and localized Spanish lessons', () => {
+    for (const d of eudrDrills) {
+      const esTexts = [
+        d.topicEs,
+        d.promptEs,
+        d.feedbackCorrectEs,
+        d.feedbackTrapEs,
+        ...d.options.map((o) => o.labelEs)
+      ];
+      for (const txt of esTexts) {
+        expect(txt, `Drill ${d.drillId} ES leak`).not.toMatch(/\b(RBUE|DDR|ACNP|APV)\b/);
+      }
+    }
+
+    const bilingualTableChapters = new Set(['m3-ch3', 'm6-ch3', 'm11-ch1']);
+    for (let id = 1; id <= 12; id++) {
+      const esLesson = getLocalizedLesson(id, 'es');
+      expect(esLesson.executiveSummaryEn, `M${id} ES summary`).not.toMatch(/\b(RBUE|DDR|ACNP|APV)\b/);
+      for (const ch of esLesson.chapters) {
+        for (const p of ch.paragraphsEn) {
+          expect(p, `${ch.id} ES paragraph`).not.toMatch(/\b(RBUE|DDR|ACNP|APV)\b/);
+        }
+        if (ch.table && !bilingualTableChapters.has(ch.id)) {
+          const tableText = [ch.table.captionEn ?? '', ...ch.table.headersEn, ...ch.table.rowsEn.flat()].join(' ');
+          expect(tableText, `${ch.id} ES table`).not.toMatch(/\b(RBUE|DDR|ACNP|APV)\b/);
+        }
+      }
+    }
+  });
+
+  it('ensures zero English DDS/VPA leaks, hors-ligne, or file-dump in French drills and lessons', () => {
+    for (const d of eudrDrills) {
+      const frTexts = [
+        d.topicFr,
+        d.promptFr,
+        d.feedbackCorrectFr,
+        d.feedbackTrapFr,
+        ...d.options.map((o) => o.labelFr)
+      ];
+      for (const txt of frTexts) {
+        expect(txt, `Drill ${d.drillId} FR leak`).not.toMatch(/\b(DDS|VPA)\b|hors-ligne|file-dump/i);
+      }
+    }
+
+    for (let id = 1; id <= 12; id++) {
+      const frLesson = getLocalizedLesson(id, 'fr');
+      expect(frLesson.executiveSummaryFr, `M${id} FR summary`).not.toMatch(/\b(DDS|VPA)\b|hors-ligne|file-dump/i);
+      for (const ch of frLesson.chapters) {
+        for (const p of ch.paragraphsFr) {
+          expect(p, `${ch.id} FR paragraph`).not.toMatch(/\b(DDS|VPA)\b|hors-ligne|file-dump/i);
+        }
+        if (ch.quickCheck) {
+          for (const opt of ch.quickCheck.options) {
+            expect(opt.labelFr, `${ch.id} FR quickCheck`).not.toMatch(/\b(DDS|VPA)\b|hors-ligne|file-dump/i);
+          }
+        }
+      }
+    }
+  });
+
+  it('ensures previously missing Spanish lesson tables (m7-ch2, m9-ch2, m10-ch1) are localized', () => {
+    const m7 = getLocalizedLesson(7, 'es').chapters.find((c) => c.id === 'm7-ch2');
+    expect(m7?.table?.headersEn[0]).toBe('Enfoque de respuesta');
+
+    const m9 = getLocalizedLesson(9, 'es').chapters.find((c) => c.id === 'm9-ch2');
+    expect(m9?.table?.headersEn[0]).toBe('Estructura');
+
+    const m10 = getLocalizedLesson(10, 'es').chapters.find((c) => c.id === 'm10-ch1');
+    expect(m10?.table?.headersEn[0]).toBe('Parámetro');
+  });
+});

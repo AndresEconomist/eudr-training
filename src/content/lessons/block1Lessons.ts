@@ -227,11 +227,11 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
             headersFr: ['Étape', 'Action concrète dès aujourd’hui'],
             headersEn: ['Step', 'Concrete Action Today'],
             rowsFr: [
-              ['1. Rôle', 'Identifier FOB/CIF (fournisseur Data Pack) vs DDP (EORI + TRACES-NT).'],
+              ['1. Rôle', 'Identifier FOB/CIF (fournisseur du dossier acheteur) vs DDP (EORI + TRACES-NT).'],
               ['2. GPS', 'Capturer WGS84 6 décimales (<=4 ha point, >4 ha polygone fermé).'],
               ['3. Légalité', 'Indexer les 8 piliers Art. 2(40) + permis CITES éventuels.'],
               ['4. Parc à grumes', 'Séparer physiquement bois UE et bois local (zéro bilan massique).'],
-              ['5. Data Pack', 'Compresser PDFs (<2 Mo) et GeoJSON (<25 Mo) avant embarquement.']
+              ['5. Dossier acheteur', 'Compresser les PDF (< 2 Mo) et le GeoJSON (< 25 Mo) avant embarquement.']
             ],
             rowsEn: [
               ['1. Role', 'Confirm FOB/CIF (Data Pack supplier) vs. DDP (EU EORI + TRACES-NT).'],
@@ -560,7 +560,7 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
             'Avec les simplifications du RDUE, les seuls qui portent désormais toute la responsabilité sont les importateurs — et nos membres importateurs sont presque tous de petites entreprises, pas des géants multinationaux.',
           quoteEn:
             'With the EUDR simplifications, the only ones who now bear all the responsibility are the importers—and our importer members are almost all small businesses, not huge multinationals.',
-          takeawayFr: 'Voilà pourquoi vos acheteurs européens exigent des Data Packs irréprochables : leur PME porte tout le risque légal.',
+          takeawayFr: 'Voilà pourquoi vos acheteurs européens exigent des dossiers acheteur irréprochables : leur PME porte tout le risque légal.',
           takeawayEn: 'This explains why EU buyers insist on spotless Data Packs: their small trading firm carries 100% of filing liability.',
           sourceRef: 'Anonymized Training Compendium, Excerpt 1.6'
         }
@@ -582,9 +582,9 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
         ],
         callout: {
           variant: 'sky',
-          titleFr: 'Règle Incoterm : FOB/CIF = Data Pack ; DDP = EORI + DDR',
+          titleFr: 'Règle Incoterm : FOB/CIF = dossier acheteur ; DDP = EORI + DDR',
           titleEn: 'Incoterm Rule: FOB/CIF = Data Pack Only; DDP = EORI + DDS',
-          bodyFr: 'En vente FOB ou CIF, l’exportateur africain ne s’inscrit pas dans TRACES-NT : il remet un Data Pack complet à son acheteur européen.',
+          bodyFr: 'En vente FOB ou CIF, l’exportateur africain ne s’inscrit pas dans TRACES-NT : il remet un dossier acheteur complet à son acheteur européen.',
           bodyEn: 'Under FOB or CIF, Congo Basin exporters never register in TRACES-NT—your duty is delivering a complete Buyer-Ready Data Pack to your EU importer.'
         },
         explorable: {
@@ -600,7 +600,7 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
               outcomeTone: 'success',
               headlineFr: 'Aucun compte TRACES-NT ni EORI requis pour vous',
               headlineEn: 'Zero TRACES-NT Account or EORI Needed by You',
-              explanationFr: 'Votre acheteur européen est l’Opérateur Amont. Votre mission : livrer un Data Pack complet (GeoJSON < 25 Mo, nom latin, netWeight kg, légalité 8 piliers et transit).',
+              explanationFr: 'Votre acheteur européen est l’Opérateur Amont. Votre mission : livrer un dossier acheteur complet (GeoJSON < 25 Mo, nom latin, netWeight kg, légalité 8 piliers et transit).',
               explanationEn: 'Your EU buyer is the Upstream Operator. Your job: deliver a complete Buyer-Ready Data Pack (GeoJSON < 25 MB, Latin species, netWeight kg, 8-pillar legality & transit).'
             },
             {
@@ -667,12 +667,12 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
             rowsFr: [
               ['1. Statut', 'En tant qu’exportateur hors UE vendant FOB/CIF, nous ne disposons pas d’EORI UE et ne pouvons ni ouvrir de compte TRACES-NT ni déposer de Déclaration Simplifiée (Art. 2(15a) & FAQ 3.7).', 'As a non-EU exporter shipping FOB/CIF, we hold no EU EORI and cannot open a TRACES-NT Operator account or file a Simplified Declaration (Art. 2(15a) & FAQ 3.7).'],
               ['2. Rôle UE', 'Votre société, premier metteur sur le marché UE, est l’Opérateur Amont chargé de soumettre la DDR avant dédouanement (Art. 2(15)).', 'Your company, as first placer on the EU market, is the Upstream Operator responsible for submitting the DDS prior to customs (Art. 2(15)).'],
-              ['3. Data Pack', 'Ci-joint notre Data Pack complet : GeoJSON WGS84 (<25 Mo), nom latin & CITES, netWeight (kg) et preuves indexées des 8 piliers Art. 2(40).', 'Attached is our complete Buyer-Ready Data Pack: validated WGS84 GeoJSON (<25 MB), Latin species & CITES, netWeight (kg), and indexed 8-pillar legality & transit proofs.']
+              ['3. Dossier acheteur', 'Ci-joint notre dossier acheteur complet : GeoJSON WGS84 (< 25 Mo), nom latin & CITES, masse nette (netWeight en kg) et preuves indexées des 8 piliers Art. 2(40).', 'Attached is our complete Buyer-Ready Data Pack: validated WGS84 GeoJSON (<25 MB), Latin species & CITES, netWeight (kg), and indexed 8-pillar legality & transit proofs.']
             ],
             rowsEn: [
               ['1. Role', 'En tant qu’exportateur hors UE vendant FOB/CIF, nous ne disposons pas d’EORI UE et ne pouvons ni ouvrir de compte TRACES-NT ni déposer de Déclaration Simplifiée (Art. 2(15a) & FAQ 3.7).', 'As a non-EU exporter shipping FOB/CIF, we hold no EU EORI and cannot open a TRACES-NT Operator account or file a Simplified Declaration (Art. 2(15a) & FAQ 3.7).'],
               ['2. EU Duty', 'Votre société, premier metteur sur le marché UE, est l’Opérateur Amont chargé de soumettre la DDR avant dédouanement (Art. 2(15)).', 'Your company, as first placer on the EU market, is the Upstream Operator responsible for submitting the DDS prior to customs (Art. 2(15)).'],
-              ['3. Data Pack', 'Ci-joint notre Data Pack complet : GeoJSON WGS84 (<25 Mo), nom latin & CITES, netWeight (kg) et preuves indexées des 8 piliers Art. 2(40).', 'Attached is our complete Buyer-Ready Data Pack: validated WGS84 GeoJSON (<25 MB), Latin species & CITES, netWeight (kg), and indexed 8-pillar legality & transit proofs.']
+              ['3. Dossier acheteur', 'Ci-joint notre dossier acheteur complet : GeoJSON WGS84 (< 25 Mo), nom latin & CITES, masse nette (netWeight en kg) et preuves indexées des 8 piliers Art. 2(40).', 'Attached is our complete Buyer-Ready Data Pack: validated WGS84 GeoJSON (<25 MB), Latin species & CITES, netWeight (kg), and indexed 8-pillar legality & transit proofs.']
             ]
           }
         },
@@ -685,7 +685,7 @@ export const BLOCK_1_LESSONS: Record<number, ModuleLesson> = {
             '"We buy your sawnwood FOB Douala. Please create a TRACES-NT account and send us your Simplified Declaration (SD) ID before loading." How do you reply?',
           options: [
             { id: 'A', labelFr: 'Ouvrir un compte TRACES-NT avec notre numéro fiscal local.', labelEn: 'Register a TRACES-NT account using our national tax ID.', isCorrect: false },
-            { id: 'B', labelFr: 'Expliquer poliment qu’en FOB hors UE (sans EORI), l’acheteur UE est l’Opérateur Amont — et joindre notre Data Pack complet.', labelEn: 'Politely clarify that non-EU FOB sellers have no EU EORI, so the EU importer is the Upstream Operator—and attach our complete Data Pack.', isCorrect: true }
+            { id: 'B', labelFr: 'Expliquer poliment qu’en FOB hors UE (sans EORI), l’acheteur UE est l’Opérateur Amont — et joindre notre dossier acheteur complet.', labelEn: 'Politely clarify that non-EU FOB sellers have no EU EORI, so the EU importer is the Upstream Operator—and attach our complete Data Pack.', isCorrect: true }
           ],
           explanationFr: 'Sans EORI UE/XI, impossible d’ouvrir TRACES-NT, et la Déclaration Simplifiée (MPPO) est réservée aux micro-producteurs établis dans l’UE ou vendant directement avec EORI.',
           explanationEn: 'Without an EU/XI EORI, non-EU FOB mills cannot open TRACES-NT, and Simplified Declarations apply only to eligible micro/small primary producers placing goods directly on the EU market.'
